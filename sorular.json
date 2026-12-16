@@ -1,0 +1,7002 @@
+[
+ {
+  "id": 1,
+  "kategori": "Şarkı",
+  "zorluk": "Kolay",
+  "soru": "'Kuzu Kuzu' şarkısı hangi Türk pop sanatçısına aittir?",
+  "secenekler": [
+   "Kenan Doğulu",
+   "Tarkan",
+   "Serdar Ortaç",
+   "Mustafa Sandal"
+  ],
+  "dogru": 1,
+  "aciklama": "Tarkan"
+ },
+ {
+  "id": 2,
+  "kategori": "Sanatçı",
+  "zorluk": "Zor",
+  "soru": "Tarkan'ın 1997 yılında çıkardığı ve dünya çapında büyük ses getiren üçüncü stüdyo albümünün adı nedir?",
+  "secenekler": [
+   "Dudu",
+   "Karma",
+   "Ölürüm Sana",
+   "Aacayipsin"
+  ],
+  "dogru": 2,
+  "aciklama": "Ölürüm Sana"
+ },
+ {
+  "id": 3,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "1990'ların sonunda 'İzel-Çelik-Ercan' grubunun dağılmasının ardından İzel ve Ercan Saatçi hangi ünlü şarkıcıyla düet albüm yapmıştır?",
+  "secenekler": [
+   "Sibel Can",
+   "Zerrin Özer",
+   "Ajda Pekkan",
+   "Emel Müftüoğlu"
+  ],
+  "dogru": 3,
+  "aciklama": "Emel Müftüoğlu"
+ },
+ {
+  "id": 4,
+  "kategori": "Kültür",
+  "zorluk": "Kolay",
+  "soru": "2000'li yılların efsanevi Türk dizisi 'Avrupa Yakası'nın senaristi ve 'Aslı Sütçüoğlu' karakterini canlandıran sanatçı kimdir?",
+  "secenekler": [
+   "Demet Evgar",
+   "Binnur Kaya",
+   "Gülse Birsel",
+   "Hasibe Eren"
+  ],
+  "dogru": 2,
+  "aciklama": "Gülse Birsel"
+ },
+ {
+  "id": 5,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "1990'ların unutulmaz şarkısı 'Bandıra Bandıra'yı kim seslendirmiştir?",
+  "secenekler": [
+   "İzel",
+   "Çelik",
+   "Burak Kut",
+   "Yonca Evcimik"
+  ],
+  "dogru": 3,
+  "aciklama": "Yonca Evcimik"
+ },
+ {
+  "id": 6,
+  "kategori": "Sanatçı",
+  "zorluk": "Kolay",
+  "soru": "'Minik Serçe' lakabıyla tanınan Türk pop müziğinin efsanevi sanatçısı kimdir?",
+  "secenekler": [
+   "Sezen Aksu",
+   "Sertab Erener",
+   "Nükhet Duru",
+   "Ajda Pekkan"
+  ],
+  "dogru": 0,
+  "aciklama": "Sezen Aksu"
+ },
+ {
+  "id": 7,
+  "kategori": "Magazin",
+  "zorluk": "Kolay",
+  "soru": "Tarkan, 2016 yılında kiminle evlenmiştir?",
+  "secenekler": [
+   "Elif Dağdeviren",
+   "Bilge Öztürk",
+   "Pınar Dilek",
+   "Jülyet"
+  ],
+  "dogru": 2,
+  "aciklama": "Pınar Dilek"
+ },
+ {
+  "id": 8,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Avrupa Yakası' dizisinde Ata Demirer'in canlandırdığı efsanevi karakterin adı nedir?",
+  "secenekler": [
+   "Burhan Altıntop",
+   "Kubilay Peynircioğlu",
+   "Volkan Sütçüoğlu",
+   "Tahsin Sütçüoğlu"
+  ],
+  "dogru": 2,
+  "aciklama": "Volkan Sütçüoğlu"
+ },
+ {
+  "id": 9,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Sarı Çizmeli Mehmet Ağa' şarkısı hangi efsanevi sanatçımızın eseridir?",
+  "secenekler": [
+   "Cem Karaca",
+   "Erkin Koray",
+   "Barış Manço",
+   "Edip Akbayram"
+  ],
+  "dogru": 2,
+  "aciklama": "Barış Manço"
+ },
+ {
+  "id": 10,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "2003 Eurovision Şarkı Yarışması'nda Türkiye'ye birincilik getiren sanatçımız kimdir?",
+  "secenekler": [
+   "Sertab Erener",
+   "maNga",
+   "Şebnem Paker",
+   "Hadise"
+  ],
+  "dogru": 0,
+  "aciklama": "Sertab Erener"
+ },
+ {
+  "id": 11,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Acun Ilıcalı'nın televizyon kariyerine spor muhabiri olarak başladığı ve sonrasında dünyayı gezdiği ünlü program hangisidir?",
+  "secenekler": [
+   "Televole",
+   "Var Mısın Yok Musun",
+   "Pazar Keyfi",
+   "Acun Firarda"
+  ],
+  "dogru": 3,
+  "aciklama": "Acun Firarda"
+ },
+ {
+  "id": 12,
+  "kategori": "Kültür",
+  "zorluk": "Kolay",
+  "soru": "Engin Günaydın'ın 'Avrupa Yakası' dizisinde canlandırdığı ve replikleri hala kullanılan karakter kimdir?",
+  "secenekler": [
+   "Makbule Kıral",
+   "Şahika Koçarslanlı",
+   "Gaffur Aksoy",
+   "Burhan Altıntop"
+  ],
+  "dogru": 3,
+  "aciklama": "Burhan Altıntop"
+ },
+ {
+  "id": 13,
+  "kategori": "Şarkı",
+  "zorluk": "Zor",
+  "soru": "'Bambaşka Biri' şarkısının Türkçe sözlerini Ajda Pekkan için kim yazmıştır?",
+  "secenekler": [
+   "Aysel Gürel",
+   "Fikret Şeneş",
+   "Sezen Aksu",
+   "Ülkü Aker"
+  ],
+  "dogru": 1,
+  "aciklama": "Fikret Şeneş"
+ },
+ {
+  "id": 14,
+  "kategori": "Sanatçı",
+  "zorluk": "Kolay",
+  "soru": "'Süperstar' unvanıyla anılan Türk pop müziği sanatçısı kimdir?",
+  "secenekler": [
+   "Hande Yener",
+   "Gülşen",
+   "Ajda Pekkan",
+   "Nilüfer"
+  ],
+  "dogru": 2,
+  "aciklama": "Ajda Pekkan"
+ },
+ {
+  "id": 15,
+  "kategori": "Magazin",
+  "zorluk": "Zor",
+  "soru": "1990'lar ve 2000'ler başında Türk magazin televizyonculuğuna damga vuran ve futbol magazininden dönüşen programın adı nedir?",
+  "secenekler": [
+   "Televole",
+   "Şok",
+   "Süper Magazin",
+   "Paparazzi"
+  ],
+  "dogru": 0,
+  "aciklama": "Televole"
+ },
+ {
+  "id": 16,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1989 yılında başlayan ve 13 yıl boyunca kesintisiz yayınlanan 'Bizimkiler' dizisindeki kapıcı karakterinin adı nedir?",
+  "secenekler": [
+   "Kapıcı Veysel",
+   "Kapıcı Cafer",
+   "Kapıcı Seyit",
+   "Kapıcı İzzet"
+  ],
+  "dogru": 1,
+  "aciklama": "Kapıcı Cafer"
+ },
+ {
+  "id": 17,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Firuze' şarkısının sözleri hangi ünlü söz yazarına aittir?",
+  "secenekler": [
+   "Sezen Aksu",
+   "Çiğdem Talu",
+   "Şehrazat",
+   "Aysel Gürel"
+  ],
+  "dogru": 3,
+  "aciklama": "Aysel Gürel"
+ },
+ {
+  "id": 18,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Barış Manço'nun televizyon programı '7'den 77'ye' bünyesinde sunduğu çocuk bölümünün adı nedir?",
+  "secenekler": [
+   "İkinci Kahvaltı",
+   "Dere Tepe Türkiye",
+   "Adam Olacak Çocuk",
+   "Dönence"
+  ],
+  "dogru": 2,
+  "aciklama": "Adam Olacak Çocuk"
+ },
+ {
+  "id": 19,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Kıvanç Tatlıtuğ, 2002 yılında hangi yarışmada birinci olarak şöhrete kavuşmuştur?",
+  "secenekler": [
+   "İdol Türkiye",
+   "Popstar",
+   "Mr. World",
+   "Best Model of the World"
+  ],
+  "dogru": 3,
+  "aciklama": "Best Model of the World"
+ },
+ {
+  "id": 20,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "Cem Yılmaz'ın yazıp başrolünde oynadığı 2004 yapımı efsanevi bilimkurgu-komedi filminin adı nedir?",
+  "secenekler": [
+   "G.O.R.A.",
+   "A.R.O.G",
+   "Vizontele",
+   "Yahşi Batı"
+  ],
+  "dogru": 0,
+  "aciklama": "G.O.R.A."
+ },
+ {
+  "id": 21,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Karabiberim' şarkısıyla 1994 yılında büyük çıkış yapan sanatçı kimdir?",
+  "secenekler": [
+   "Serdar Ortaç",
+   "Rafet El Roman",
+   "Yaşar",
+   "Mirkelam"
+  ],
+  "dogru": 0,
+  "aciklama": "Serdar Ortaç"
+ },
+ {
+  "id": 22,
+  "kategori": "Sanatçı",
+  "zorluk": "Zor",
+  "soru": "MFÖ grubunun açılımı olan üç sanatçının isimleri hangi seçenekte doğru verilmiştir?",
+  "secenekler": [
+   "Mazhar Alanson, Fuat Güner, Özkan Uğur",
+   "Mustafa Sandal, Fatih Erkoç, Oğuzhan Koç",
+   "Murat Boz, Fettah Can, Ozan Doğulu",
+   "Metin Özülkü, Feridun Düzağaç, Orhan Gencebay"
+  ],
+  "dogru": 0,
+  "aciklama": "Mazhar Alanson, Fuat Güner, Özkan Uğur"
+ },
+ {
+  "id": 23,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Kenan İmirzalıoğlu ile 2016 yılında Cunda Adası'nda evlenen ünlü oyuncu kimdir?",
+  "secenekler": [
+   "Beren Saat",
+   "Cansu Dere",
+   "Bergüzar Korel",
+   "Sinem Kobal"
+  ],
+  "dogru": 3,
+  "aciklama": "Sinem Kobal"
+ },
+ {
+  "id": 24,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "Yılmaz Erdoğan'ın çocukluk anılarından yola çıkarak çektiği 2001 yapımı film hangisidir?",
+  "secenekler": [
+   "Neşeli Hayat",
+   "Kelebeğin Rüyası",
+   "Vizontele",
+   "Organize İşler"
+  ],
+  "dogru": 2,
+  "aciklama": "Vizontele"
+ },
+ {
+  "id": 25,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "1995 yılında koşarak klip çektiği 'Her Gece' şarkısıyla tanınan sanatçı kimdir?",
+  "secenekler": [
+   "Haluk Levent",
+   "Teoman",
+   "Mirkelam",
+   "Kıraç"
+  ],
+  "dogru": 2,
+  "aciklama": "Mirkelam"
+ },
+ {
+  "id": 26,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Kenan Doğulu'nun 2007 Eurovision Şarkı Yarışması'nda Türkiye'yi temsil ettiği şarkı hangisidir?",
+  "secenekler": [
+   "Shake It Up Şekerim",
+   "Tutamıyorum Zamanı",
+   "Çakkıdı",
+   "Rütbeni Bileceksin"
+  ],
+  "dogru": 0,
+  "aciklama": "Shake It Up Şekerim"
+ },
+ {
+  "id": 27,
+  "kategori": "Magazin",
+  "zorluk": "Kolay",
+  "soru": "Beren Saat, 2014 yılında Los Angeles'ta hangi ünlü pop sanatçısıyla evlenmiştir?",
+  "secenekler": [
+   "Yalın",
+   "Murat Boz",
+   "Tarkan",
+   "Kenan Doğulu"
+  ],
+  "dogru": 3,
+  "aciklama": "Kenan Doğulu"
+ },
+ {
+  "id": 28,
+  "kategori": "Kültür",
+  "zorluk": "Zor",
+  "soru": "Türkiye'de ilk özel televizyon kanalı olan Star 1 (Magic Box) hangi yılda yayın hayatına başlamıştır?",
+  "secenekler": [
+   "1988",
+   "1994",
+   "1990",
+   "1992"
+  ],
+  "dogru": 2,
+  "aciklama": "1990"
+ },
+ {
+  "id": 29,
+  "kategori": "Şarkı",
+  "zorluk": "Zor",
+  "soru": "Sezen Aksu'nun 'Gülümse' albümü hangi yılda piyasaya sürülmüştür?",
+  "secenekler": [
+   "1995",
+   "1991",
+   "1989",
+   "1993"
+  ],
+  "dogru": 1,
+  "aciklama": "1991"
+ },
+ {
+  "id": 30,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Hadise'nin 2009 Eurovision Şarkı Yarışması'nda dördüncü olduğu şarkının adı nedir?",
+  "secenekler": [
+   "Düm Tek Tek",
+   "Deli Oğlan",
+   "Stir Me Up",
+   "Prenses"
+  ],
+  "dogru": 0,
+  "aciklama": "Düm Tek Tek"
+ },
+ {
+  "id": 31,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Halit Ergenç ve Bergüzar Korel çifti hangi dizide başrolü paylaşırken tanışıp aşık olmuştur?",
+  "secenekler": [
+   "Vatanım Sensin",
+   "Binbir Gece",
+   "Aliye",
+   "Muhteşem Yüzyıl"
+  ],
+  "dogru": 1,
+  "aciklama": "Binbir Gece"
+ },
+ {
+  "id": 32,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1994 yılında kurulan ve Türkiye'nin ilk video müzik kanalı olan televizyon kanalı hangisidir?",
+  "secenekler": [
+   "Kral TV",
+   "Dream TV",
+   "MTV Türkiye",
+   "Number One TV"
+  ],
+  "dogru": 0,
+  "aciklama": "Kral TV"
+ },
+ {
+  "id": 33,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Araba' şarkısı hangi sanatçının 1996 tarihli albümünde yer almaktadır?",
+  "secenekler": [
+   "Mustafa Sandal",
+   "Tarkan",
+   "Kenan Doğulu",
+   "Hakan Peker"
+  ],
+  "dogru": 0,
+  "aciklama": "Mustafa Sandal"
+ },
+ {
+  "id": 34,
+  "kategori": "Sanatçı",
+  "zorluk": "Zor",
+  "soru": "Teoman'ın 1996 yılında yayımlanan ilk solo albümünün adı nedir?",
+  "secenekler": [
+   "Teoman",
+   "Gönülçelen",
+   "O",
+   "Onyedi"
+  ],
+  "dogru": 0,
+  "aciklama": "Teoman"
+ },
+ {
+  "id": 35,
+  "kategori": "Magazin",
+  "zorluk": "Zor",
+  "soru": "Hülya Avşar'ın 1983 yılında birincilik tacını aldığı ancak evli olduğu ortaya çıkınca tacının geri alındığı yarışma hangisidir?",
+  "secenekler": [
+   "Türkiye Güzellik Yarışması",
+   "Avrupa Güzellik Yarışması",
+   "Bulvar Gazetesi Güzellik Yarışması",
+   "Sinema Güzeli Yarışması"
+  ],
+  "dogru": 2,
+  "aciklama": "Bulvar Gazetesi Güzellik Yarışması"
+ },
+ {
+  "id": 36,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Leyla ile Mecnun' dizisinde İsmail Abi karakterini canlandıran ve 'O gemi bir gün gelecek' repliğiyle hafızalara kazınan oyuncu kimdir?",
+  "secenekler": [
+   "Ali Atay",
+   "Ahmet Mümtaz Taylan",
+   "Osman Sonant",
+   "Serkan Keskin"
+  ],
+  "dogru": 3,
+  "aciklama": "Serkan Keskin"
+ },
+ {
+  "id": 37,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Benimle Oynama' ve 'Ateşteyim' şarkılarıyla 90'lara damga vuran sanatçı kimdir?",
+  "secenekler": [
+   "Ercan Saatçi",
+   "Çelik",
+   "Ufuk Yıldırım",
+   "Tayfun"
+  ],
+  "dogru": 1,
+  "aciklama": "Çelik"
+ },
+ {
+  "id": 38,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Mabel Matiz'in gerçek adı nedir?",
+  "secenekler": [
+   "Fatih Karaca",
+   "Can Bonomo",
+   "Mert Demir",
+   "Burak King"
+  ],
+  "dogru": 0,
+  "aciklama": "Fatih Karaca"
+ },
+ {
+  "id": 39,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Cem Yılmaz'ın 2012 yılında evlendiği ve Kemal adında bir oğlu olduğu eski eşi kimdir?",
+  "secenekler": [
+   "Cansu Dere",
+   "Ahu Yağtu",
+   "Serenay Sarıkaya",
+   "Defne Samyeli"
+  ],
+  "dogru": 1,
+  "aciklama": "Ahu Yağtu"
+ },
+ {
+  "id": 40,
+  "kategori": "Kültür",
+  "zorluk": "Kolay",
+  "soru": "'Behzat Ç. Bir Ankara Polisiyesi' dizisinde Behzat Ç. karakterini kim canlandırmıştır?",
+  "secenekler": [
+   "İnanç Konukçu",
+   "Nejat İşler",
+   "Fatih Artman",
+   "Erdal Beşikçioğlu"
+  ],
+  "dogru": 3,
+  "aciklama": "Erdal Beşikçioğlu"
+ },
+ {
+  "id": 41,
+  "kategori": "Şarkı",
+  "zorluk": "Zor",
+  "soru": "Sertab Erener'in 'Sakin Ol!' adlı ilk albümü hangi yılda yayımlanmıştır?",
+  "secenekler": [
+   "1996",
+   "1992",
+   "1990",
+   "1994"
+  ],
+  "dogru": 1,
+  "aciklama": "1992"
+ },
+ {
+  "id": 42,
+  "kategori": "Sanatçı",
+  "zorluk": "Zor",
+  "soru": "Sezen Aksu'nun 1975 yılında 'Sezen Seley' adıyla çıkardığı ilk 45'lik plağı hangisidir?",
+  "secenekler": [
+   "Olmaz Olsun",
+   "Kusura Bakma",
+   "Haydi Şansım",
+   "Kaybolan Yıllar"
+  ],
+  "dogru": 2,
+  "aciklama": "Haydi Şansım"
+ },
+ {
+  "id": 43,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "İbrahim Tatlıses'in yıllar boyu sunduğu ve magazin gündeminden hiç düşmeyen televizyon şovunun adı nedir?",
+  "secenekler": [
+   "Pazar Sürprizi",
+   "Tatlıses Gecesi",
+   "Şarkılar Bizi Söyler",
+   "İbo Show"
+  ],
+  "dogru": 3,
+  "aciklama": "İbo Show"
+ },
+ {
+  "id": 44,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "2008-2010 yılları arasında yayınlanan ve final bölümü Türkiye'de reyting rekorları kıran 'Aşk-ı Memnu' dizisi kimin eserinden uyarlanmıştır?",
+  "secenekler": [
+   "Peyami Safa",
+   "Halid Ziya Uşaklıgil",
+   "Yakup Kadri Karaosmanoğlu",
+   "Reşat Nuri Güntekin"
+  ],
+  "dogru": 1,
+  "aciklama": "Halid Ziya Uşaklıgil"
+ },
+ {
+  "id": 45,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Hadi Yine İyisin' şarkısıyla 1991 yılında Türk popunda yeni bir dönem başlatan sanatçı kimdir?",
+  "secenekler": [
+   "Hakan Peker",
+   "Tayfun Duygulu",
+   "Bendeniz",
+   "Burak Kut"
+  ],
+  "dogru": 1,
+  "aciklama": "Tayfun Duygulu"
+ },
+ {
+  "id": 46,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Mustafa Sandal'ın 1996 yılında çıkardığı ve iki milyondan fazla satan albümünün adı nedir?",
+  "secenekler": [
+   "Detay",
+   "Suç Bende",
+   "Akışına Bırak",
+   "Gölgede Aynı"
+  ],
+  "dogru": 3,
+  "aciklama": "Gölgede Aynı"
+ },
+ {
+  "id": 47,
+  "kategori": "Magazin",
+  "zorluk": "Zor",
+  "soru": "2003 yılında yayınlanan 'Popstar' yarışmasının ilk sezon birincisi kim olmuştur?",
+  "secenekler": [
+   "Barış Kömürcüoğlu",
+   "Firdevs Güneş",
+   "Bayhan Gürhan",
+   "Abidin Özşahin"
+  ],
+  "dogru": 3,
+  "aciklama": "Abidin Özşahin"
+ },
+ {
+  "id": 48,
+  "kategori": "Kültür",
+  "zorluk": "Kolay",
+  "soru": "'Aşk-ı Memnu' dizisinde Bihter Ziyagil karakterini canlandıran oyuncu kimdir?",
+  "secenekler": [
+   "Nebahat Çehre",
+   "Hazal Kaya",
+   "Beren Saat",
+   "Zerrin Tekindor"
+  ],
+  "dogru": 2,
+  "aciklama": "Beren Saat"
+ },
+ {
+  "id": 49,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Yağmur Yüreklim' ve 'Kızıl Mavi' gibi şarkılarıyla tanınan pop-rock sanatçısı kimdir?",
+  "secenekler": [
+   "Kıraç",
+   "Onur Akın",
+   "Haluk Levent",
+   "Murat Kekilli"
+  ],
+  "dogru": 1,
+  "aciklama": "Onur Akın"
+ },
+ {
+  "id": 50,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Hande Yener'in 2000 yılında çıkış yaptığı 'Yalanın Batsın' şarkısının yer aldığı albüm hangisidir?",
+  "secenekler": [
+   "Sen Yoluna Ben Yoluma",
+   "Aşk Kadın Ruhundan Anlamıyor",
+   "Apayrı",
+   "Senden İbaret"
+  ],
+  "dogru": 3,
+  "aciklama": "Senden İbaret"
+ },
+ {
+  "id": 51,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Popstar yarışmasında 'Kendine has tavrı ve sesiyle' jüri üyesi Deniz Seki ile yaşadığı polemiklerle hafızalara kazınan yarışmacı kimdir?",
+  "secenekler": [
+   "Metin",
+   "Ajdar",
+   "Abidin",
+   "Bayhan"
+  ],
+  "dogru": 3,
+  "aciklama": "Bayhan"
+ },
+ {
+  "id": 52,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1990'ların çocuklarının elinden düşürmediği dijital sanal bebek oyuncağının yaygın adı nedir?",
+  "secenekler": [
+   "Game Boy",
+   "Tetrist",
+   "Taso",
+   "Tamagotchi (Sanal Bebek)"
+  ],
+  "dogru": 3,
+  "aciklama": "Tamagotchi (Sanal Bebek)"
+ },
+ {
+  "id": 53,
+  "kategori": "Şarkı",
+  "zorluk": "Kolay",
+  "soru": "'Antidepresan' şarkısını Mert Demir ile birlikte seslendiren sanatçı kimdir?",
+  "secenekler": [
+   "Zeynep Bastık",
+   "Gülşen",
+   "Melike Şahin",
+   "Mabel Matiz"
+  ],
+  "dogru": 3,
+  "aciklama": "Mabel Matiz"
+ },
+ {
+  "id": 54,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Gülşen'in 2004 yılında büyük çıkış yakaladığı 'Of... Of...' şarkısının söz ve müziği kime aittir?",
+  "secenekler": [
+   "Sezen Aksu",
+   "Yıldız Tilbe",
+   "Gülşen",
+   "Nazan Öncel"
+  ],
+  "dogru": 3,
+  "aciklama": "Nazan Öncel"
+ },
+ {
+  "id": 55,
+  "kategori": "Magazin",
+  "zorluk": "Kolay",
+  "soru": "'Çikita Muz' şarkısı ve 'Hiperstar' unvanıyla 2000'li yılların magazin figürü haline gelen kişi kimdir?",
+  "secenekler": [
+   "Kuşum Aydın",
+   "Ajdar Anık",
+   "Aydın",
+   "Tarık Mengüç"
+  ],
+  "dogru": 1,
+  "aciklama": "Ajdar Anık"
+ },
+ {
+  "id": 56,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1990'larda cips paketlerinden çıkan ve çocukların sokaklarda oynadığı yuvarlak plastik oyun disklerine ne ad verilirdi?",
+  "secenekler": [
+   "Taso",
+   "Beyblade",
+   "Misket",
+   "Sporcu Kartı"
+  ],
+  "dogru": 0,
+  "aciklama": "Taso"
+ },
+ {
+  "id": 57,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Bir Kulunu Çok Sevdim' şarkısını pop-arabesk tarzında yorumlayan ve klasikleştiren sanatçı kimdir?",
+  "secenekler": [
+   "İbrahim Tatlıses",
+   "Müslüm Gürses",
+   "Ferdi Tayfur",
+   "Orhan Gencebay"
+  ],
+  "dogru": 0,
+  "aciklama": "İbrahim Tatlıses"
+ },
+ {
+  "id": 58,
+  "kategori": "Sanatçı",
+  "zorluk": "Zor",
+  "soru": "Nazan Öncel'in 'Sokak Kızı' albümü hangi yılda yayımlanmıştır?",
+  "secenekler": [
+   "1996",
+   "1999",
+   "2001",
+   "1992"
+  ],
+  "dogru": 0,
+  "aciklama": "1996"
+ },
+ {
+  "id": 59,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Mustafa Sandal, 2008 yılında hangi Sırp pop şarkıcısıyla evlenmiştir?",
+  "secenekler": [
+   "Severina",
+   "Ceca",
+   "Jelena Karleuša",
+   "Emina Jahović"
+  ],
+  "dogru": 3,
+  "aciklama": "Emina Jahović"
+ },
+ {
+  "id": 60,
+  "kategori": "Kültür",
+  "zorluk": "Zor",
+  "soru": "1990'larda 'Süper Baba' dizisinin unutulmaz jenerik müziğini bestelemiş olan sanatçı kimdir?",
+  "secenekler": [
+   "Zülfü Livaneli",
+   "Yeni Türkü",
+   "Cahit Berkay",
+   "Grup Gündoğarken"
+  ],
+  "dogru": 1,
+  "aciklama": "Yeni Türkü"
+ },
+ {
+  "id": 61,
+  "kategori": "Şarkı",
+  "zorluk": "Zor",
+  "soru": "Kenan Doğulu'nun 1993 yılında çıkardığı ilk albümünün adı nedir?",
+  "secenekler": [
+   "Sımsıkı Sıkı Sıkı",
+   "Kenan Doğulu 3",
+   "Ben Senin Herşeyinim",
+   "Yaparım Bilirsin"
+  ],
+  "dogru": 3,
+  "aciklama": "Yaparım Bilirsin"
+ },
+ {
+  "id": 62,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Yıldız Tilbe'nin 1994 yılında çıkardığı ilk albümünün adı nedir?",
+  "secenekler": [
+   "Salla Gitsin Dertlerini",
+   "Aşkperest",
+   "Delikanlım",
+   "Dillere Destan"
+  ],
+  "dogru": 2,
+  "aciklama": "Delikanlım"
+ },
+ {
+  "id": 63,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Demet Akalın'ın 'Giderli Şarkılar' dönemindeki en bilinen magazin polemiklerini yaşadığı pop yıldızı kimdir?",
+  "secenekler": [
+   "Gülşen",
+   "Hadise",
+   "Hande Yener",
+   "Sıla"
+  ],
+  "dogru": 2,
+  "aciklama": "Hande Yener"
+ },
+ {
+  "id": 64,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Süper Baba' dizisinde Fiko (Fikret Aksu) karakterini canlandıran usta oyuncu kimdir?",
+  "secenekler": [
+   "Şevket Altuğ",
+   "Sümer Tilmaç",
+   "Uğur Polat",
+   "Metin Çekmez"
+  ],
+  "dogru": 0,
+  "aciklama": "Şevket Altuğ"
+ },
+ {
+  "id": 65,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Deli Mavi' ve 'Senden Başka' gibi hitlere imza atan, 1990'ların ünlü kadın pop şarkıcısı kimdir?",
+  "secenekler": [
+   "Reyhan Karaca",
+   "Yeşim Salkım",
+   "Asya",
+   "Sibel Alaş"
+  ],
+  "dogru": 1,
+  "aciklama": "Yeşim Salkım"
+ },
+ {
+  "id": 66,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Levent Yüksel'in 1993 yılında çıkardığı efsanevi ilk albümünün adı nedir?",
+  "secenekler": [
+   "Adı Menekşe",
+   "Levent Yüksel'in 2. CD'si",
+   "Med Cezir",
+   "Bi' Daha"
+  ],
+  "dogru": 2,
+  "aciklama": "Med Cezir"
+ },
+ {
+  "id": 67,
+  "kategori": "Magazin",
+  "zorluk": "Zor",
+  "soru": "Seda Sayan'ın sabah programlarında izleyicilerine seslenirken kullandığı meşhur hitap şekli nedir?",
+  "secenekler": [
+   "Canım",
+   "Kuzum",
+   "Bacım",
+   "Gülüm"
+  ],
+  "dogru": 2,
+  "aciklama": "Bacım"
+ },
+ {
+  "id": 68,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'İkinci Bahar' dizisinde Ali Haydar Usta ve Hanım karakterlerini hangi iki usta oyuncu canlandırmıştır?",
+  "secenekler": [
+   "Cüneyt Arkın ve Fatma Girik",
+   "Kadir İnanır ve Filiz Akın",
+   "Tarık Akan ve Gülşen Bubikoğlu",
+   "Şener Şen ve Türkan Şoray"
+  ],
+  "dogru": 3,
+  "aciklama": "Şener Şen ve Türkan Şoray"
+ },
+ {
+  "id": 69,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Adam' ve 'Fem' şarkılarıyla 1990'larda öne çıkan kadın pop sanatçısı kimdir?",
+  "secenekler": [
+   "Sibel Alaş",
+   "Leman Sam",
+   "Zuhal Olcay",
+   "Nükhet Duru"
+  ],
+  "dogru": 0,
+  "aciklama": "Sibel Alaş"
+ },
+ {
+  "id": 70,
+  "kategori": "Sanatçı",
+  "zorluk": "Zor",
+  "soru": "Aşkın Nur Yengi'nin 1990 yılında yayımlanan ve büyük satış başarısı yakalayan ilk albümü hangisidir?",
+  "secenekler": [
+   "Sevgiliye",
+   "Hesap Ver",
+   "Sıramı Bekliyorum",
+   "Kara Çiçeğim"
+  ],
+  "dogru": 0,
+  "aciklama": "Sevgiliye"
+ },
+ {
+  "id": 71,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Mehmet Ali Erbil'in sunduğu ve yıllarca ekranlarda kalan efsanevi yarışma programı hangisidir?",
+  "secenekler": [
+   "Kim Milyoner Olmak İster",
+   "Passaparola",
+   "Turnike",
+   "Çarkıfelek"
+  ],
+  "dogru": 3,
+  "aciklama": "Çarkıfelek"
+ },
+ {
+  "id": 72,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Asmalı Konak' dizisi Türkiye'nin hangi turistik bölgesinde çekilmiştir?",
+  "secenekler": [
+   "Mardin",
+   "Ayvalık",
+   "Kapadokya",
+   "Safranbolu"
+  ],
+  "dogru": 2,
+  "aciklama": "Kapadokya"
+ },
+ {
+  "id": 73,
+  "kategori": "Şarkı",
+  "zorluk": "Zor",
+  "soru": "Duman grubunun 'Eski Köprünün Altında' adlı ilk albümü hangi yılda yayımlanmıştır?",
+  "secenekler": [
+   "2001",
+   "2002",
+   "1997",
+   "1999"
+  ],
+  "dogru": 3,
+  "aciklama": "1999"
+ },
+ {
+  "id": 74,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Şebnem Ferah'ın 1996 yılında çıkardığı ilk solo albümünün adı nedir?",
+  "secenekler": [
+   "Perdeler",
+   "Kadın",
+   "Kelimeler Yetse",
+   "Artık Kısa Cümleler Kuruyorum"
+  ],
+  "dogru": 1,
+  "aciklama": "Kadın"
+ },
+ {
+  "id": 75,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Beyazıt Öztürk'ün 1996 yılında Kanal D'de sunmaya başladığı ve 22 sezon süren talk-show programı hangisidir?",
+  "secenekler": [
+   "Laf Lafı Açıyor",
+   "Beyaz Show",
+   "Zaga",
+   "Disko Kralı"
+  ],
+  "dogru": 1,
+  "aciklama": "Beyaz Show"
+ },
+ {
+  "id": 76,
+  "kategori": "Kültür",
+  "zorluk": "Zor",
+  "soru": "2000'lerin başında yayınlanan 'Ekmek Teknesi' dizisinde Heredot Cevdet karakterini kim canlandırmıştır?",
+  "secenekler": [
+   "Kadir Çöpdemir",
+   "Peker Açıkalın",
+   "Savaş Dinçel",
+   "Hasan Kaçan"
+  ],
+  "dogru": 3,
+  "aciklama": "Hasan Kaçan"
+ },
+ {
+  "id": 77,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Kış Güneşi' şarkısı Tarkan'ın hangi albümünde yer almaktadır?",
+  "secenekler": [
+   "Aacayipsin",
+   "Karma",
+   "Ölürüm Sana",
+   "Yine Sensiz"
+  ],
+  "dogru": 0,
+  "aciklama": "Aacayipsin"
+ },
+ {
+  "id": 78,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "maNga grubunun 2010 Eurovision Şarkı Yarışması'nda ikinci olduğu şarkı hangisidir?",
+  "secenekler": [
+   "We Could Be the Same",
+   "Dursun Zaman",
+   "Cevapsız Sorular",
+   "Bir Kadın Çizeceksin"
+  ],
+  "dogru": 0,
+  "aciklama": "We Could Be the Same"
+ },
+ {
+  "id": 79,
+  "kategori": "Magazin",
+  "zorluk": "Zor",
+  "soru": "Okan Bayülgen'in 1990'ların sonunda gece yarısı yayınlanan ve telefon şakalarıyla ünlü talk-show programı hangisidir?",
+  "secenekler": [
+   "Zaga",
+   "Makina",
+   "Gece Kuşu",
+   "Televizyon Çocuğu"
+  ],
+  "dogru": 0,
+  "aciklama": "Zaga"
+ },
+ {
+  "id": 80,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Kurtlar Vadisi' dizisinin ilk sezonunda Polat Alemdar'ın yüzünü değiştirmeden önceki adı nedir?",
+  "secenekler": [
+   "Memati Baş",
+   "Ali Candan",
+   "Aslan Akbey",
+   "Süleyman Çakır"
+  ],
+  "dogru": 1,
+  "aciklama": "Ali Candan"
+ },
+ {
+  "id": 81,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Ele Güne Karşı' şarkısı hangi grubun en bilinen klasiklerinden biridir?",
+  "secenekler": [
+   "Grup Gündoğarken",
+   "MFÖ",
+   "Ezginin Günlüğü",
+   "Yeni Türkü"
+  ],
+  "dogru": 1,
+  "aciklama": "MFÖ"
+ },
+ {
+  "id": 82,
+  "kategori": "Sanatçı",
+  "zorluk": "Kolay",
+  "soru": "Murat Boz'un 2006 yılında çıkardığı ilk teklisi (single) hangisidir?",
+  "secenekler": [
+   "Aşkı Bulamam Ben",
+   "Püf",
+   "Maximum",
+   "Uçurum"
+  ],
+  "dogru": 0,
+  "aciklama": "Aşkı Bulamam Ben"
+ },
+ {
+  "id": 83,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Tarkan ve Bilge Öztürk çifti yaklaşık kaç yıl süren birliktelikleriyle magazin gündeminde yer almıştır?",
+  "secenekler": [
+   "7 yıl",
+   "1 yıl",
+   "2 yıl",
+   "12 yıl"
+  ],
+  "dogru": 0,
+  "aciklama": "7 yıl"
+ },
+ {
+  "id": 84,
+  "kategori": "Kültür",
+  "zorluk": "Kolay",
+  "soru": "'Yaprak Dökümü' dizisinde 'Aman Ali Rıza Bey tadımız kaçmasın' repliğiyle özdeşleşen karakter kimdir?",
+  "secenekler": [
+   "Fikret",
+   "Necla",
+   "Hayriye Hanım",
+   "Ferhunde"
+  ],
+  "dogru": 2,
+  "aciklama": "Hayriye Hanım"
+ },
+ {
+  "id": 85,
+  "kategori": "Şarkı",
+  "zorluk": "Zor",
+  "soru": "Yeni Türkü'nün 'Telli Telli' şarkısının bestesi kime aittir?",
+  "secenekler": [
+   "Murat Aydemir",
+   "Selim Atakan",
+   "Derya Köroğlu",
+   "Manos Loizos"
+  ],
+  "dogru": 3,
+  "aciklama": "Manos Loizos"
+ },
+ {
+  "id": 86,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Sıla Gençoğlu'nun 2007 yılında kendi adını taşıyan ilk albümünün çıkış şarkısı hangisidir?",
+  "secenekler": [
+   "Sevişmeden Uyumayalım",
+   "Kafa",
+   "...Dan Sonra",
+   "Vur Kadehi Ustaya"
+  ],
+  "dogru": 2,
+  "aciklama": "...Dan Sonra"
+ },
+ {
+  "id": 87,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Gülben Ergen'in 2004 yılında evlendiği ve üç çocuğunun babası olan gazeteci-yazar kimdir?",
+  "secenekler": [
+   "Erhan Çelik",
+   "Mustafa Erdoğan",
+   "Burak Törer",
+   "Mahsun Kırmızıgül"
+  ],
+  "dogru": 1,
+  "aciklama": "Mustafa Erdoğan"
+ },
+ {
+  "id": 88,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "Nuri Bilge Ceylan'ın 2014 yılında Cannes Film Festivali'nde Altın Palmiye kazanan filminin adı nedir?",
+  "secenekler": [
+   "Bir Zamanlar Anadolu'da",
+   "Ahlat Ağacı",
+   "Üç Maymun",
+   "Kış Uykusu"
+  ],
+  "dogru": 3,
+  "aciklama": "Kış Uykusu"
+ },
+ {
+  "id": 89,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Bu Akşam Ölürüm' şarkısıyla 1999 yılında ülke gündemine oturan sanatçı kimdir?",
+  "secenekler": [
+   "Feridun Düzağaç",
+   "Kıraç",
+   "Murat Kekilli",
+   "Haluk Levent"
+  ],
+  "dogru": 2,
+  "aciklama": "Murat Kekilli"
+ },
+ {
+  "id": 90,
+  "kategori": "Sanatçı",
+  "zorluk": "Zor",
+  "soru": "Edis'in 2014 yılında büyük çıkış yakaladığı ilk teklisi hangisidir?",
+  "secenekler": [
+   "Çok Çok",
+   "Benim Ol",
+   "Martılar",
+   "Dudak"
+  ],
+  "dogru": 1,
+  "aciklama": "Benim Ol"
+ },
+ {
+  "id": 91,
+  "kategori": "Magazin",
+  "zorluk": "Zor",
+  "soru": "1990'larda 'Biri Bizi Gözetliyor' (BBG) yarışmasının ilk sezon birincisi kimdir?",
+  "secenekler": [
+   "Hülya",
+   "Melih Değirmenci",
+   "Tarik Ata",
+   "Eray Sezer"
+  ],
+  "dogru": 1,
+  "aciklama": "Melih Değirmenci"
+ },
+ {
+  "id": 92,
+  "kategori": "Kültür",
+  "zorluk": "Zor",
+  "soru": "Türkiye'de ilk cep telefonu görüşmesi hangi yılda gerçekleşmiştir?",
+  "secenekler": [
+   "1998",
+   "1996",
+   "1990",
+   "1994"
+  ],
+  "dogru": 3,
+  "aciklama": "1994"
+ },
+ {
+  "id": 93,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Sen Ağlama' şarkısı Sezen Aksu'nun hangi yıl yayımlanan albümüne adını vermiştir?",
+  "secenekler": [
+   "1988",
+   "1984",
+   "1982",
+   "1986"
+  ],
+  "dogru": 1,
+  "aciklama": "1984"
+ },
+ {
+  "id": 94,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Aleyna Tilki'nin 2016 yılında Emrah Karaduman ile birlikte seslendirdiği çıkış şarkısı nedir?",
+  "secenekler": [
+   "Cevapsız Çınlama",
+   "Yalnız Çiçek",
+   "Dipsiz Kuyum",
+   "Sen Olsan Bari"
+  ],
+  "dogru": 0,
+  "aciklama": "Cevapsız Çınlama"
+ },
+ {
+  "id": 95,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Acun Ilıcalı'nın Türkiye'ye uyarladığı ve magazin gündemini belirleyen 'Survivor' yarışmasının ilk sezonu hangi yılda yayınlanmıştır?",
+  "secenekler": [
+   "2005",
+   "2012",
+   "2010",
+   "2008"
+  ],
+  "dogru": 0,
+  "aciklama": "2005"
+ },
+ {
+  "id": 96,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "2000'li yıllarda gençler arasında çok popüler olan anlık mesajlaşma programı 'MSN Messenger'da karşı tarafa gönderilen ekran sarsma özelliğinin adı neydi?",
+  "secenekler": [
+   "Seslen",
+   "Titreşim gönder",
+   "Dürt",
+   "Çaldır"
+  ],
+  "dogru": 1,
+  "aciklama": "Titreşim gönder"
+ },
+ {
+  "id": 97,
+  "kategori": "Şarkı",
+  "zorluk": "Kolay",
+  "soru": "'Simge'nin 2018 yılında çıkardığı ve yıllar sonra futbol stadyumlarında marş haline gelen şarkısı hangisidir?",
+  "secenekler": [
+   "Aşkın Olayım",
+   "Öpücem",
+   "Yankı",
+   "Miş Miş"
+  ],
+  "dogru": 0,
+  "aciklama": "Aşkın Olayım"
+ },
+ {
+  "id": 98,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Zeynep Bastık hangi sanatçının 'Yol' adlı şarkısına yaptığı akustik cover ile geniş kitlelerce tanındı?",
+  "secenekler": [
+   "Murat Dalkılıç",
+   "Canozan",
+   "Ezhel",
+   "Fikri Karayel"
+  ],
+  "dogru": 3,
+  "aciklama": "Fikri Karayel"
+ },
+ {
+  "id": 99,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Şeyma Subaşı hangi yarışma programıyla ilk kez televizyon ekranlarında tanınmıştır?",
+  "secenekler": [
+   "Bugün Ne Giysem",
+   "İşte Benim Stilim",
+   "Var Mısın Yok Musun",
+   "Survivor"
+  ],
+  "dogru": 2,
+  "aciklama": "Var Mısın Yok Musun"
+ },
+ {
+  "id": 100,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Hababam Sınıfı' film serisinde Mahmut Hoca karakterini canlandıran unutulmaz sanatçı kimdir?",
+  "secenekler": [
+   "Halit Akçatepe",
+   "Kemal Sunal",
+   "Adile Naşit",
+   "Münir Özkul"
+  ],
+  "dogru": 3,
+  "aciklama": "Münir Özkul"
+ },
+ {
+  "id": 101,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Gül Pembe' şarkısının bestesi Barış Manço ile birlikte Kurtalan Ekspres'in hangi üyesine aittir?",
+  "secenekler": [
+   "Caner Bora",
+   "Bahadır Akkuzu",
+   "Ahmet Güvenç",
+   "Celal Güven"
+  ],
+  "dogru": 2,
+  "aciklama": "Ahmet Güvenç"
+ },
+ {
+  "id": 102,
+  "kategori": "Sanatçı",
+  "zorluk": "Zor",
+  "soru": "Kayahan'ın 1990 Eurovision Şarkı Yarışması'nda seslendirdiği şarkının adı nedir?",
+  "secenekler": [
+   "Yemin Ettim",
+   "Gözlerinin Hapsindeyim",
+   "Sarı Saçlım Mavi Gözlüm",
+   "Oduncunun Türküsü"
+  ],
+  "dogru": 1,
+  "aciklama": "Gözlerinin Hapsindeyim"
+ },
+ {
+  "id": 103,
+  "kategori": "Magazin",
+  "zorluk": "Kolay",
+  "soru": "Fahriye Evcen ve Burak Özçivit çifti hangi dizide birlikte rol aldıktan sonra ilişkilerine başlamıştır?",
+  "secenekler": [
+   "Yaprak Dökümü",
+   "Çalıkuşu",
+   "Kuruluş Osman",
+   "Kara Sevda"
+  ],
+  "dogru": 1,
+  "aciklama": "Çalıkuşu"
+ },
+ {
+  "id": 104,
+  "kategori": "Kültür",
+  "zorluk": "Kolay",
+  "soru": "'Ezel' dizisinde Ramiz Karaeski (Ramiz Dayı) karakterini canlandıran usta oyuncu kimdir?",
+  "secenekler": [
+   "Çetin Tekindor",
+   "Tuncel Kurtiz",
+   "Kenan İmirzalıoğlu",
+   "Haluk Bilginer"
+  ],
+  "dogru": 1,
+  "aciklama": "Tuncel Kurtiz"
+ },
+ {
+  "id": 105,
+  "kategori": "Şarkı",
+  "zorluk": "Zor",
+  "soru": "Şehrazat'ın söz ve müziğini yazdığı 'Kınalı Bebek' şarkısını hangi sanatçı seslendirmiştir?",
+  "secenekler": [
+   "İzel",
+   "Sertab Erener",
+   "Aşkın Nur Yengi",
+   "Demet Sağıroğlu"
+  ],
+  "dogru": 3,
+  "aciklama": "Demet Sağıroğlu"
+ },
+ {
+  "id": 106,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Nil Karaibrahimgil'in ilk albümü 'Nil Dünyası' hangi yılda çıkmıştır?",
+  "secenekler": [
+   "2006",
+   "2000",
+   "2002",
+   "2004"
+  ],
+  "dogru": 2,
+  "aciklama": "2002"
+ },
+ {
+  "id": 107,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Nusret Gökçe'nin dünya çapında viral olmasını sağlayan meşhur tuz dökme hareketine ne ad verilir?",
+  "secenekler": [
+   "Gold Steak",
+   "Meat Master",
+   "Salt Bae",
+   "Nusret Cut"
+  ],
+  "dogru": 2,
+  "aciklama": "Salt Bae"
+ },
+ {
+  "id": 108,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "2006 yılında Nobel Edebiyat Ödülü'nü kazanan ilk Türk yazar kimdir?",
+  "secenekler": [
+   "Elif Şafak",
+   "Orhan Pamuk",
+   "Yaşar Kemal",
+   "Ahmet Ümit"
+  ],
+  "dogru": 1,
+  "aciklama": "Orhan Pamuk"
+ },
+ {
+  "id": 109,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Bir Derdim Var' şarkısı hangi Türk rock grubunun en popüler eseridir?",
+  "secenekler": [
+   "Gripin",
+   "Athena",
+   "Kurban",
+   "Mor ve Ötesi"
+  ],
+  "dogru": 3,
+  "aciklama": "Mor ve Ötesi"
+ },
+ {
+  "id": 110,
+  "kategori": "Sanatçı",
+  "zorluk": "Zor",
+  "soru": "Serdar Ortaç'ın 1994 yılında çıkardığı ilk albümünün adı nedir?",
+  "secenekler": [
+   "Yaz Yağmuru",
+   "Bilsem Ki",
+   "Aşk İçin",
+   "Gecelerin Adamı"
+  ],
+  "dogru": 2,
+  "aciklama": "Aşk İçin"
+ },
+ {
+  "id": 111,
+  "kategori": "Magazin",
+  "zorluk": "Zor",
+  "soru": "1990'ların ünlü mankeni Çağla Şıkel, hangi pop sanatçısıyla yaptığı evlilikle uzun yıllar magazin gündeminde kalmıştır?",
+  "secenekler": [
+   "Yaşar",
+   "Murat Boz",
+   "Emre Altuğ",
+   "Kenan Doğulu"
+  ],
+  "dogru": 2,
+  "aciklama": "Emre Altuğ"
+ },
+ {
+  "id": 112,
+  "kategori": "Kültür",
+  "zorluk": "Zor",
+  "soru": "1990'larda çocukların sabahları izlediği 'Hugo' yarışmasında telefondaki yarışmacıların oyunu kontrol etmek için kullandığı tuşlar hangileriydi?",
+  "secenekler": [
+   "4 ve 6 (veya 2, 4, 6, 8)",
+   "0 ve 9",
+   "Yıldız ve Kare",
+   "1 ve 3"
+  ],
+  "dogru": 0,
+  "aciklama": "4 ve 6 (veya 2, 4, 6, 8)"
+ },
+ {
+  "id": 113,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "Athena grubunun 2004 Eurovision Şarkı Yarışması'nda dördüncü olduğu şarkının adı nedir?",
+  "secenekler": [
+   "For Real",
+   "Holigan",
+   "Öpücük",
+   "Serseri Mayın"
+  ],
+  "dogru": 0,
+  "aciklama": "For Real"
+ },
+ {
+  "id": 114,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Demet Akalın'ın 2006 yılında büyük ses getiren 'Afedersin' şarkısının yer aldığı albüm hangisidir?",
+  "secenekler": [
+   "Kusursuz 19",
+   "Dans Et",
+   "Zirve",
+   "Banane"
+  ],
+  "dogru": 0,
+  "aciklama": "Kusursuz 19"
+ },
+ {
+  "id": 115,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Serenay Sarıkaya ile Kerem Bürsin hangi reklam filmi çekimlerinde tanışarak aşk yaşamaya başlamıştır?",
+  "secenekler": [
+   "Magnum",
+   "Pantene",
+   "LC Waikiki",
+   "Mavi"
+  ],
+  "dogru": 3,
+  "aciklama": "Mavi"
+ },
+ {
+  "id": 116,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Gibi' dizisinde Feyyaz Yiğit'in canlandırdığı ana karakterin adı nedir?",
+  "secenekler": [
+   "İlkkan",
+   "Ersoy",
+   "Yılmaz",
+   "Kuki"
+  ],
+  "dogru": 2,
+  "aciklama": "Yılmaz"
+ },
+ {
+  "id": 117,
+  "kategori": "Şarkı",
+  "zorluk": "Zor",
+  "soru": "'Papatya' ve '17' şarkılarıyla tanınan Teoman şarkısı 'Papatya'da geçen renkli detay nedir?",
+  "secenekler": [
+   "Beyaz elbise",
+   "Sarı saçlar",
+   "Mavi gökyüzü",
+   "Kırmızı ruj"
+  ],
+  "dogru": 1,
+  "aciklama": "Sarı saçlar"
+ },
+ {
+  "id": 118,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Ajda Pekkan'ın 1980 Eurovision Şarkı Yarışması'nda seslendirdiği şarkı hangisidir?",
+  "secenekler": [
+   "Palavra Palavra",
+   "Bambaşka Biri",
+   "Pet'r Oil",
+   "Uykusuz Her Gece"
+  ],
+  "dogru": 2,
+  "aciklama": "Pet'r Oil"
+ },
+ {
+  "id": 119,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Kıvanç Tatlıtuğ'un 2016 yılında Paris'te evlendiği stil danışmanı eşi kimdir?",
+  "secenekler": [
+   "Elisabetta",
+   "Ece Sükan",
+   "Deniz Marşan",
+   "Başak Dizer"
+  ],
+  "dogru": 3,
+  "aciklama": "Başak Dizer"
+ },
+ {
+  "id": 120,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "2020 yılında yayınlanan ve farklı toplumsal kesimleri bir araya getiren 'Bir Başkadır' dizisinin yönetmeni ve senaristi kimdir?",
+  "secenekler": [
+   "Zeki Demirkubuz",
+   "Emin Alper",
+   "Berkun Oya",
+   "Nuri Bilge Ceylan"
+  ],
+  "dogru": 2,
+  "aciklama": "Berkun Oya"
+ },
+ {
+  "id": 121,
+  "kategori": "Şarkı",
+  "zorluk": "Kolay",
+  "soru": "'Domates Biber Patlıcan' şarkısı hangi sanatçımıza aittir?",
+  "secenekler": [
+   "Erkin Koray",
+   "Barış Manço",
+   "Kayahan",
+   "Cem Karaca"
+  ],
+  "dogru": 1,
+  "aciklama": "Barış Manço"
+ },
+ {
+  "id": 122,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Barış Akarsu, 2004 yılında hangi yarışma programını kazanarak tanınmıştır?",
+  "secenekler": [
+   "Akademi Türkiye",
+   "Yetenek Sizsiniz",
+   "O Ses Türkiye",
+   "Popstar"
+  ],
+  "dogru": 0,
+  "aciklama": "Akademi Türkiye"
+ },
+ {
+  "id": 123,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Ajda Pekkan'ın kendisi gibi şarkıcı ve oyuncu olan kız kardeşinin adı nedir?",
+  "secenekler": [
+   "Filiz Pekkan",
+   "Semiramis Pekkan",
+   "Nükhet Pekkan",
+   "Sezen Pekkan"
+  ],
+  "dogru": 1,
+  "aciklama": "Semiramis Pekkan"
+ },
+ {
+  "id": 124,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1990'larda Türkiye'de gençlerin müzik dinlemek için yanlarında taşıdığı kasetçalar cihazına ne ad verilirdi?",
+  "secenekler": [
+   "Discman",
+   "Gramofon",
+   "Walkman",
+   "iPod"
+  ],
+  "dogru": 2,
+  "aciklama": "Walkman"
+ },
+ {
+  "id": 125,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Anlıyorsun Değil Mi' şarkısı hangi sanatçının klasikleşmiş eseridir?",
+  "secenekler": [
+   "Bülent Ortaçgil",
+   "Fikret Kızılok",
+   "Barış Manço",
+   "Mazhar Alanson"
+  ],
+  "dogru": 2,
+  "aciklama": "Barış Manço"
+ },
+ {
+  "id": 126,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Haluk Levent'in kurucusu ve genel başkanı olduğu ünlü sivil toplum kuruluşunun adı nedir?",
+  "secenekler": [
+   "LÖSEV",
+   "TEMA",
+   "AHBAP",
+   "AKUT"
+  ],
+  "dogru": 2,
+  "aciklama": "AHBAP"
+ },
+ {
+  "id": 127,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Tarkan'ın 1990'ların sonunda askerlik tartışmaları nedeniyle bir süre yaşadığı ülke hangisidir?",
+  "secenekler": [
+   "İngiltere",
+   "ABD",
+   "Fransa",
+   "Almanya"
+  ],
+  "dogru": 1,
+  "aciklama": "ABD"
+ },
+ {
+  "id": 128,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1990'larda televizyon kanallarında gece yarısı yayınlanan ve izleyicilerin telefonla bağlanıp çizgi karakteri yönlendirdiği yarışma hangisidir?",
+  "secenekler": [
+   "Sonic",
+   "Pac-Man",
+   "Hugo",
+   "Süper Mario"
+  ],
+  "dogru": 2,
+  "aciklama": "Hugo"
+ },
+ {
+  "id": 129,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Senden Başka' (1970'ler) şarkısını seslendiren ve 'Füsun Önal' ile özdeşleşen bu eserin nakaratında hangi sözler geçer?",
+  "secenekler": [
+   "Senden başka senden başka",
+   "Olmaz olsun cüzdanımda",
+   "Sevdim seni bir kere",
+   "Bana ellerini ver"
+  ],
+  "dogru": 0,
+  "aciklama": "Senden başka senden başka"
+ },
+ {
+  "id": 130,
+  "kategori": "Sanatçı",
+  "zorluk": "Zor",
+  "soru": "Cem Karaca'nın 1974 yılında Moğollar ile birlikte kaydettiği efsanevi şarkı hangisidir?",
+  "secenekler": [
+   "Ceviz Ağacı",
+   "Tamirci Çırağı",
+   "Resimdeki Gözyaşları",
+   "Namus Belası"
+  ],
+  "dogru": 3,
+  "aciklama": "Namus Belası"
+ },
+ {
+  "id": 131,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Sertab Erener'in uzun yıllar birlikte olduğu ve birçok şarkısını birlikte ürettiği müzisyen kimdir?",
+  "secenekler": [
+   "Demir Demirkan",
+   "Levent Yüksel",
+   "Fahir Atakoğlu",
+   "Emre Kula"
+  ],
+  "dogru": 0,
+  "aciklama": "Demir Demirkan"
+ },
+ {
+  "id": 132,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1990'larda Star TV'de yayınlanan ve 'Turnike' yarışmasını sunan ünlü televizyoncu kimdir?",
+  "secenekler": [
+   "Halit Kıvanç",
+   "Mehmet Ali Erbil",
+   "Erkan Yolaç",
+   "Güner Ümit"
+  ],
+  "dogru": 3,
+  "aciklama": "Güner Ümit"
+ },
+ {
+  "id": 133,
+  "kategori": "Şarkı",
+  "zorluk": "Zor",
+  "soru": "1970'lerin unutulmaz şarkısı 'Bana Ellerini Ver' kime aittir?",
+  "secenekler": [
+   "Özdemir Erdoğan",
+   "İlhan İrem",
+   "Tanju Okan",
+   "Erol Evgin"
+  ],
+  "dogru": 0,
+  "aciklama": "Özdemir Erdoğan"
+ },
+ {
+  "id": 134,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Erkin Koray'ın 'Baba' lakabıyla anılmasını sağlayan Anadolu rock klasiklerinden biri hangisidir?",
+  "secenekler": [
+   "Islak Islak",
+   "Sarı Çizmeli Mehmet Ağa",
+   "Dağlar Dağlar",
+   "Fesuphanallah"
+  ],
+  "dogru": 3,
+  "aciklama": "Fesuphanallah"
+ },
+ {
+  "id": 135,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Sezen Aksu ve Levent Yüksel kaç yılında evlenip boşanmıştır?",
+  "secenekler": [
+   "1990'ların başında (1990-1992)",
+   "1980'lerin başında",
+   "Hiç evlenmediler",
+   "2000'lerin başında"
+  ],
+  "dogru": 0,
+  "aciklama": "1990'ların başında (1990-1992)"
+ },
+ {
+  "id": 136,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "TRT ekranlarında yıllarca 'Evet-Hayır' yarışmasını sunan efsanevi sunucu kimdir?",
+  "secenekler": [
+   "Orhan Boran",
+   "Erkan Yolaç",
+   "Cenk Koray",
+   "Halit Kıvanç"
+  ],
+  "dogru": 1,
+  "aciklama": "Erkan Yolaç"
+ },
+ {
+  "id": 137,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'İşte Öyle Bir Şey' ve 'Sevdan Olmasa' şarkılarıyla tanınan Türk pop müziğinin beyefendisi kimdir?",
+  "secenekler": [
+   "Kayahan",
+   "Erol Evgin",
+   "Necati ve Saykolar",
+   "Alpay"
+  ],
+  "dogru": 1,
+  "aciklama": "Erol Evgin"
+ },
+ {
+  "id": 138,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Ajda Pekkan'ın 1977 yılında çıkardığı ve tüm zamanların en çok satan Türkçe albümlerinden biri olan albümü hangisidir?",
+  "secenekler": [
+   "Sen Mutlu Ol",
+   "Hoşgör Sen",
+   "Süperstar",
+   "Palavra Palavra"
+  ],
+  "dogru": 2,
+  "aciklama": "Süperstar"
+ },
+ {
+  "id": 139,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Hülya Avşar ve Kaya Çilingiroğlu'nun kızlarının adı nedir?",
+  "secenekler": [
+   "Melisa",
+   "Ada",
+   "Derin",
+   "Zehra"
+  ],
+  "dogru": 3,
+  "aciklama": "Zehra"
+ },
+ {
+  "id": 140,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1990'ların unutulmaz dizisi 'Ruhsar'da Ruhsar ve Mazhar karakterlerini kimler canlandırmıştır?",
+  "secenekler": [
+   "Gülse Birsel ve Ata Demirer",
+   "Hande Ataizi ve Cem Davran",
+   "Demet Akbağ ve Yılmaz Erdoğan",
+   "Binnur Kaya ve Engin Günaydın"
+  ],
+  "dogru": 1,
+  "aciklama": "Hande Ataizi ve Cem Davran"
+ },
+ {
+  "id": 141,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Hasret' ve 'Kadınım' şarkılarıyla bilinen, bas bariton sesiyle tanınan unutulmaz sanatçımız kimdir?",
+  "secenekler": [
+   "Tanju Okan",
+   "Dario Moreno",
+   "Ayten Alpman",
+   "Berkant"
+  ],
+  "dogru": 0,
+  "aciklama": "Tanju Okan"
+ },
+ {
+  "id": 142,
+  "kategori": "Sanatçı",
+  "zorluk": "Zor",
+  "soru": "Fikret Kızılok'un 'Zaman Zaman' albümünde yer alan ve çok sevilen şarkısı hangisidir?",
+  "secenekler": [
+   "İşte Öyle Bir Şey",
+   "Gülpembe",
+   "Anlıyorsun Değil Mi",
+   "Gönül"
+  ],
+  "dogru": 3,
+  "aciklama": "Gönül"
+ },
+ {
+  "id": 143,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Cem Yılmaz ve Yılmaz Erdoğan'ın birlikte rol aldığı ve yönettiği 2005 yapımı film hangisidir?",
+  "secenekler": [
+   "Organize İşler",
+   "G.O.R.A.",
+   "Hokkabaz",
+   "Vizontele Tuuba"
+  ],
+  "dogru": 0,
+  "aciklama": "Organize İşler"
+ },
+ {
+  "id": 144,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Tatlı Hayat' dizisinde İhsan Yıldırım ve Sevinç Yıldırım çiftini canlandıran iki usta oyuncu kimdir?",
+  "secenekler": [
+   "Haluk Bilginer ve Türkan Şoray",
+   "Zeki Alasya ve Oya Aydoğan",
+   "Şener Şen ve Perran Kutman",
+   "Metin Akpınar ve Nevra Serezli"
+  ],
+  "dogru": 0,
+  "aciklama": "Haluk Bilginer ve Türkan Şoray"
+ },
+ {
+  "id": 145,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "1972 yılında yayımlanan ve Türkiye'de marş gibi benimsenen 'Memleketim' şarkısını kim seslendirmiştir?",
+  "secenekler": [
+   "Gönül Yazar",
+   "Emel Sayın",
+   "Ayten Alpman",
+   "Ajda Pekkan"
+  ],
+  "dogru": 2,
+  "aciklama": "Ayten Alpman"
+ },
+ {
+  "id": 146,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Bülent Ortaçgil'in 1974 yılında yayımlanan ilk stüdyo albümünün adı nedir?",
+  "secenekler": [
+   "2. Perde",
+   "Benimle Oynar Mısın",
+   "Oyuna Devam",
+   "Bu Şarkılar Adam Olmaz"
+  ],
+  "dogru": 1,
+  "aciklama": "Benimle Oynar Mısın"
+ },
+ {
+  "id": 147,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Acun Ilıcalı'nın 2013 yılında satın aldığı televizyon kanalı hangisidir?",
+  "secenekler": [
+   "Kanal D",
+   "TV8",
+   "Star TV",
+   "Show TV"
+  ],
+  "dogru": 1,
+  "aciklama": "TV8"
+ },
+ {
+  "id": 148,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Perihan Abla' dizisinde Perihan Abla karakterini canlandıran usta oyuncu kimdir?",
+  "secenekler": [
+   "Nevra Serezli",
+   "Perran Kutman",
+   "Adile Naşit",
+   "Ayşen Gruda"
+  ],
+  "dogru": 1,
+  "aciklama": "Perran Kutman"
+ },
+ {
+  "id": 149,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Samanyolu' (1967) şarkısıyla Türk pop tarihine geçen sanatçı kimdir?",
+  "secenekler": [
+   "Berkant",
+   "Erol Büyükburç",
+   "Alpay",
+   "Kamuran Akkor"
+  ],
+  "dogru": 0,
+  "aciklama": "Berkant"
+ },
+ {
+  "id": 150,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Zülfü Livaneli'nin Nazım Hikmet şiirinden bestelediği ünlü eseri hangisidir?",
+  "secenekler": [
+   "Karlı Kayın Ormanında",
+   "Çav Bella",
+   "Aldırma Gönül",
+   "Hasretinle Yandı Gönlüm"
+  ],
+  "dogru": 0,
+  "aciklama": "Karlı Kayın Ormanında"
+ },
+ {
+  "id": 151,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Hadise'nin 'O Ses Türkiye' yarışmasında en sık atıştığı ve ikonik ikili oluşturduğu jüri üyesi kimdir?",
+  "secenekler": [
+   "Murat Boz",
+   "Ebru Gündeş",
+   "Yıldız Tilbe",
+   "Gökhan Özoğuz"
+  ],
+  "dogru": 0,
+  "aciklama": "Murat Boz"
+ },
+ {
+  "id": 152,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Hayat Bilgisi' dizisinde Afet Öğretmen karakterini canlandıran usta sanatçı kimdir?",
+  "secenekler": [
+   "Melek Baykal",
+   "Perran Kutman",
+   "Sumru Yavrucuk",
+   "Gülben Ergen"
+  ],
+  "dogru": 1,
+  "aciklama": "Perran Kutman"
+ },
+ {
+  "id": 153,
+  "kategori": "Şarkı",
+  "zorluk": "Zor",
+  "soru": "Türkiye'de 'Kral' lakabıyla anılan ilk rock'n roll ve pop yıldızlarından olan 'Little Lucy' şarkısının sahibi kimdir?",
+  "secenekler": [
+   "Erol Büyükburç",
+   "Erkin Koray",
+   "Cem Karaca",
+   "Barış Manço"
+  ],
+  "dogru": 0,
+  "aciklama": "Erol Büyükburç"
+ },
+ {
+  "id": 154,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Edip Akbayram'ın 'Aldırma Gönül' şarkısının sözleri hangi ünlü şaire aittir?",
+  "secenekler": [
+   "Cemal Süreya",
+   "Nazım Hikmet",
+   "Orhan Veli",
+   "Sabahattin Ali"
+  ],
+  "dogru": 3,
+  "aciklama": "Sabahattin Ali"
+ },
+ {
+  "id": 155,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Athena grubunun solisti Gökhan Özoğuz'un ikiz kardeşinin adı nedir?",
+  "secenekler": [
+   "Serkan Özoğuz",
+   "Kaan Özoğuz",
+   "Hakan Özoğuz",
+   "Ozan Özoğuz"
+  ],
+  "dogru": 2,
+  "aciklama": "Hakan Özoğuz"
+ },
+ {
+  "id": 156,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Cennet Mahallesi' dizisinde Pembe ve Yunus karakterlerini hangi iki oyuncu canlandırmıştır?",
+  "secenekler": [
+   "Çağla Şıkel ve Alişan",
+   "Zeki Alasya ve Metin Akpınar",
+   "Aylin Kabasakal ve Serhat Özcan",
+   "Melek Baykal ve Müjdat Gezen"
+  ],
+  "dogru": 3,
+  "aciklama": "Melek Baykal ve Müjdat Gezen"
+ },
+ {
+  "id": 157,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Sev Kardeşim' ve 'Hayat Bayram Olsa' şarkılarıyla 1970'lere damga vuran sanatçı kimdir?",
+  "secenekler": [
+   "Nilüfer",
+   "Şenay",
+   "Hümeyra",
+   "Sezen Aksu"
+  ],
+  "dogru": 1,
+  "aciklama": "Şenay"
+ },
+ {
+  "id": 158,
+  "kategori": "Sanatçı",
+  "zorluk": "Kolay",
+  "soru": "Ceza'nın 'Yerli Plaka' albümü hangi yılda yayımlanmıştır?",
+  "secenekler": [
+   "2010",
+   "2006",
+   "2002",
+   "2015"
+  ],
+  "dogru": 1,
+  "aciklama": "2006"
+ },
+ {
+  "id": 159,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Teoman'ın 2011 yılında müziği bıraktığını açıklayıp yaklaşık bir yıl sonra geri dönmesi magazin basınında nasıl anılmıştır?",
+  "secenekler": [
+   "Teoman'ın emeklilik molası",
+   "Amerika sürgünü",
+   "Veda turnesi",
+   "Sinema geçişi"
+  ],
+  "dogru": 0,
+  "aciklama": "Teoman'ın emeklilik molası"
+ },
+ {
+  "id": 160,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Çiçek Taksi' dizisinin geçtiği taksi durağının adı nedir?",
+  "secenekler": [
+   "Boğaziçi Taksi",
+   "Neşeli Taksi",
+   "Çiçek Taksi",
+   "Akasya Durağı"
+  ],
+  "dogru": 2,
+  "aciklama": "Çiçek Taksi"
+ },
+ {
+  "id": 161,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Sessiz Gemi' şiirini besteleyip seslendiren ve 'Kördüğüm' şarkısıyla bilinen sanatçı kimdir?",
+  "secenekler": [
+   "Leman Sam",
+   "Yeni Türkü",
+   "Zuhal Olcay",
+   "Hümeyra"
+  ],
+  "dogru": 3,
+  "aciklama": "Hümeyra"
+ },
+ {
+  "id": 162,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Sagopa Kajmer'in 2004 yılında çıkardığı ve Türkçe rap tarihinin dönüm noktalarından sayılan albümü hangisidir?",
+  "secenekler": [
+   "Bir Pesimistin Gözyaşları",
+   "Kalp Hastası",
+   "Romantizma",
+   "Kötü İnsanları Tanıma Senesi"
+  ],
+  "dogru": 0,
+  "aciklama": "Bir Pesimistin Gözyaşları"
+ },
+ {
+  "id": 163,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Gülşen'in 2016 yılında Barselona'da evlendiği ünlü aranjör kimdir?",
+  "secenekler": [
+   "Erdem Kınay",
+   "Mustafa Ceceli",
+   "İskender Paydaş",
+   "Ozan Çolakoğlu"
+  ],
+  "dogru": 3,
+  "aciklama": "Ozan Çolakoğlu"
+ },
+ {
+  "id": 164,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Akasya Durağı' dizisinde 'Sinan Kaya' karakteriyle tanınan oyuncu kimdir?",
+  "secenekler": [
+   "Cezmi Baskın",
+   "Onur Şan",
+   "Zeki Alasya",
+   "Levent Ülgen"
+  ],
+  "dogru": 3,
+  "aciklama": "Levent Ülgen"
+ },
+ {
+  "id": 165,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Anlasana' ve 'Sürgün Gibi Masallarda' şarkılarıyla tanınan sanatçı kimdir?",
+  "secenekler": [
+   "İlhan İrem",
+   "Fikret Kızılok",
+   "Bülent Ortaçgil",
+   "Mazhar Alanson"
+  ],
+  "dogru": 0,
+  "aciklama": "İlhan İrem"
+ },
+ {
+  "id": 166,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Ezhel'in 2017 yılında çıkardığı ve Türk trap/rap müziğinde çığır açan albümünün adı nedir?",
+  "secenekler": [
+   "Müptezhel",
+   "Lights Out",
+   "Made in Turkey",
+   "Derdo"
+  ],
+  "dogru": 0,
+  "aciklama": "Müptezhel"
+ },
+ {
+  "id": 167,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Demet Akalın'ın 2012 yılında evlendiği ve Hira adında bir kızı olduğu eşi kimdir?",
+  "secenekler": [
+   "Oğuz Kayhan",
+   "Önder Bekensir",
+   "Okan Kurt",
+   "İbrahim Kutluay"
+  ],
+  "dogru": 2,
+  "aciklama": "Okan Kurt"
+ },
+ {
+  "id": 168,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "2000'lerin başında yayınlanan 'Yılan Hikayesi' dizisinde Memoli karakterini kim canlandırmıştır?",
+  "secenekler": [
+   "Çetin Tekindor",
+   "Mehmet Ali Alabora",
+   "Meltem Cumbul",
+   "Emre Kınay"
+  ],
+  "dogru": 1,
+  "aciklama": "Mehmet Ali Alabora"
+ },
+ {
+  "id": 169,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Dünya Dönüyor' (1968) şarkısını seslendiren ve o dönem büyük çıkış yapan sanatçı kimdir?",
+  "secenekler": [
+   "Nilüfer",
+   "Ajda Pekkan",
+   "Nükhet Duru",
+   "Sezen Aksu"
+  ],
+  "dogru": 0,
+  "aciklama": "Nilüfer"
+ },
+ {
+  "id": 170,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Sertab Erener'in 1994 yılında çıkardığı ikinci albümünün adı nedir?",
+  "secenekler": [
+   "Lâ'l",
+   "Sertab Gibi",
+   "Turuncu",
+   "Sakin Ol"
+  ],
+  "dogru": 0,
+  "aciklama": "Lâ'l"
+ },
+ {
+  "id": 171,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Eski milli basketbolcu İbrahim Kutluay ile 2005 yılında evlenen ünlü manken ve sunucu kimdir?",
+  "secenekler": [
+   "Pınar Altuğ",
+   "Çağla Şıkel",
+   "Ebru Şallı",
+   "Demet Şener"
+  ],
+  "dogru": 3,
+  "aciklama": "Demet Şener"
+ },
+ {
+  "id": 172,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Kavak Yelleri' dizisi Türkiye'nin hangi sahil kasabasında başlamıştır?",
+  "secenekler": [
+   "Seferihisar / Urla (İzmir)",
+   "Çeşme",
+   "Kaş",
+   "Bodrum"
+  ],
+  "dogru": 0,
+  "aciklama": "Seferihisar / Urla (İzmir)"
+ },
+ {
+  "id": 173,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Yollarda Bulurum Seni' şarkısı hangi sanatçının 1990'lardaki büyük hitidir?",
+  "secenekler": [
+   "Murat Kekilli",
+   "Haluk Levent",
+   "Teoman",
+   "Kıraç"
+  ],
+  "dogru": 1,
+  "aciklama": "Haluk Levent"
+ },
+ {
+  "id": 174,
+  "kategori": "Sanatçı",
+  "zorluk": "Zor",
+  "soru": "Aysel Gürel'in kızları olan iki ünlü sanatçı kimlerdir?",
+  "secenekler": [
+   "Nilüfer ve Nazan Öncel",
+   "Ajda Pekkan ve Semiramis Pekkan",
+   "Müjde Ar ve Mehtap Ar",
+   "Sezen Aksu ve Nükhet Duru"
+  ],
+  "dogru": 2,
+  "aciklama": "Müjde Ar ve Mehtap Ar"
+ },
+ {
+  "id": 175,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Pınar Altuğ'un 'Çocuklar Duymasın' dizisindeki rol arkadaşı olmayan, gerçek hayattaki eşi kimdir?",
+  "secenekler": [
+   "Tamer Karadağlı",
+   "Yağmur Atacan",
+   "Furkan Kızılay",
+   "Volkan Severcan"
+  ],
+  "dogru": 1,
+  "aciklama": "Yağmur Atacan"
+ },
+ {
+  "id": 176,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "2011 yılında başlayan 'Muhteşem Yüzyıl' dizisinde Kanuni Sultan Süleyman'ı kim canlandırmıştır?",
+  "secenekler": [
+   "Mehmet Günsür",
+   "Burak Özçivit",
+   "Halit Ergenç",
+   "Okan Yalabık"
+  ],
+  "dogru": 2,
+  "aciklama": "Halit Ergenç"
+ },
+ {
+  "id": 177,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Akdeniz Akşamları' şarkısının söz ve müziği hangi sanatçıya aittir?",
+  "secenekler": [
+   "Serhan Kelleözü (Haluk Levent yorumuyla ünlendi)",
+   "Zülfü Livaneli",
+   "Barış Manço",
+   "Onur Akın"
+  ],
+  "dogru": 0,
+  "aciklama": "Serhan Kelleözü (Haluk Levent yorumuyla ünlendi)"
+ },
+ {
+  "id": 178,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Nükhet Duru'nun 'Melankoli' şarkısının bestecisi kimdir?",
+  "secenekler": [
+   "Onno Tunç",
+   "Attila Özdemiroğlu",
+   "Ali Kocatepe",
+   "Melih Kibar"
+  ],
+  "dogru": 2,
+  "aciklama": "Ali Kocatepe"
+ },
+ {
+  "id": 179,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Tamer Karadağlı'nın 'Çocuklar Duymasın' dizisinde canlandırdığı ve 'Taş Fırın Erkeği' olarak ünlenen karakter kimdir?",
+  "secenekler": [
+   "Hüseyin",
+   "Haluk",
+   "Selami",
+   "Engin"
+  ],
+  "dogru": 1,
+  "aciklama": "Haluk"
+ },
+ {
+  "id": 180,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Muhteşem Yüzyıl' dizisinde Hürrem Sultan karakterine ilk üç sezon hayat veren oyuncu kimdir?",
+  "secenekler": [
+   "Nur Fettahoğlu",
+   "Meryem Uzerli",
+   "Vahide Perçin",
+   "Selma Ergeç"
+  ],
+  "dogru": 1,
+  "aciklama": "Meryem Uzerli"
+ },
+ {
+  "id": 181,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Sarı Odalar' şarkısı Sezen Aksu'nun hangi albümünde yer almaktadır?",
+  "secenekler": [
+   "Deliveren",
+   "Işık Doğudan Yükselir",
+   "Düğün ve Cenaze",
+   "Adı Bende Saklı"
+  ],
+  "dogru": 0,
+  "aciklama": "Deliveren"
+ },
+ {
+  "id": 182,
+  "kategori": "Sanatçı",
+  "zorluk": "Zor",
+  "soru": "Sezen Aksu'nun birçok unutulmaz şarkısında birlikte çalıştığı efsanevi aranjör ve besteci kimdir?",
+  "secenekler": [
+   "İskender Paydaş",
+   "Onno Tunç",
+   "Ozan Çolakoğlu",
+   "Erdem Kınay"
+  ],
+  "dogru": 1,
+  "aciklama": "Onno Tunç"
+ },
+ {
+  "id": 183,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Zeynep Bastık'ın pandemi döneminde çektiği ve milyonlarca izlenen akustik konser videoları nerede çekiliyordu?",
+  "secenekler": [
+   "Harbiye sahnesinde",
+   "Boğaz teknesinde",
+   "Evindeki koltukta",
+   "Kapadokya balonunda"
+  ],
+  "dogru": 2,
+  "aciklama": "Evindeki koltukta"
+ },
+ {
+  "id": 184,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Ezel' dizisinde Ömer Uçar'ın intikam almak için dönüştüğü Ezel Bayraktar karakterini kim oynamıştır?",
+  "secenekler": [
+   "Barış Falay",
+   "Kenan İmirzalıoğlu",
+   "Yiğit Özşener",
+   "Rıza Kocaoğlu"
+  ],
+  "dogru": 1,
+  "aciklama": "Kenan İmirzalıoğlu"
+ },
+ {
+  "id": 185,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Keskin Bıçak' şarkısı hangi sanatçının 2000 yılındaki albümünde yer alır?",
+  "secenekler": [
+   "Sezen Aksu",
+   "Aşkın Nur Yengi",
+   "Sertab Erener",
+   "Levent Yüksel"
+  ],
+  "dogru": 0,
+  "aciklama": "Sezen Aksu"
+ },
+ {
+  "id": 186,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Tarkan'ın birçok hit şarkısının aranjörlüğünü üstlenen ünlü müzik yapımcısı kimdir?",
+  "secenekler": [
+   "Sinan Akçıl",
+   "Ozan Çolakoğlu",
+   "Emrah Karaduman",
+   "Mustafa Ceceli"
+  ],
+  "dogru": 1,
+  "aciklama": "Ozan Çolakoğlu"
+ },
+ {
+  "id": 187,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Mabel Matiz ve Mert Demir'in 'Antidepresan' şarkısı yayınlandığında hangi platformda Türkiye rekorları kırmıştır?",
+  "secenekler": [
+   "Winamp",
+   "Napster",
+   "MySpace",
+   "Spotify"
+  ],
+  "dogru": 3,
+  "aciklama": "Spotify"
+ },
+ {
+  "id": 188,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Ezel' dizisinde Kerpeten Ali karakterini canlandıran oyuncu kimdir?",
+  "secenekler": [
+   "Haluk Bilginer",
+   "Sarp Akkaya",
+   "Ufuk Bayraktar",
+   "Barış Falay"
+  ],
+  "dogru": 3,
+  "aciklama": "Barış Falay"
+ },
+ {
+  "id": 189,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Şımarık' şarkısının söz ve müziği Tarkan ile birlikte kime aittir?",
+  "secenekler": [
+   "Aysel Gürel",
+   "Sezen Aksu",
+   "Nazan Öncel",
+   "Ozan Çolakoğlu"
+  ],
+  "dogru": 1,
+  "aciklama": "Sezen Aksu"
+ },
+ {
+  "id": 190,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Mustafa Ceceli'nin 2009 yılında çıkardığı ilk solo albümünde yer alan çıkış şarkısı hangisidir?",
+  "secenekler": [
+   "İlle de Aşk",
+   "Hastalıkta Sağlıkta",
+   "Es",
+   "Limon Çiçekleri"
+  ],
+  "dogru": 3,
+  "aciklama": "Limon Çiçekleri"
+ },
+ {
+  "id": 191,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Kıvanç Tatlıtuğ'un 'Aşk-ı Memnu' dizisinde canlandırdığı Behlül karakterinin dizi sonunda mezar başında söylediği meşhur cümle nedir?",
+  "secenekler": [
+   "Her şey bitti",
+   "Elveda Bihter",
+   "Behlül kaçar",
+   "Affet beni amca"
+  ],
+  "dogru": 2,
+  "aciklama": "Behlül kaçar"
+ },
+ {
+  "id": 192,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Kuzey Güney' dizisinde Kuzey Tekinoğlu karakterini canlandıran oyuncu kimdir?",
+  "secenekler": [
+   "Kıvanç Tatlıtuğ",
+   "Bade İşçil",
+   "Buğra Gülsoy",
+   "Öykü Karayel"
+  ],
+  "dogru": 0,
+  "aciklama": "Kıvanç Tatlıtuğ"
+ },
+ {
+  "id": 193,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Dudu' şarkısı Tarkan'ın kaç yılında çıkardığı mini albümüne adını vermiştir?",
+  "secenekler": [
+   "2003",
+   "2010",
+   "1999",
+   "2006"
+  ],
+  "dogru": 0,
+  "aciklama": "2003"
+ },
+ {
+  "id": 194,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Yalın'ın 2004 yılında çıkış yaptığı ilk albümünün ve şarkısının adı nedir?",
+  "secenekler": [
+   "Her Şey Sensin",
+   "Ben Bugün",
+   "Bir Bakmışsın - Küçücüğüm",
+   "Ellerine Sağlık - Zalim"
+  ],
+  "dogru": 3,
+  "aciklama": "Ellerine Sağlık - Zalim"
+ },
+ {
+  "id": 195,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Bülent Ersoy'un Türk sanat müziği ve magazin dünyasındaki efsanevi lakabı nedir?",
+  "secenekler": [
+   "Minik Serçe",
+   "İmparator",
+   "Süperstar",
+   "Diva"
+  ],
+  "dogru": 3,
+  "aciklama": "Diva"
+ },
+ {
+  "id": 196,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Çukur' dizisinin geçtiği İstanbul'un kurgusal mahallesi aslında hangi semtte çekilmiştir?",
+  "secenekler": [
+   "Kadıköy",
+   "Üsküdar",
+   "Beşiktaş",
+   "Balat"
+  ],
+  "dogru": 3,
+  "aciklama": "Balat"
+ },
+ {
+  "id": 197,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Aya Benzer' şarkısı Mustafa Sandal'ın hangi albümünde yer almaktadır?",
+  "secenekler": [
+   "Gölgede Aynı",
+   "Suç Bende",
+   "Akışına Bırak",
+   "Detay"
+  ],
+  "dogru": 3,
+  "aciklama": "Detay"
+ },
+ {
+  "id": 198,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Gökhan Türkmen'in 2008 yılında internette viral olarak tanındığı ilk şarkısı hangisidir?",
+  "secenekler": [
+   "Çatı Katı",
+   "Sen İstanbul'sun",
+   "Bitmesin",
+   "Büyük İnsan"
+  ],
+  "dogru": 3,
+  "aciklama": "Büyük İnsan"
+ },
+ {
+  "id": 199,
+  "kategori": "Magazin",
+  "zorluk": "Kolay",
+  "soru": "İbrahim Tatlıses'in müzik ve magazin dünyasındaki meşhur lakabı nedir?",
+  "secenekler": [
+   "Kral",
+   "Diva",
+   "İmparator",
+   "Baba"
+  ],
+  "dogru": 2,
+  "aciklama": "İmparator"
+ },
+ {
+  "id": 200,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Çukur' dizisinde Yamaç Koçovalı karakterini canlandıran oyuncu kimdir?",
+  "secenekler": [
+   "Erkan Kolçak Köstendil",
+   "Rıza Kocaoğlu",
+   "Necip Memili",
+   "Aras Bulut İynemli"
+  ],
+  "dogru": 3,
+  "aciklama": "Aras Bulut İynemli"
+ },
+ {
+  "id": 201,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'İsyankar' şarkısı hangi sanatçının 2004 yılında çıkardığı hit parçadır?",
+  "secenekler": [
+   "Mustafa Sandal",
+   "Serdar Ortaç",
+   "Kenan Doğulu",
+   "Tarkan"
+  ],
+  "dogru": 0,
+  "aciklama": "Mustafa Sandal"
+ },
+ {
+  "id": 202,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Emre Aydın'ın 2006 yılında çıkardığı ve büyük başarı yakaladığı ilk solo albümü hangisidir?",
+  "secenekler": [
+   "Kağıt Evler",
+   "Beni Biraz Böyle Hatırla",
+   "Afili Yalnızlık",
+   "Eylül Geldi Sonra"
+  ],
+  "dogru": 2,
+  "aciklama": "Afili Yalnızlık"
+ },
+ {
+  "id": 203,
+  "kategori": "Magazin",
+  "zorluk": "Kolay",
+  "soru": "Müslüm Gürses'in hayranları tarafından anıldığı efsanevi hitap nedir?",
+  "secenekler": [
+   "Süperstar",
+   "Müslüm Baba",
+   "Megastar",
+   "İmparator"
+  ],
+  "dogru": 1,
+  "aciklama": "Müslüm Baba"
+ },
+ {
+  "id": 204,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "Yılmaz Erdoğan'ın kurucusu olduğu ve birçok genç komedyeni yetiştiren tiyatro/ekip hangisidir?",
+  "secenekler": [
+   "Oyun Atölyesi",
+   "Moda Sahnesi",
+   "DOT",
+   "BKM (Beşiktaş Kültür Merkezi)"
+  ],
+  "dogru": 3,
+  "aciklama": "BKM (Beşiktaş Kültür Merkezi)"
+ },
+ {
+  "id": 205,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Beni Unut' ve 'Dansöz' şarkıları hangi sanatçının 2000'lerdeki hitleridir?",
+  "secenekler": [
+   "Mustafa Sandal",
+   "Serdar Ortaç",
+   "Sinan Akçıl",
+   "Murat Dalkılıç"
+  ],
+  "dogru": 1,
+  "aciklama": "Serdar Ortaç"
+ },
+ {
+  "id": 206,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Mor ve Ötesi grubunun 2004 yılında yayımlanan ve 'Cambaz' ile 'Bir Derdim Var'ı içeren albümü hangisidir?",
+  "secenekler": [
+   "Gül Kendine",
+   "Masumiyetin Ziyan Olmaz",
+   "Büyük Düşler",
+   "Dünya Yalan Söylüyor"
+  ],
+  "dogru": 3,
+  "aciklama": "Dünya Yalan Söylüyor"
+ },
+ {
+  "id": 207,
+  "kategori": "Magazin",
+  "zorluk": "Kolay",
+  "soru": "Tarkan'ın Türk ve dünya basınında kullanılan meşhur unvanı nedir?",
+  "secenekler": [
+   "Popstar",
+   "Süperstar",
+   "Hiperstar",
+   "Megastar"
+  ],
+  "dogru": 3,
+  "aciklama": "Megastar"
+ },
+ {
+  "id": 208,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "Ali Sunal'ın moderatörlüğünde Show TV'de uzun yıllar yayınlanan skeç-komedi programının adı nedir?",
+  "secenekler": [
+   "Çok Güzel Hareketler Bunlar",
+   "Komedi Dükkanı",
+   "Olacak O Kadar",
+   "Güldür Güldür Show"
+  ],
+  "dogru": 3,
+  "aciklama": "Güldür Güldür Show"
+ },
+ {
+  "id": 209,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Poşet' ve 'Şıkır Şıkır' şarkılarıyla 2010'larda listelerin zirvesinde yer alan sanatçı kimdir?",
+  "secenekler": [
+   "Serdar Ortaç",
+   "Hande Yener",
+   "Gülşen",
+   "Demet Akalın"
+  ],
+  "dogru": 0,
+  "aciklama": "Serdar Ortaç"
+ },
+ {
+  "id": 210,
+  "kategori": "Sanatçı",
+  "zorluk": "Zor",
+  "soru": "Kargo grubunun 1996 yılında çıkardığı 'Yarına Ne Kaldı' albümündeki en bilinen şarkısı hangisidir?",
+  "secenekler": [
+   "Yıldızların Altında",
+   "Şairin Elinde",
+   "Yüzleşme",
+   "Boğaziçi"
+  ],
+  "dogru": 2,
+  "aciklama": "Yüzleşme"
+ },
+ {
+  "id": 211,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Zeki Müren'in Türk müziğindeki unutulmaz unvanı nedir?",
+  "secenekler": [
+   "Altın Ses",
+   "Sanat Ayı",
+   "Minik Serçe",
+   "Sanat Güneşi"
+  ],
+  "dogru": 3,
+  "aciklama": "Sanat Güneşi"
+ },
+ {
+  "id": 212,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "Tolga Çevik'in yönetmen Fırat Parlak'ın direktörlüğünde doğaçlama oynadığı sahne şovunun adı nedir?",
+  "secenekler": [
+   "Konuşanlar",
+   "Beyaz Show",
+   "Güldür Güldür",
+   "Komedi Dükkanı / Tolgshow"
+  ],
+  "dogru": 3,
+  "aciklama": "Komedi Dükkanı / Tolgshow"
+ },
+ {
+  "id": 213,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Türkan' şarkısı 2012 yılında hangi sanatçı tarafından seslendirilmiş ve büyük ödüller kazanmıştır?",
+  "secenekler": [
+   "Hande Yener",
+   "Demet Akalın",
+   "Gülşen",
+   "Hadise"
+  ],
+  "dogru": 1,
+  "aciklama": "Demet Akalın"
+ },
+ {
+  "id": 214,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Gripin grubunun 2004 yılında yayımlanan ilk albümünün adı nedir?",
+  "secenekler": [
+   "M.S. 05.03.2010",
+   "Gripin",
+   "Hikayeler Anlatıldı",
+   "Yalnızlığın Çaresini Bulmuşlar"
+  ],
+  "dogru": 2,
+  "aciklama": "Hikayeler Anlatıldı"
+ },
+ {
+  "id": 215,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Barış Manço'nun 1991 yılında aldığı ve Türkiye'de çok az sanatçıya verilen unvan nedir?",
+  "secenekler": [
+   "Devlet Sanatçısı",
+   "İmparator",
+   "Megastar",
+   "Onursal Başkan"
+  ],
+  "dogru": 0,
+  "aciklama": "Devlet Sanatçısı"
+ },
+ {
+  "id": 216,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "Levent Kırca'nın toplumsal olayları mizahi dille ele aldığı efsanevi televizyon programının adı nedir?",
+  "secenekler": [
+   "Bizimkiler",
+   "Olacak O Kadar",
+   "Bir Demet Tiyatro",
+   "Kaygısızlar"
+  ],
+  "dogru": 1,
+  "aciklama": "Olacak O Kadar"
+ },
+ {
+  "id": 217,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Kırmızı' şarkısı Hande Yener'in hangi albümünde yer almaktadır?",
+  "secenekler": [
+   "Sen Yoluna Ben Yoluma",
+   "Senden İbaret",
+   "Apayrı",
+   "Aşk Kadın Ruhundan Anlamıyor"
+  ],
+  "dogru": 3,
+  "aciklama": "Aşk Kadın Ruhundan Anlamıyor"
+ },
+ {
+  "id": 218,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Model grubunun 2011 yılında 'Değmesin Ellerimiz' şarkısıyla patlama yaptığı albümü hangisidir?",
+  "secenekler": [
+   "Diğer Masallar",
+   "Levlâ'nın Hikayesi",
+   "Mey",
+   "Perili Sirk"
+  ],
+  "dogru": 0,
+  "aciklama": "Diğer Masallar"
+ },
+ {
+  "id": 219,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "1990'ların ünlü magazin programı 'Pazar Keyfi'ni uzun yıllar sunan ünlü sunucu kimdir?",
+  "secenekler": [
+   "Burcu Esmersoy",
+   "Ece Erken",
+   "Şebnem Dönmez",
+   "Saba Tümer"
+  ],
+  "dogru": 2,
+  "aciklama": "Şebnem Dönmez"
+ },
+ {
+  "id": 220,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "Yılmaz Erdoğan ve Demet Akbağ'ın Mükremin Çıtır ve Lütfiye Çıtır karakterleriyle efsaneleştiği dizi hangisidir?",
+  "secenekler": [
+   "Sen Hiç Ateşböceği Gördün Mü?",
+   "Otogargara",
+   "Bir Demet Tiyatro",
+   "Bana Bir Şeyhler Oluyor"
+  ],
+  "dogru": 2,
+  "aciklama": "Bir Demet Tiyatro"
+ },
+ {
+  "id": 221,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Romeo' şarkısı Hande Yener'in 2007 yılında çıkardığı hangi albümün hit şarkısıdır?",
+  "secenekler": [
+   "Nasıl Delirdim?",
+   "Hipnoz",
+   "Teşekkürler",
+   "Apayrı"
+  ],
+  "dogru": 0,
+  "aciklama": "Nasıl Delirdim?"
+ },
+ {
+  "id": 222,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Yüksek Sadakat grubunun 2011 Eurovision Şarkı Yarışması'nda seslendirdiği şarkı hangisidir?",
+  "secenekler": [
+   "Live It Up",
+   "Haydi Gel İçelim",
+   "Belki Üstümüzden Bir Kuş Geçer",
+   "Kafile"
+  ],
+  "dogru": 0,
+  "aciklama": "Live It Up"
+ },
+ {
+  "id": 223,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Kahkahasıyla tanınan ve 'Bayan Kahkaha' lakabıyla anılan ünlü televizyon sunucusu kimdir?",
+  "secenekler": [
+   "Esra Erol",
+   "Zahide Yetiş",
+   "Müge Anlı",
+   "Saba Tümer"
+  ],
+  "dogru": 3,
+  "aciklama": "Saba Tümer"
+ },
+ {
+  "id": 224,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1990'ların kült absürt komedi dizisi 'Kaygısızlar'da Memnun Kaygısız karakterini kim canlandırmıştır?",
+  "secenekler": [
+   "Ayşen Gruda",
+   "Halit Akçatepe",
+   "Şoray Uzun",
+   "Ercan Yazgan"
+  ],
+  "dogru": 3,
+  "aciklama": "Ercan Yazgan"
+ },
+ {
+  "id": 225,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Yurtta Aşk Cihanda Aşk' şarkısı Gülşen'in kaç yılında yayımlanan albümünün çıkış şarkısıdır?",
+  "secenekler": [
+   "2004",
+   "2006",
+   "2008",
+   "2010"
+  ],
+  "dogru": 1,
+  "aciklama": "2006"
+ },
+ {
+  "id": 226,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Can Bonomo'nun 2012 Eurovision Şarkı Yarışması'nda Türkiye'yi temsil ettiği şarkının adı nedir?",
+  "secenekler": [
+   "Love Me Back",
+   "Meczup",
+   "Bana Bir Saz Verin",
+   "Dem"
+  ],
+  "dogru": 0,
+  "aciklama": "Love Me Back"
+ },
+ {
+  "id": 227,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Murat Boz'un uzun yıllar menajerliğini ve sevgililiğini yapan ünlü isim kimdir?",
+  "secenekler": [
+   "Aslı Enver",
+   "Burcu Özberk",
+   "Eliz Sakuçoğlu",
+   "Hadise"
+  ],
+  "dogru": 2,
+  "aciklama": "Eliz Sakuçoğlu"
+ },
+ {
+  "id": 228,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "2000'lerin kült filmi 'Babam ve Oğlum'un yönetmeni ve senaristi kimdir?",
+  "secenekler": [
+   "Ferzan Özpetek",
+   "Nuri Bilge Ceylan",
+   "Çağan Irmak",
+   "Zeki Demirkubuz"
+  ],
+  "dogru": 2,
+  "aciklama": "Çağan Irmak"
+ },
+ {
+  "id": 229,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Dan Dan' ve 'Bir İhtimal Biliyorum' şarkıları hangi sanatçıya aittir?",
+  "secenekler": [
+   "Gülşen",
+   "Hadise",
+   "Simge",
+   "Sıla"
+  ],
+  "dogru": 0,
+  "aciklama": "Gülşen"
+ },
+ {
+  "id": 230,
+  "kategori": "Sanatçı",
+  "zorluk": "Zor",
+  "soru": "Şebnem Paker'in 1997 Eurovision Şarkı Yarışması'nda üçüncü olduğu efsanevi şarkının adı nedir?",
+  "secenekler": [
+   "Dinle",
+   "Beşinci Mevsim",
+   "Sev",
+   "Vazgeç"
+  ],
+  "dogru": 0,
+  "aciklama": "Dinle"
+ },
+ {
+  "id": 231,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Murat Boz ve Aslı Enver hangi film setinde tanışarak ilişkilerine başlamıştır?",
+  "secenekler": [
+   "Kardeşim Benim",
+   "Dönerse Senindir",
+   "Öldür Beni Sevgilim",
+   "Hadi İnşallah"
+  ],
+  "dogru": 0,
+  "aciklama": "Kardeşim Benim"
+ },
+ {
+  "id": 232,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Issız Adam' filmiyle 2008 yılında 'Anlamazdın' şarkısını yeniden listelerin zirvesine taşıyan yönetmen kimdir?",
+  "secenekler": [
+   "Çağan Irmak",
+   "Yavuz Turgul",
+   "Ömer Faruk Sorak",
+   "Mustafa Altıoklar"
+  ],
+  "dogru": 0,
+  "aciklama": "Çağan Irmak"
+ },
+ {
+  "id": 233,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Vur Kadehi Ustaya' şarkısı Sıla'nın hangi albümünde yer almaktadır?",
+  "secenekler": [
+   "Vaveyla",
+   "Yeni Ay",
+   "Konuşmadığımız Şeyler Var",
+   "İmza"
+  ],
+  "dogru": 0,
+  "aciklama": "Vaveyla"
+ },
+ {
+  "id": 234,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Burak Kut'un 1994 yılında çıkardığı ve 'Bebeto' lakabını aldığı ilk albümü hangisidir?",
+  "secenekler": [
+   "Komple",
+   "Küçük Prens",
+   "Benimle Oynama / Çılgınım",
+   "Nereden Geldim Nerelere Gideceğim"
+  ],
+  "dogru": 2,
+  "aciklama": "Benimle Oynama / Çılgınım"
+ },
+ {
+  "id": 235,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Can Yaman'ın Türkiye'den sonra kariyerine devam ettiği ve büyük hayran kitlesi edindiği Avrupa ülkesi hangisidir?",
+  "secenekler": [
+   "Almanya",
+   "Fransa",
+   "İtalya",
+   "İspanya"
+  ],
+  "dogru": 2,
+  "aciklama": "İtalya"
+ },
+ {
+  "id": 236,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1996 yapımı 'Eşkıya' filminde Baran karakterini canlandıran usta sanatçımız kimdir?",
+  "secenekler": [
+   "Kamran Usluer",
+   "Kayhan Yıldızoğlu",
+   "Şener Şen",
+   "Uğur Yücel"
+  ],
+  "dogru": 2,
+  "aciklama": "Şener Şen"
+ },
+ {
+  "id": 237,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Kafa' ve 'Acısa da Öldürmez' şarkıları hangi sanatçının 2010 tarihli 'Konuşmadığımız Şeyler Var' albümündedir?",
+  "secenekler": [
+   "Sıla",
+   "Göksel",
+   "Işın Karaca",
+   "Funda Arar"
+  ],
+  "dogru": 0,
+  "aciklama": "Sıla"
+ },
+ {
+  "id": 238,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Rafet El Roman'ın 1995 yılında Almanya'dan Türkiye'ye gelerek çıkardığı ilk albümünün adı nedir?",
+  "secenekler": [
+   "Hayat Hüzünlü",
+   "En Güzel Günler Senin Olsun",
+   "Aşk-ı Virane",
+   "Gençliğin Gözyaşı"
+  ],
+  "dogru": 3,
+  "aciklama": "Gençliğin Gözyaşı"
+ },
+ {
+  "id": 239,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "1990'larda 'Çılgın Bediş' dizisinde Bediş karakterini canlandıran ünlü oyuncu ve şarkıcı kimdir?",
+  "secenekler": [
+   "Sonay Aydın",
+   "Yonca Evcimik",
+   "Başak Sayan",
+   "Çiçek Dilligil"
+  ],
+  "dogru": 1,
+  "aciklama": "Yonca Evcimik"
+ },
+ {
+  "id": 240,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "2000'lerde gençlerin profillerine şarkı sözü ve duygusal durum yazdığı popüler mesajlaşma uygulaması hangisidir?",
+  "secenekler": [
+   "WhatsApp",
+   "Discord",
+   "MSN Messenger",
+   "Telegram"
+  ],
+  "dogru": 2,
+  "aciklama": "MSN Messenger"
+ },
+ {
+  "id": 241,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Depresyondayım' şarkısıyla 2001 yılında büyük yankı uyandıran kadın pop sanatçısı kimdir?",
+  "secenekler": [
+   "Şebnem Ferah",
+   "Nil Karaibrahimgil",
+   "Göksel",
+   "Özlem Tekin"
+  ],
+  "dogru": 2,
+  "aciklama": "Göksel"
+ },
+ {
+  "id": 242,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Yaşar'ın 1996 yılında çıkardığı ve 'Kumralım' şarkısını barındıran ilk albümü hangisidir?",
+  "secenekler": [
+   "Esirinim",
+   "Divane",
+   "Sevda Sinemalarda",
+   "Masal"
+  ],
+  "dogru": 1,
+  "aciklama": "Divane"
+ },
+ {
+  "id": 243,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Nükhet Duru'nun tayt modasıyla ilgili yaptığı açıklamalar hangi yıllarda sosyal medyada sıkça gündem olmuştur?",
+  "secenekler": [
+   "1980'ler",
+   "1990'lar",
+   "2020'ler",
+   "1970'ler"
+  ],
+  "dogru": 2,
+  "aciklama": "2020'ler"
+ },
+ {
+  "id": 244,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1990'larda Türkiye'de internet kafelerin en popüler çok oyunculu nişancı oyunu hangisiydi?",
+  "secenekler": [
+   "Counter-Strike (Half-Life)",
+   "PUBG",
+   "League of Legends",
+   "Valorant"
+  ],
+  "dogru": 0,
+  "aciklama": "Counter-Strike (Half-Life)"
+ },
+ {
+  "id": 245,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Organize İşler Bunlar' şarkısını Nil Karaibrahimgil hangi film için seslendirmiştir?",
+  "secenekler": [
+   "Vizontele",
+   "Organize İşler",
+   "G.O.R.A.",
+   "Hokkabaz"
+  ],
+  "dogru": 1,
+  "aciklama": "Organize İşler"
+ },
+ {
+  "id": 246,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Feridun Düzağaç'ın 2003 yılında yayımlanan 'Orijinal Alt Yazılı' albümündeki en ünlü şarkısı hangisidir?",
+  "secenekler": [
+   "Lavinya",
+   "Beni Bırakma",
+   "Dipteyim Sondayım Depresyondayım",
+   "Alev Alev"
+  ],
+  "dogru": 3,
+  "aciklama": "Alev Alev"
+ },
+ {
+  "id": 247,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Sinan Akçıl'ın 2009 yılında Türkiye'yi temsil eden Hadise'nin 'Düm Tek Tek' şarkısındaki rolü nedir?",
+  "secenekler": [
+   "Klip yönetmeni",
+   "Geri vokal",
+   "Dansçı",
+   "Söz ve müzik yazarı"
+  ],
+  "dogru": 3,
+  "aciklama": "Söz ve müzik yazarı"
+ },
+ {
+  "id": 248,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1990'larda okullarda öğrencilerin birbirine hatıra yazdırdığı defterlere ne ad verilirdi?",
+  "secenekler": [
+   "Günlük",
+   "Ajanda",
+   "Anı Defteri",
+   "Fihrist"
+  ],
+  "dogru": 2,
+  "aciklama": "Anı Defteri"
+ },
+ {
+  "id": 249,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Bütün Kızlar Toplandık' şarkısı Nil Karaibrahimgil'in hangi albümünde yer alır?",
+  "secenekler": [
+   "Tek Taşımı Kendim Aldım",
+   "Ben Buraya Çıplak Geldim",
+   "Nil FM",
+   "Nil Dünyası"
+  ],
+  "dogru": 2,
+  "aciklama": "Nil FM"
+ },
+ {
+  "id": 250,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Kıraç'ın 1998 yılında çıkardığı ilk albümünün adı nedir?",
+  "secenekler": [
+   "Bir Garip Aşk Bestesi",
+   "Zaman",
+   "Kayıp Şehir",
+   "Deli Düş"
+  ],
+  "dogru": 3,
+  "aciklama": "Deli Düş"
+ },
+ {
+  "id": 251,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Edis'in 2021 yılında yayımlanan ve yaz aylarına damga vuran 'Martılar' şarkısının klibi nerede çekilmiştir?",
+  "secenekler": [
+   "Eyfel Kulesi'nde",
+   "Kilyos sahilinde",
+   "Times Meydanı'nda",
+   "Kapadokya'da"
+  ],
+  "dogru": 1,
+  "aciklama": "Kilyos sahilinde"
+ },
+ {
+  "id": 252,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "2000'li yıllarda Türkiye'de çıkan ve mizah dergisi kültürünün zirvesini temsil eden dergi hangisidir?",
+  "secenekler": [
+   "Penguen / Uykusuz / Leman",
+   "Akbaba",
+   "Gırgır (1970'ler)",
+   "Markopaşa"
+  ],
+  "dogru": 0,
+  "aciklama": "Penguen / Uykusuz / Leman"
+ },
+ {
+  "id": 253,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Bu Aşk Fazla Sana' ve 'Bize Kalan' şarkıları hangi rock grubunun klasiklerindendir?",
+  "secenekler": [
+   "Şebnem Ferah",
+   "Vega",
+   "Kargo",
+   "Duman"
+  ],
+  "dogru": 0,
+  "aciklama": "Şebnem Ferah"
+ },
+ {
+  "id": 254,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Özlem Tekin'in 1996 yılında çıkardığı ve 'Aşk Her Şeyi Affeder Mi?' şarkısını içeren ilk albümü hangisidir?",
+  "secenekler": [
+   "Öz",
+   "Kime Ne",
+   "Tek Başıma",
+   "Laubali"
+  ],
+  "dogru": 1,
+  "aciklama": "Kime Ne"
+ },
+ {
+  "id": 255,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Aleyna Tilki'nin 'Sen Olsan Bari' klibindeki ikonik oyuncağı nedir?",
+  "secenekler": [
+   "Sarı ördek",
+   "Mavi araba",
+   "Kırmızı balon",
+   "Pembe peluş ayı"
+  ],
+  "dogru": 3,
+  "aciklama": "Pembe peluş ayı"
+ },
+ {
+  "id": 256,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1990'ların ünlü gençlik dergisi ve poster kaynağı olan dergi hangisidir?",
+  "secenekler": [
+   "National Geographic",
+   "Blue Jean / Hey Girl",
+   "Atlas",
+   "Bilim ve Teknik"
+  ],
+  "dogru": 1,
+  "aciklama": "Blue Jean / Hey Girl"
+ },
+ {
+  "id": 257,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Senden Daha Güzel' ve 'Her Şeyi Yak' yorumlarıyla tanınan rock grubu hangisidir?",
+  "secenekler": [
+   "maNga",
+   "Athena",
+   "Duman",
+   "Mor ve Ötesi"
+  ],
+  "dogru": 2,
+  "aciklama": "Duman"
+ },
+ {
+  "id": 258,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Işın Karaca'nın 2001 yılında Sezen Aksu desteğiyle çıkardığı ilk albümünün adı nedir?",
+  "secenekler": [
+   "İçinde Aşk Var",
+   "Başka",
+   "Uyanış",
+   "Anadilim Aşk"
+  ],
+  "dogru": 3,
+  "aciklama": "Anadilim Aşk"
+ },
+ {
+  "id": 259,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "İbrahim Tatlıses'in 2011 yılında uğradığı silahlı saldırı sonrasında yıllar sonra ekranlara döndüğü program hangisidir?",
+  "secenekler": [
+   "İbo Show",
+   "Şarkılar Bizi Söyler",
+   "O Ses Türkiye",
+   "Beyaz Show"
+  ],
+  "dogru": 0,
+  "aciklama": "İbo Show"
+ },
+ {
+  "id": 260,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "Türk pop müziğinin en prestijli ödül törenlerinden biri olan ve Kral TV tarafından düzenlenen ödüllerin adı nedir?",
+  "secenekler": [
+   "Altın Kelebek",
+   "Afife Tiyatro Ödülleri",
+   "Kral Türkiye Müzik Ödülleri",
+   "Sadri Alışık Ödülleri"
+  ],
+  "dogru": 2,
+  "aciklama": "Kral Türkiye Müzik Ödülleri"
+ },
+ {
+  "id": 261,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Öpücük' ve 'Senden Benden Bizden' şarkıları hangi grubun 2000'lerdeki hitleridir?",
+  "secenekler": [
+   "Athena",
+   "Gripin",
+   "Yüksek Sadakat",
+   "Pinhani"
+  ],
+  "dogru": 0,
+  "aciklama": "Athena"
+ },
+ {
+  "id": 262,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Funda Arar'ın 2000 yılında çıkardığı ilk albümünün adı nedir?",
+  "secenekler": [
+   "Alagül",
+   "Sevda Yanığı",
+   "Sevgilerde",
+   "Son Dans"
+  ],
+  "dogru": 2,
+  "aciklama": "Sevgilerde"
+ },
+ {
+  "id": 263,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Sibel Can, Hakan Altun ve Hüsnü Şenlendirici'nin birlikte sunduğu müzik-eğlence programının adı nedir?",
+  "secenekler": [
+   "İbo Show",
+   "Şarkılar Bizi Söyler",
+   "Müzik Kutusu",
+   "Akustikhane"
+  ],
+  "dogru": 1,
+  "aciklama": "Şarkılar Bizi Söyler"
+ },
+ {
+  "id": 264,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "Hürriyet gazetesi tarafından 1972'den beri düzenlenen televizyon ve müzik ödüllerinin adı nedir?",
+  "secenekler": [
+   "Altın Portakal",
+   "Altın Koza",
+   "Altın Kelebek Ödülleri",
+   "MÜ-YAP Ödülleri"
+  ],
+  "dogru": 2,
+  "aciklama": "Altın Kelebek Ödülleri"
+ },
+ {
+  "id": 265,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Hele Bi Gel' ve 'Beni Al' şarkılarıyla Kavak Yelleri dizisinin müziklerini yapan grup hangisidir?",
+  "secenekler": [
+   "Badem",
+   "Pinhani",
+   "Gece Yolcuları",
+   "Gripin"
+  ],
+  "dogru": 1,
+  "aciklama": "Pinhani"
+ },
+ {
+  "id": 266,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Zara'nın asıl adı nedir?",
+  "secenekler": [
+   "Zeynep Yılmaz",
+   "Ayşe Demir",
+   "Fatma Kaya",
+   "Neşe Yılmaz"
+  ],
+  "dogru": 3,
+  "aciklama": "Neşe Yılmaz"
+ },
+ {
+  "id": 267,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "2000'lerin başında 'Popstar Alaturka' jürisinde Bülent Ersoy, Orhan Gencebay ve Armağan Çağlayan ile yer alan ünlü sanatçı kimdir?",
+  "secenekler": [
+   "Ebru Gündeş",
+   "Ajda Pekkan",
+   "Nükhet Duru",
+   "Sezen Aksu"
+  ],
+  "dogru": 0,
+  "aciklama": "Ebru Gündeş"
+ },
+ {
+  "id": 268,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "İstanbul'da açık hava konserlerinin en prestijli mekanı olarak kabul edilen yer neresidir?",
+  "secenekler": [
+   "Zorlu PSM",
+   "Bostancı Gösteri Merkezi",
+   "Harbiye Cemil Topuzlu Açıkhava Tiyatrosu",
+   "Volkswagen Arena"
+  ],
+  "dogru": 2,
+  "aciklama": "Harbiye Cemil Topuzlu Açıkhava Tiyatrosu"
+ },
+ {
+  "id": 269,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Sen Ağlama' (2007 rock cover) ve 'Kara Sevda' gibi şarkılarıyla bilinen rock grubu hangisidir?",
+  "secenekler": [
+   "Badem",
+   "Zakkum",
+   "Kolpa",
+   "Seksendört"
+  ],
+  "dogru": 0,
+  "aciklama": "Badem"
+ },
+ {
+  "id": 270,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Göksel'in 1997 yılında çıkardığı ve 'Sabır' şarkısıyla tanındığı ilk albümü hangisidir?",
+  "secenekler": [
+   "Yollar",
+   "Körebe",
+   "Arka Bahçem",
+   "Söz Ver"
+  ],
+  "dogru": 0,
+  "aciklama": "Yollar"
+ },
+ {
+  "id": 271,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Armağan Çağlayan'ın YouTube kanalında konuklarıyla yaptığı ve çok izlenen röportaj serisinin adı nedir?",
+  "secenekler": [
+   "Konuşanlar",
+   "Katarsis",
+   "Dur Bi Dinle / Gör Beni",
+   "İbrahim Selim ile Bu Gece"
+  ],
+  "dogru": 2,
+  "aciklama": "Dur Bi Dinle / Gör Beni"
+ },
+ {
+  "id": 272,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "2000'li yıllarda albüm satış rakamlarına göre 'Diamond', 'Platin' ve 'Altın' ödülleri veren müzik meslek birliği hangisidir?",
+  "secenekler": [
+   "MÜ-YAP",
+   "MESAM",
+   "MSG",
+   "MÜYORBİR"
+  ],
+  "dogru": 0,
+  "aciklama": "MÜ-YAP"
+ },
+ {
+  "id": 273,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Anason' ve 'Ben Böyleyim' şarkılarıyla tanınan rock grubu hangisidir?",
+  "secenekler": [
+   "Duman",
+   "Redd",
+   "Zakkum",
+   "Gece"
+  ],
+  "dogru": 2,
+  "aciklama": "Zakkum"
+ },
+ {
+  "id": 274,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Candan Erçetin'in 1995 yılında çıkardığı ilk albümünün adı nedir?",
+  "secenekler": [
+   "Elbette",
+   "Hazırım",
+   "Çapkın",
+   "Sevdim Sevilmedim"
+  ],
+  "dogru": 1,
+  "aciklama": "Hazırım"
+ },
+ {
+  "id": 275,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Hasan Can Kaya'nın önce YouTube'da başlayıp sonra Exxen'e geçen ünlü komedi-sohbet programının adı nedir?",
+  "secenekler": [
+   "Güldür Güldür",
+   "Konuşanlar",
+   "Tolga Show",
+   "Çok Güzel Hareketler"
+  ],
+  "dogru": 1,
+  "aciklama": "Konuşanlar"
+ },
+ {
+  "id": 276,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1990'ların sonunda korsan kaset ve CD ile mücadele için albüm kapaklarına yapıştırılan parlak etikete ne ad verilirdi?",
+  "secenekler": [
+   "Bandrol",
+   "Hologram pul",
+   "Etiket",
+   "Barkod"
+  ],
+  "dogru": 0,
+  "aciklama": "Bandrol"
+ },
+ {
+  "id": 277,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Ölürüm Hasretinle' şarkısıyla 2005 yılında büyük çıkış yakalayan grup hangisidir?",
+  "secenekler": [
+   "Model",
+   "Gripin",
+   "Seksendört",
+   "Kolpa"
+  ],
+  "dogru": 2,
+  "aciklama": "Seksendört"
+ },
+ {
+  "id": 278,
+  "kategori": "Sanatçı",
+  "zorluk": "Zor",
+  "soru": "Candan Erçetin'in uzun yıllar öğretmenlik ve yöneticilik yaptığı köklü eğitim kurumu hangisidir?",
+  "secenekler": [
+   "Robert Kolej",
+   "İstanbul Erkek Lisesi",
+   "Galatasaray Lisesi",
+   "Kabataş Erkek Lisesi"
+  ],
+  "dogru": 2,
+  "aciklama": "Galatasaray Lisesi"
+ },
+ {
+  "id": 279,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Gökhan Çınar'ın psikolojik derinlikli konuk söyleşileri yaptığı ünlü dijital programının adı nedir?",
+  "secenekler": [
+   "Katarsis",
+   "Mevzular Açık Mikrofon",
+   "FluTV",
+   "140journos"
+  ],
+  "dogru": 0,
+  "aciklama": "Katarsis"
+ },
+ {
+  "id": 280,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "2000'li yıllarda cep telefonlarına zil sesi (melodi) indirmek için dergi ve televizyonlarda verilen kodlu servislere ne denirdi?",
+  "secenekler": [
+   "Spotify",
+   "Polifonik / Monofonik melodi servisi",
+   "iTunes",
+   "Shazam"
+  ],
+  "dogru": 1,
+  "aciklama": "Polifonik / Monofonik melodi servisi"
+ },
+ {
+  "id": 281,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Beni Aşka İnandır' şarkısı hangi Türk pop-rock grubunun en bilinen eseridir?",
+  "secenekler": [
+   "Kolpa",
+   "maNga",
+   "Gece Yolcuları",
+   "Gripin"
+  ],
+  "dogru": 0,
+  "aciklama": "Kolpa"
+ },
+ {
+  "id": 282,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Mirkelam'ın 'Her Gece' şarkısının klibini çeken ünlü yönetmen kimdir?",
+  "secenekler": [
+   "Umur Turagay",
+   "Abdullah Oğuz",
+   "Sinan Çetin",
+   "Murad Küçük"
+  ],
+  "dogru": 0,
+  "aciklama": "Umur Turagay"
+ },
+ {
+  "id": 283,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Oğuzhan Uğur'un Babala TV'de yayınlanan ve siyasetçileri/ünlüleri konuk aldığı tartışma programının adı nedir?",
+  "secenekler": [
+   "Röportaj Adam",
+   "KALT",
+   "Pinç",
+   "Mevzular Açık Mikrofon"
+  ],
+  "dogru": 3,
+  "aciklama": "Mevzular Açık Mikrofon"
+ },
+ {
+  "id": 284,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1990'larda Türkiye'de futbol maçlarının özetlerinin yanı sıra futbolcuların özel hayatlarının da verildiği spor-magazin akımı neydi?",
+  "secenekler": [
+   "Televole kültürü",
+   "BeIN Sports",
+   "VAR sistemi",
+   "Süper Lig TV"
+  ],
+  "dogru": 0,
+  "aciklama": "Televole kültürü"
+ },
+ {
+  "id": 285,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Unutamadım Adını' ve 'Seninle Olmak Var Ya' şarkılarıyla tanınan sanatçı kimdir?",
+  "secenekler": [
+   "Eda Özülkü",
+   "Kerim Tekin",
+   "Ferda Anıl Yarkın",
+   "Metin Özülkü"
+  ],
+  "dogru": 3,
+  "aciklama": "Metin Özülkü"
+ },
+ {
+  "id": 286,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Kenan Doğulu'nun 2006 yılında çıkardığı 'Festival' albümünün çıkış şarkısı hangisidir?",
+  "secenekler": [
+   "Aşk Kokusu",
+   "Çakkıdı",
+   "Baş Harfi Ben",
+   "Ara Beni Lütfen"
+  ],
+  "dogru": 1,
+  "aciklama": "Çakkıdı"
+ },
+ {
+  "id": 287,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Reynmen (Yusuf Aktaş) 2019 yılında çıkardığı hangi şarkıyla YouTube'da kısa sürede yüz milyonlarca izlenmeye ulaşmıştır?",
+  "secenekler": [
+   "Derdim Olsun",
+   "Bonita",
+   "Leila",
+   "Ela"
+  ],
+  "dogru": 0,
+  "aciklama": "Derdim Olsun"
+ },
+ {
+  "id": 288,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "2002 FIFA Dünya Kupası'nda Türkiye Milli Takımı'nın üçüncü olduğu turnuvaya özel Tarkan'ın seslendirdiği marş hangisidir?",
+  "secenekler": [
+   "Bir Oluruz Yolunda",
+   "Ölürüm Türkiyem",
+   "12 Dev Adam",
+   "Memleketim"
+  ],
+  "dogru": 0,
+  "aciklama": "Bir Oluruz Yolunda"
+ },
+ {
+  "id": 289,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "1998 yılında genç yaşta trafik kazasında hayatını kaybeden 'Kar Beyaz' şarkısının sahibi sanatçı kimdir?",
+  "secenekler": [
+   "Uzay Heparı",
+   "Barış Akarsu",
+   "Kazım Koyuncu",
+   "Kerim Tekin"
+  ],
+  "dogru": 3,
+  "aciklama": "Kerim Tekin"
+ },
+ {
+  "id": 290,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Tarkan'ın 2001 yılında çıkardığı 'Karma' albümünün ilk klibi hangi şarkıya çekilmiştir?",
+  "secenekler": [
+   "Kuzu Kuzu",
+   "Verme",
+   "Ay",
+   "Hüp"
+  ],
+  "dogru": 0,
+  "aciklama": "Kuzu Kuzu"
+ },
+ {
+  "id": 291,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Norm Ender'in 2019 yılında Türkçe rap dünyasında büyük tartışma yaratan diss şarkısının adı nedir?",
+  "secenekler": [
+   "Eksik Etek",
+   "Çıktık Yine Yollara",
+   "Mekanın Sahibi",
+   "Kaktüs"
+  ],
+  "dogru": 2,
+  "aciklama": "Mekanın Sahibi"
+ },
+ {
+  "id": 292,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "2001 Avrupa Basketbol Şampiyonası'nda Türkiye Milli Basketbol Takımı için Athena grubunun yaptığı efsanevi marş hangisidir?",
+  "secenekler": [
+   "Bak Takılmana",
+   "12 Dev Adam",
+   "For Real",
+   "Holigan"
+  ],
+  "dogru": 1,
+  "aciklama": "12 Dev Adam"
+ },
+ {
+  "id": 293,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "Karadeniz müziğini rock ile birleştiren ve 'İşte Gidiyorum' şarkısıyla hafızalara kazınan sanatçımız kimdir?",
+  "secenekler": [
+   "Volkan Konak",
+   "Kazım Koyuncu",
+   "Selçuk Balcı",
+   "Fuat Saka"
+  ],
+  "dogru": 1,
+  "aciklama": "Kazım Koyuncu"
+ },
+ {
+  "id": 294,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Gülşen'in 2015 yılında yayımlanan ve 'Bangır Bangır' şarkısını içeren albümü hangisidir?",
+  "secenekler": [
+   "Beni Durdursan Mı",
+   "Önsöz",
+   "Bangır Bangır",
+   "Ama Bir Farkla"
+  ],
+  "dogru": 2,
+  "aciklama": "Bangır Bangır"
+ },
+ {
+  "id": 295,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Ben Fero'nun 2019 yılında '3 2 1' ve 'Biladerim İçin' gibi şarkılarıyla öne çıkan albümünün adı nedir?",
+  "secenekler": [
+   "Yerli Plaka",
+   "Medcezir",
+   "Müptezhel",
+   "Orman Kanunları"
+  ],
+  "dogru": 3,
+  "aciklama": "Orman Kanunları"
+ },
+ {
+  "id": 296,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1990'larda çocukların mahalle aralarında oynadığı ve dokuz taşın üst üste dizildiği geleneksel sokak oyunu hangisidir?",
+  "secenekler": [
+   "Dokuz Taş",
+   "Körebe",
+   "Yakan Top",
+   "Saklambaç"
+  ],
+  "dogru": 0,
+  "aciklama": "Dokuz Taş"
+ },
+ {
+  "id": 297,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Cerrahpaşa' ve 'Mimoza Çiçeğim' şarkılarıyla tanınan Karadeniz müziğinin ünlü ismi kimdir?",
+  "secenekler": [
+   "Volkan Konak",
+   "Apolas Lermi",
+   "Kazım Koyuncu",
+   "Resul Dindar"
+  ],
+  "dogru": 0,
+  "aciklama": "Volkan Konak"
+ },
+ {
+  "id": 298,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Hande Yener'in elektronik müziğe geçiş yaptığı 2007 tarihli albümünün adı nedir?",
+  "secenekler": [
+   "Hipnoz",
+   "Apayrı",
+   "Nasıl Delirdim?",
+   "Hayrola?"
+  ],
+  "dogru": 2,
+  "aciklama": "Nasıl Delirdim?"
+ },
+ {
+  "id": 299,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Sefo'nun 2021 yılında büyük hit olan ve TikTok/Instagram'da viral olan şarkısının adı nedir?",
+  "secenekler": [
+   "Tutsak",
+   "Bilmem Mi?",
+   "Bonita",
+   "Isabelle"
+  ],
+  "dogru": 1,
+  "aciklama": "Bilmem Mi?"
+ },
+ {
+  "id": 300,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "2000'li yıllarda 'Kurtlar Vadisi' yayınlandığı akşamlar Türkiye'de sokakların boşalmasına neden olan yayın günü hangisiydi?",
+  "secenekler": [
+   "Cuma",
+   "Pazar",
+   "Perşembe",
+   "Pazartesi"
+  ],
+  "dogru": 2,
+  "aciklama": "Perşembe"
+ },
+ {
+  "id": 301,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Gül ki Sevgilim' şarkısı hangi sanatçının 2000'lerdeki en popüler romantik şarkılarındandır?",
+  "secenekler": [
+   "Oğuzhan Koç",
+   "Murat Dalkılıç",
+   "Yalın",
+   "Gökhan Özen"
+  ],
+  "dogru": 0,
+  "aciklama": "Oğuzhan Koç"
+ },
+ {
+  "id": 302,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Sertab Erener'in 2010 yılında çıkardığı 'Rengârenk' albümünün çıkış şarkısı hangisidir?",
+  "secenekler": [
+   "Açık Adres",
+   "Bir Damla Gözlerimde",
+   "Rengârenk",
+   "Koparılan Çiçekler"
+  ],
+  "dogru": 3,
+  "aciklama": "Koparılan Çiçekler"
+ },
+ {
+  "id": 303,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "KÖFN grubunun 2022 yılında 'Bi' Tek Ben Anlarım' şarkısıyla yakaladığı büyük çıkışın ardından bu şarkıyı hangi pop yıldızıyla düet yapmıştır?",
+  "secenekler": [
+   "Zeynep Bastık",
+   "Gülşen",
+   "Simge",
+   "Hadise"
+  ],
+  "dogru": 2,
+  "aciklama": "Simge"
+ },
+ {
+  "id": 304,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1990'larda TRT'de yayınlanan ve pazar sabahlarının klasiği olan kovboy filmleri kuşağına halk arasında ne ad verilirdi?",
+  "secenekler": [
+   "Pazar Westerni",
+   "Yeşilçam Kuşağı",
+   "Gece Sineması",
+   "Çizgi Film Saati"
+  ],
+  "dogru": 0,
+  "aciklama": "Pazar Westerni"
+ },
+ {
+  "id": 305,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Aramazsan Arama' ve 'Boşver' şarkılarıyla 2000'lerin başında genç kızların sevgilisi olan pop sanatçısı kimdir?",
+  "secenekler": [
+   "Gökhan Özen",
+   "Keremcem",
+   "Murat Boz",
+   "Emre Altuğ"
+  ],
+  "dogru": 0,
+  "aciklama": "Gökhan Özen"
+ },
+ {
+  "id": 306,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "İrem Derici'nin 2014 yılında rekorlar kıran ve düğünlerin vazgeçilmezi olan şarkısı hangisidir?",
+  "secenekler": [
+   "Bensiz Yapamazsın",
+   "Kalbimin Tek Sahibine",
+   "Dantel",
+   "Zorun Ne Sevgilim"
+  ],
+  "dogru": 1,
+  "aciklama": "Kalbimin Tek Sahibine"
+ },
+ {
+  "id": 307,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Derya Uluğ'un 2016 yılında çıkış yaptığı ilk teklisinin adı nedir?",
+  "secenekler": [
+   "Nefes",
+   "Canavar",
+   "Okyanus",
+   "Kanunlar Gibi"
+  ],
+  "dogru": 2,
+  "aciklama": "Okyanus"
+ },
+ {
+  "id": 308,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "2000'lerin başında 'Sihirli Annem' dizisinde Betüş karakterini canlandıran oyuncu kimdir?",
+  "secenekler": [
+   "Zuhal Topal",
+   "Nevra Serezli",
+   "Defne Joy Foster",
+   "İnci Türkay"
+  ],
+  "dogru": 3,
+  "aciklama": "İnci Türkay"
+ },
+ {
+  "id": 309,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Nerelere Gideyim' ve 'Aşk Bitti' şarkılarıyla tanınan, oyunculuk da yapan pop sanatçısı kimdir?",
+  "secenekler": [
+   "Kutsi",
+   "Keremcem",
+   "Emre Altuğ",
+   "Yusuf Güney"
+  ],
+  "dogru": 1,
+  "aciklama": "Keremcem"
+ },
+ {
+  "id": 310,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Simge Sağın'ın 2015 yılında büyük çıkış yaptığı ve Fransızca bir şarkıdan uyarlanan teklisi hangisidir?",
+  "secenekler": [
+   "Yankı",
+   "Üzülmedin mi?",
+   "Miş Miş",
+   "Ben Bazen"
+  ],
+  "dogru": 2,
+  "aciklama": "Miş Miş"
+ },
+ {
+  "id": 311,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Buray'ın 2015 yılında 'İstersen' şarkısıyla çıkış yaptığı ilk albümünün adı nedir?",
+  "secenekler": [
+   "Başka Hikayeler",
+   "Sahiden",
+   "1 Şişe Aşk",
+   "Kehanet"
+  ],
+  "dogru": 2,
+  "aciklama": "1 Şişe Aşk"
+ },
+ {
+  "id": 312,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Sihirli Annem' dizisinde Eda karakteriyle çok sevilen ve 2011 yılında genç yaşta vefat eden sunucu ve oyuncu kimdir?",
+  "secenekler": [
+   "Ece Erken",
+   "İnci Türkay",
+   "Jess Molho",
+   "Defne Joy Foster"
+  ],
+  "dogru": 3,
+  "aciklama": "Defne Joy Foster"
+ },
+ {
+  "id": 313,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Sıcak' ve 'Su Gibisin' şarkılarıyla 2000'lerde öne çıkan ve oyunculuk kariyeri de bulunan sanatçı kimdir?",
+  "secenekler": [
+   "Murat Dalkılıç",
+   "Soner Sarıkabadayı",
+   "Sinan Akçıl",
+   "Emre Altuğ"
+  ],
+  "dogru": 3,
+  "aciklama": "Emre Altuğ"
+ },
+ {
+  "id": 314,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Melek Mosso'nun Yıldız Tilbe şarkısı 'Vursalar Ölemem'i yorumlayarak milyonlara ulaştığı performansı nasıl gerçekleşmiştir?",
+  "secenekler": [
+   "Eurovision sahnesi",
+   "Akustik stüdyo kaydı",
+   "O Ses Türkiye finali",
+   "Harbiye konseri"
+  ],
+  "dogru": 1,
+  "aciklama": "Akustik stüdyo kaydı"
+ },
+ {
+  "id": 315,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Cem Adrian'ın çok geniş ses aralığıyla tanınmasını sağlayan 2005 tarihli ilk albümü hangisidir?",
+  "secenekler": [
+   "Kayıp Çocuk Masalları",
+   "Essentials",
+   "Aşk Bu Gece Şehri Terk Etti",
+   "Ben Bu Şarkıyı Sana Yazdım"
+  ],
+  "dogru": 3,
+  "aciklama": "Ben Bu Şarkıyı Sana Yazdım"
+ },
+ {
+  "id": 316,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1990'ların unutulmaz dizisi 'Mahallenin Muhtarları'nda Temel karakterini canlandıran usta oyuncu kimdir?",
+  "secenekler": [
+   "Erkan Can",
+   "Cihat Tamer",
+   "Sümer Tilmaç",
+   "Aydemir Akbaş"
+  ],
+  "dogru": 0,
+  "aciklama": "Erkan Can"
+ },
+ {
+  "id": 317,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Kasaba' ve 'La Fontaine' şarkılarıyla çıkış yapan pop sanatçısı kimdir?",
+  "secenekler": [
+   "Oğuzhan Koç",
+   "Edis",
+   "Murat Boz",
+   "Murat Dalkılıç"
+  ],
+  "dogru": 3,
+  "aciklama": "Murat Dalkılıç"
+ },
+ {
+  "id": 318,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Melike Şahin'in 2021 yılında yayımlanan ilk solo albümünün adı nedir?",
+  "secenekler": [
+   "Merhem",
+   "Akkor",
+   "Diva Yorgun",
+   "Tutuşmuş Beraber"
+  ],
+  "dogru": 0,
+  "aciklama": "Merhem"
+ },
+ {
+  "id": 319,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Manuş Baba'nın 2017 yılında 'Eteği Belinde' şarkısıyla patlama yaptığı albümünün adı nedir?",
+  "secenekler": [
+   "İki Gözümün Çiçeği",
+   "Derin Derin Sevdalara",
+   "Haberin Var Mı?",
+   "Dönersen Islık Çal"
+  ],
+  "dogru": 3,
+  "aciklama": "Dönersen Islık Çal"
+ },
+ {
+  "id": 320,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Yeditepe İstanbul' dizisinde Yusuf karakterini canlandıran ve unutulmaz repliklere imza atan oyuncu kimdir?",
+  "secenekler": [
+   "Emre Kınay",
+   "Özgü Namal",
+   "Zuhal Olcay",
+   "Uğur Polat"
+  ],
+  "dogru": 0,
+  "aciklama": "Emre Kınay"
+ },
+ {
+  "id": 321,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Abone' şarkısının söz ve müziği kime aittir?",
+  "secenekler": [
+   "Mustafa Sandal",
+   "Aysel Gürel ve Garo Mafyan",
+   "Kayahan",
+   "Sezen Aksu"
+  ],
+  "dogru": 1,
+  "aciklama": "Aysel Gürel ve Garo Mafyan"
+ },
+ {
+  "id": 322,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "1990'ların efsane üçlüsü İzel-Çelik-Ercan'ın dağılmasından sonra İzel'in 1995 yılında çıkardığı ilk solo albümü hangisidir?",
+  "secenekler": [
+   "Emanet",
+   "Bir Küçük Aşk",
+   "Adak",
+   "Bebek"
+  ],
+  "dogru": 2,
+  "aciklama": "Adak"
+ },
+ {
+  "id": 323,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Tarkan'ın 1990'larda bir röportajda söylediği ve yıllarca magazin tarihine geçen 'Çişim geldi' açıklaması hangi ortamda yapılmıştır?",
+  "secenekler": [
+   "TBMM",
+   "Eurovision sahnesi",
+   "Canlı yayın / ayaküstü basın röportajı",
+   "Altın Kelebek ödül töreni"
+  ],
+  "dogru": 2,
+  "aciklama": "Canlı yayın / ayaküstü basın röportajı"
+ },
+ {
+  "id": 324,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1990'larda Türkiye'de her evde bulunan ve üzerinde dantel örtü serilen klasik ev eşyası hangisidir?",
+  "secenekler": [
+   "Robot süpürge",
+   "Akıllı saat",
+   "Tablet",
+   "Tüplü televizyon"
+  ],
+  "dogru": 3,
+  "aciklama": "Tüplü televizyon"
+ },
+ {
+  "id": 325,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Kıl Oldum' şarkısı Tarkan'ın hangi albümünün çıkış parçasıdır?",
+  "secenekler": [
+   "Dudu",
+   "Ölürüm Sana",
+   "Aacayipsin",
+   "Yine Sensiz"
+  ],
+  "dogru": 3,
+  "aciklama": "Yine Sensiz"
+ },
+ {
+  "id": 326,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Yonca Evcimik'in 1991 yılında yayımlanan ve Türk pop müziğinde dans-pop dönemini açan albümünün adı nedir?",
+  "secenekler": [
+   "I'm Hot For You",
+   "Abone",
+   "Kendine Gel",
+   "8:15 Vapuru"
+  ],
+  "dogru": 1,
+  "aciklama": "Abone"
+ },
+ {
+  "id": 327,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Ajda Pekkan'ın yıllar içinde geçirdiği estetik operasyonlar Türk magazin basınında hangi kavramla özdeşleşmiştir?",
+  "secenekler": [
+   "Gençlik iksiri / Zamana meydan okuyan Süperstar",
+   "Sinema eleştirisi",
+   "Emeklilik",
+   "Doğal yaşlanma"
+  ],
+  "dogru": 0,
+  "aciklama": "Gençlik iksiri / Zamana meydan okuyan Süperstar"
+ },
+ {
+  "id": 328,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1990'larda mahalle bakkallarından alınan ve içinde küçük oyuncak çıkan çikolatalı yumurtanın adı nedir?",
+  "secenekler": [
+   "Sulugöz",
+   "Tofita",
+   "Kinder Sürpriz",
+   "Cino"
+  ],
+  "dogru": 2,
+  "aciklama": "Kinder Sürpriz"
+ },
+ {
+  "id": 329,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Hepsi Senin Mi?' (Şıkıdım) şarkısının söz ve müziği kime aittir?",
+  "secenekler": [
+   "Nazan Öncel",
+   "Tarkan",
+   "Ozan Çolakoğlu",
+   "Sezen Aksu"
+  ],
+  "dogru": 3,
+  "aciklama": "Sezen Aksu"
+ },
+ {
+  "id": 330,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Hakan Peker'in 1989 yılında çıkardığı ve 'Bir Efsane' şarkısını barındıran ilk albümü hangisidir?",
+  "secenekler": [
+   "Hey Corç",
+   "Bir Efsane",
+   "Amma Velakin",
+   "Camdan Cama"
+  ],
+  "dogru": 1,
+  "aciklama": "Bir Efsane"
+ },
+ {
+  "id": 331,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "1990'larda mankenlikten oyunculuğa ve sunuculuğa geçen 'Mankenler Kraliçesi' unvanlı isimlerden biri kimdir?",
+  "secenekler": [
+   "Deniz Akkaya / Çağla Şıkel / Demet Şener",
+   "Ajda Pekkan",
+   "Sertab Erener",
+   "Sezen Aksu"
+  ],
+  "dogru": 0,
+  "aciklama": "Deniz Akkaya / Çağla Şıkel / Demet Şener"
+ },
+ {
+  "id": 332,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1990'ların çocuklarının çok ekşi tadıyla yüzünü buruşturarak yediği yuvarlak sakızın adı nedir?",
+  "secenekler": [
+   "Turbo",
+   "Sulugöz",
+   "Tipitip",
+   "Big Babol"
+  ],
+  "dogru": 1,
+  "aciklama": "Sulugöz"
+ },
+ {
+  "id": 333,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Ölürüm Sana' şarkısı Tarkan'ın aynı adlı albümünün kaçıncı yılında yayımlanmıştır?",
+  "secenekler": [
+   "2001",
+   "1997",
+   "1994",
+   "2005"
+  ],
+  "dogru": 1,
+  "aciklama": "1997"
+ },
+ {
+  "id": 334,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Bendeniz'in 1993 yılında çıkardığı 'Ya Sen Ya Hiç' şarkısıyla büyük çıkış yaptığı albümünün adı nedir?",
+  "secenekler": [
+   "Kurtulamıyorum",
+   "Zaman",
+   "Bendeniz II",
+   "Bendeniz I"
+  ],
+  "dogru": 3,
+  "aciklama": "Bendeniz I"
+ },
+ {
+  "id": 335,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "İbrahim Tatlıses ve Derya Tuna'nın şarkıcı olan oğullarının adı nedir?",
+  "secenekler": [
+   "İdo Tatlıses",
+   "Ahmet Tatlıses",
+   "Ceylan",
+   "Mahmut Tuncer"
+  ],
+  "dogru": 0,
+  "aciklama": "İdo Tatlıses"
+ },
+ {
+  "id": 336,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "İçinden otomobil resimli kağıtlar çıkan ve çocukların biriktirdiği 90'ların ünlü sakızı hangisidir?",
+  "secenekler": [
+   "Turbo",
+   "Şıpsevdi",
+   "Tipitip",
+   "Mino"
+  ],
+  "dogru": 0,
+  "aciklama": "Turbo"
+ },
+ {
+  "id": 337,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Onursuz Olmasın Aşk' şarkısı kimin albümünde yer almıştır?",
+  "secenekler": [
+   "Levent Yüksel",
+   "Mustafa Sandal",
+   "Kenan Doğulu",
+   "Tarkan"
+  ],
+  "dogru": 0,
+  "aciklama": "Levent Yüksel"
+ },
+ {
+  "id": 338,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Harun Kolçak'ın 1991 yılında çıkardığı ve 'Gir Kanıma' şarkısını içeren efsanevi albümü hangisidir?",
+  "secenekler": [
+   "Yanımda Kal",
+   "En Büyük Aşk",
+   "Teslim Oldum",
+   "Beni Affet"
+  ],
+  "dogru": 3,
+  "aciklama": "Beni Affet"
+ },
+ {
+  "id": 339,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Hülya Avşar'ın 1990'larda sunduğu ve ünlü isimleri ağırladığı talk-show programının adı nedir?",
+  "secenekler": [
+   "Hülya Avşar Show",
+   "Beyaz Show",
+   "Zaga",
+   "İbo Show"
+  ],
+  "dogru": 0,
+  "aciklama": "Hülya Avşar Show"
+ },
+ {
+  "id": 340,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "İçinden çizgi film/karikatür şeklinde aşk tanımları çıkan 90'ların efsanevi sakızı hangisidir?",
+  "secenekler": [
+   "Falım",
+   "Turbo",
+   "Şıpsevdi",
+   "Sulugöz"
+  ],
+  "dogru": 2,
+  "aciklama": "Şıpsevdi"
+ },
+ {
+  "id": 341,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Hadi Bakalım' şarkısıyla 1991 yılında Sezen Aksu'nun vokalisti olarak çıkış yapan sanatçı kimdir?",
+  "secenekler": [
+   "Levent Yüksel",
+   "Yıldız Tilbe",
+   "Sertab Erener",
+   "Aşkın Nur Yengi"
+  ],
+  "dogru": 2,
+  "aciklama": "Sertab Erener"
+ },
+ {
+  "id": 342,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Aşkın Nur Yengi'nin 'Ayrılmam' ve 'Susma' şarkıları hangi albümünde yer almaktadır?",
+  "secenekler": [
+   "Sıramı Bekliyorum",
+   "Sevgiliye",
+   "Hesap Ver",
+   "Haberci"
+  ],
+  "dogru": 1,
+  "aciklama": "Sevgiliye"
+ },
+ {
+  "id": 343,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Seda Sayan'ın kariyeri boyunca yaptığı evliliklerin sayısı magazin basınında hangi espriye konu olmuştur?",
+  "secenekler": [
+   "Hiç evlenmeyen ünlü",
+   "Gizli evlenen",
+   "En çok evlenen ünlü",
+   "Sadece yurtdışında evlenen"
+  ],
+  "dogru": 2,
+  "aciklama": "En çok evlenen ünlü"
+ },
+ {
+  "id": 344,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "2000'li yıllarda Türkiye'de gençlerin fotoğraf paylaşıp birbirine yorum yazdığı, Facebook öncesi popüler sosyal ağ hangisidir?",
+  "secenekler": [
+   "TikTok",
+   "Yonja / Hi5 / MySpace",
+   "Snapchat",
+   "Threads"
+  ],
+  "dogru": 1,
+  "aciklama": "Yonja / Hi5 / MySpace"
+ },
+ {
+  "id": 345,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Ateşini Yolla Bana' şarkısı hangi sanatçının 1990'lardaki büyük hitidir?",
+  "secenekler": [
+   "Çelik",
+   "Burak Kut",
+   "Tayfun",
+   "Hakan Peker"
+  ],
+  "dogru": 3,
+  "aciklama": "Hakan Peker"
+ },
+ {
+  "id": 346,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Levent Yüksel'in 'Tuana' ve 'Yeter Ki Onursuz Olmasın Aşk' şarkıları hangi albümündedir?",
+  "secenekler": [
+   "Aşkla",
+   "Med Cezir",
+   "Levent Yüksel'in 2. CD'si",
+   "Adı Menekşe"
+  ],
+  "dogru": 1,
+  "aciklama": "Med Cezir"
+ },
+ {
+  "id": 347,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Mehmet Ali Erbil'in Çarkıfelek programında sıkça kullandığı ve ikonikleşen kelimesi nedir?",
+  "secenekler": [
+   "Hadi bakalım",
+   "Parmaktan sonra!",
+   "Kuzu kuzu",
+   "İyi geceler"
+  ],
+  "dogru": 1,
+  "aciklama": "Parmaktan sonra!"
+ },
+ {
+  "id": 348,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "2000'lerin sonunda Türkiye'de 'Dürtme' ve 'FarmVille' oyunlarıyla bir anda milyonlarca kullanıcıya ulaşan platform hangisidir?",
+  "secenekler": [
+   "LinkedIn",
+   "Instagram",
+   "Twitter",
+   "Facebook"
+  ],
+  "dogru": 3,
+  "aciklama": "Facebook"
+ },
+ {
+  "id": 349,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Hercai' şarkısıyla 1995 yılında büyük çıkış yakalayan sanatçı kimdir?",
+  "secenekler": [
+   "Yaşar",
+   "Rafet El Roman",
+   "Çelik",
+   "Serdar Ortaç"
+  ],
+  "dogru": 2,
+  "aciklama": "Çelik"
+ },
+ {
+  "id": 350,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Sertab Erener'in 'Rüya' ve 'Sevdam Ağlıyor' şarkıları hangi albümünde yer alır?",
+  "secenekler": [
+   "Lâ'l",
+   "Turuncu",
+   "Sertab Gibi",
+   "Sakin Ol"
+  ],
+  "dogru": 0,
+  "aciklama": "Lâ'l"
+ },
+ {
+  "id": 351,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Beyazıt Öztürk'ün Beyaz Show'da yarattığı ve yıllarca skeçlerini yaptığı hayali karakterlerden biri hangisidir?",
+  "secenekler": [
+   "Gaffur",
+   "Burhan Altıntop",
+   "Psikopat / Hüsmen Ağa",
+   "Recep İvedik"
+  ],
+  "dogru": 2,
+  "aciklama": "Psikopat / Hüsmen Ağa"
+ },
+ {
+  "id": 352,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1990'larda internet bağlantısı kurarken telefon hattından gelen cızırtılı sesle çalışan bağlantı türü neydi?",
+  "secenekler": [
+   "Dial-up (Çevirmeli ağ / 56K modem)",
+   "5G",
+   "Fiber internet",
+   "Uydu interneti"
+  ],
+  "dogru": 0,
+  "aciklama": "Dial-up (Çevirmeli ağ / 56K modem)"
+ },
+ {
+  "id": 353,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Benimle Oynama' (1994) şarkısını seslendiren Burak Kut'un klibinde dikkat çeken detay neydi?",
+  "secenekler": [
+   "Su altı çekimi",
+   "Çizgi film karakterleri",
+   "Uzay mekiği",
+   "Siyah-beyaz görüntüler ve dans koreografisi"
+  ],
+  "dogru": 3,
+  "aciklama": "Siyah-beyaz görüntüler ve dans koreografisi"
+ },
+ {
+  "id": 354,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Tarkan'ın 1992 yılında yayımlanan ve 'Kıl Oldum' şarkısıyla çıkış yaptığı ilk albümü hangisidir?",
+  "secenekler": [
+   "Ölürüm Sana",
+   "Karma",
+   "Yine Sensiz",
+   "Aacayipsin"
+  ],
+  "dogru": 2,
+  "aciklama": "Yine Sensiz"
+ },
+ {
+  "id": 355,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Şahan Gökbakar'ın 'Dikkat Şahan Çıkabilir' programında yarattığı ve sonradan gişe rekorları kıran film serisine dönüşen karakter hangisidir?",
+  "secenekler": [
+   "Volkan Sütçüoğlu",
+   "Arif Işık",
+   "Recep İvedik",
+   "Mükremin Çıtır"
+  ],
+  "dogru": 2,
+  "aciklama": "Recep İvedik"
+ },
+ {
+  "id": 356,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1990'larda televizyon kanallarının yayın akışının bittiği gece saatlerinde ekranda beliren renkli çubuklara ve dıt sesine ne denirdi?",
+  "secenekler": [
+   "Jenerik",
+   "Reklam kuşağı",
+   "Fragman",
+   "Test yayını"
+  ],
+  "dogru": 3,
+  "aciklama": "Test yayını"
+ },
+ {
+  "id": 357,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Kınalı Bebek' şarkısıyla 1994 yılında müzik piyasasına adım atan sanatçı kimdir?",
+  "secenekler": [
+   "Demet Sağıroğlu",
+   "Asya",
+   "İzel",
+   "Sibel Alaş"
+  ],
+  "dogru": 0,
+  "aciklama": "Demet Sağıroğlu"
+ },
+ {
+  "id": 358,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Kenan Doğulu'nun 'Sımsıkı Sıkı Sıkı' albümü kaç yılında yayımlanmıştır?",
+  "secenekler": [
+   "1994",
+   "1992",
+   "1996",
+   "1998"
+  ],
+  "dogru": 0,
+  "aciklama": "1994"
+ },
+ {
+  "id": 359,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Cem Yılmaz'ın stand-up gösterilerinde en sık işlediği ve Türk aile yapısını anlattığı konular nelerdir?",
+  "secenekler": [
+   "Uzay fiziği",
+   "Borsa analizleri",
+   "Tarım politikaları",
+   "Türk insanının yurtdışı ve günlük yaşam alışkanlıkları"
+  ],
+  "dogru": 3,
+  "aciklama": "Türk insanının yurtdışı ve günlük yaşam alışkanlıkları"
+ },
+ {
+  "id": 360,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1990'larda Star TV'de yayınlanan ve 'Parliament Sinema Kulübü' kuşağının efsanevi jenerik müziği hangi şarkıydı?",
+  "secenekler": [
+   "Bandıra Bandıra",
+   "Kuzu Kuzu",
+   "All This Time (Sting)",
+   "Sarı Çizmeli Mehmet Ağa"
+  ],
+  "dogru": 2,
+  "aciklama": "All This Time (Sting)"
+ },
+ {
+  "id": 361,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Hasretim' ve 'Kızancıklar' şarkılarıyla tanınan, 1990'ların sevilen kadın pop sanatçısı kimdir?",
+  "secenekler": [
+   "Zerrin Özer",
+   "İzel",
+   "Bendeniz",
+   "Yonca Evcimik"
+  ],
+  "dogru": 1,
+  "aciklama": "İzel"
+ },
+ {
+  "id": 362,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Mustafa Sandal'ın 1994 yılında çıkardığı 'Bu Kız Beni Görmeli' şarkısını içeren ilk albümü hangisidir?",
+  "secenekler": [
+   "Suç Bende",
+   "Gölgede Aynı",
+   "Detay",
+   "Akışına Bırak"
+  ],
+  "dogru": 0,
+  "aciklama": "Suç Bende"
+ },
+ {
+  "id": 363,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Acun Ilıcalı'nın 'Var Mısın Yok Musun' yarışmasında telefonla aradığı gizemli karakterin adı neydi?",
+  "secenekler": [
+   "Ali Bey",
+   "Mehmet Bey",
+   "Hamdi Bey",
+   "Kemal Bey"
+  ],
+  "dogru": 2,
+  "aciklama": "Hamdi Bey"
+ },
+ {
+  "id": 364,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "2000'lerin başında Kanal D'de yayınlanan 'Popstar' yarışmasının jüri üyeleri arasında yer alan ünlü müzik yapımcısı kimdir?",
+  "secenekler": [
+   "Cem Yılmaz",
+   "Acun Ilıcalı",
+   "Yılmaz Erdoğan",
+   "Ercan Saatçi / Armağan Çağlayan / Ahmet San"
+  ],
+  "dogru": 3,
+  "aciklama": "Ercan Saatçi / Armağan Çağlayan / Ahmet San"
+ },
+ {
+  "id": 365,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Oya Gibi' ve 'Ya Sen Ya Hiç' şarkıları kime aittir?",
+  "secenekler": [
+   "Deniz Seki",
+   "Göksel",
+   "Bendeniz",
+   "Funda Arar"
+  ],
+  "dogru": 2,
+  "aciklama": "Bendeniz"
+ },
+ {
+  "id": 366,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Serdar Ortaç'ın 'Yaz Yağmuru' albümü hangi yılda çıkmıştır?",
+  "secenekler": [
+   "2000",
+   "1996",
+   "1998",
+   "1994"
+  ],
+  "dogru": 1,
+  "aciklama": "1996"
+ },
+ {
+  "id": 367,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Acun Ilıcalı'nın 'O Ses Türkiye' yarışmasının ilk sezonunda jüri koltuğunda oturan isimler kimlerdi?",
+  "secenekler": [
+   "Hadise, Murat Boz, Mustafa Sandal, Hülya Avşar",
+   "Teoman, Şebnem Ferah, Duman, Athena",
+   "Tarkan, Sezen Aksu, Ajda Pekkan, Kayahan",
+   "Cem Yılmaz, Yılmaz Erdoğan, Ata Demirer, Şahan"
+  ],
+  "dogru": 0,
+  "aciklama": "Hadise, Murat Boz, Mustafa Sandal, Hülya Avşar"
+ },
+ {
+  "id": 368,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1990'ların efsanevi polisiye dizisi 'Sıcak Saatler'de Sedat Yalçın karakterini kim canlandırmıştır?",
+  "secenekler": [
+   "Arzum Onan",
+   "Mehmet Aslantuğ",
+   "Oktay Kaynarca",
+   "Kenan İmirzalıoğlu"
+  ],
+  "dogru": 1,
+  "aciklama": "Mehmet Aslantuğ"
+ },
+ {
+  "id": 369,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Geceler' (Kayahan bestesi) şarkısını yorumlayan ve klasikleştiren sanatçı kimdir?",
+  "secenekler": [
+   "Ajda Pekkan",
+   "Nilüfer",
+   "Sezen Aksu",
+   "Sertab Erener"
+  ],
+  "dogru": 1,
+  "aciklama": "Nilüfer"
+ },
+ {
+  "id": 370,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Demet Akalın'ın 1996 yılında çıkardığı ilk albümünün adı nedir?",
+  "secenekler": [
+   "Sebebim",
+   "Unuttum",
+   "Banane",
+   "Kusursuz 19"
+  ],
+  "dogru": 0,
+  "aciklama": "Sebebim"
+ },
+ {
+  "id": 371,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Yıldız Tilbe'nin 'O Ses Türkiye' jüri üyeliği yaptığı sezondaki dansları ve doğaçlama tavırları sosyal medyada nasıl karşılandı?",
+  "secenekler": [
+   "Sessiz kaldı",
+   "Hiç izlenmedi",
+   "Viral oldu ve çok sevildi",
+   "Yasaklandı"
+  ],
+  "dogru": 2,
+  "aciklama": "Viral oldu ve çok sevildi"
+ },
+ {
+  "id": 372,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "Mehmet Aslantuğ ve Arzum Onan çifti uzun yıllar boyunca magazin basınında hangi unvanla anılmıştır?",
+  "secenekler": [
+   "Örnek çift",
+   "En kısa evli kalan çift",
+   "Yabancı çift",
+   "En sansasyonel çift"
+  ],
+  "dogru": 0,
+  "aciklama": "Örnek çift"
+ },
+ {
+  "id": 373,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Uykusuz Her Gece' şarkısı Ajda Pekkan'ın hangi yıl yayımlanan 'Süperstar '83' albümündedir?",
+  "secenekler": [
+   "1990",
+   "1983",
+   "2000",
+   "1977"
+  ],
+  "dogru": 1,
+  "aciklama": "1983"
+ },
+ {
+  "id": 374,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Hande Yener'in 2002 yılında çıkardığı ve 'Sen Yoluna Ben Yoluma' şarkısını içeren ikinci albümü hangisidir?",
+  "secenekler": [
+   "Sen Yoluna Ben Yoluma",
+   "Senden İbaret",
+   "Apayrı",
+   "Aşk Kadın Ruhundan Anlamıyor"
+  ],
+  "dogru": 0,
+  "aciklama": "Sen Yoluna Ben Yoluma"
+ },
+ {
+  "id": 375,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Gülşen'in sahne kostümleriyle 2021-2022 yıllarında magazin ve sosyal medya gündeminde en çok konuşulan isim olmasının nedeni nedir?",
+  "secenekler": [
+   "Sadece klasik müzik söylemesi",
+   "Konser vermemesi",
+   "Sadece takım elbise giymesi",
+   "Cesur ve avangart sahne tasarımları"
+  ],
+  "dogru": 3,
+  "aciklama": "Cesur ve avangart sahne tasarımları"
+ },
+ {
+  "id": 376,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1990'ların efsanevi fantastik çocuk dizisi 'Bücür Cadı'da Zeliş karakterini canlandıran çocuk oyuncu kimdir?",
+  "secenekler": [
+   "Yıldız Kaplan",
+   "Perran Kutman",
+   "Merve Erdoğan",
+   "Sevinç Erbulak"
+  ],
+  "dogru": 2,
+  "aciklama": "Merve Erdoğan"
+ },
+ {
+  "id": 377,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Hoşgör Sen' ve 'Palavra Palavra' şarkıları hangi efsanevi sanatçının klasiklerindendir?",
+  "secenekler": [
+   "Nükhet Duru",
+   "Gönül Yazar",
+   "Emel Sayın",
+   "Ajda Pekkan"
+  ],
+  "dogru": 3,
+  "aciklama": "Ajda Pekkan"
+ },
+ {
+  "id": 378,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Gülşen'in 1996 yılında 'Gel Çarem' şarkısıyla çıkış yaptığı ilk albümünün adı nedir?",
+  "secenekler": [
+   "Şimdi",
+   "Erkeksen",
+   "Of... Of...",
+   "Be Adam"
+  ],
+  "dogru": 3,
+  "aciklama": "Be Adam"
+ },
+ {
+  "id": 379,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Hadise'nin 2022 yılında iş insanı Mehmet Dinçerler ile yaptığı evlilik yaklaşık ne kadar sürmüştür?",
+  "secenekler": [
+   "15 yıl",
+   "10 yıl",
+   "5 ay",
+   "5 yıl"
+  ],
+  "dogru": 2,
+  "aciklama": "5 ay"
+ },
+ {
+  "id": 380,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Süper Baba' dizisinin geçtiği İstanbul'un tarihi semti neresidir?",
+  "secenekler": [
+   "Bebek",
+   "Etiler",
+   "Nişantaşı",
+   "Çengelköy"
+  ],
+  "dogru": 3,
+  "aciklama": "Çengelköy"
+ },
+ {
+  "id": 381,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Tükeneceğiz' ve 'Geri Dön' şarkıları Sezen Aksu'nun hangi albümünde yer alır?",
+  "secenekler": [
+   "Gülümse (1991)",
+   "Deliveren (2000)",
+   "Git (1986)",
+   "Sen Ağlama (1984)"
+  ],
+  "dogru": 2,
+  "aciklama": "Git (1986)"
+ },
+ {
+  "id": 382,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Yıldız Tilbe'nin 'Haberi Olsun' albümü kaç yılında yayımlanmıştır?",
+  "secenekler": [
+   "2006",
+   "2002",
+   "1998",
+   "1994"
+  ],
+  "dogru": 1,
+  "aciklama": "2002"
+ },
+ {
+  "id": 383,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Kıvanç Tatlıtuğ ve Başak Dizer çiftinin 2022 yılında dünyaya gelen oğullarının adı nedir?",
+  "secenekler": [
+   "Kemal",
+   "Aslan",
+   "Kurt Efe",
+   "Kuzey"
+  ],
+  "dogru": 2,
+  "aciklama": "Kurt Efe"
+ },
+ {
+  "id": 384,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'İkinci Bahar' dizisinin çekildiği ve Samatya meydanını meşhur eden İstanbul semti neresidir?",
+  "secenekler": [
+   "Ortaköy",
+   "Cihangir",
+   "Samatya",
+   "Moda"
+  ],
+  "dogru": 2,
+  "aciklama": "Samatya"
+ },
+ {
+  "id": 385,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Hadi Gülümse' şarkısının sözleri hangi ünlü şaire aittir?",
+  "secenekler": [
+   "Nazım Hikmet",
+   "Attila İlhan",
+   "Cemal Süreya",
+   "Kemal Burkay"
+  ],
+  "dogru": 3,
+  "aciklama": "Kemal Burkay"
+ },
+ {
+  "id": 386,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Ebru Gündeş'in 1993 yılında 'Tanrı Misafiri' şarkısıyla büyük çıkış yaptığı ilk albümü hangisidir?",
+  "secenekler": [
+   "Kurtlar Sofrası",
+   "Tatlı Bela",
+   "Tanrı Misafiri",
+   "Ben Daha Büyümedim"
+  ],
+  "dogru": 2,
+  "aciklama": "Tanrı Misafiri"
+ },
+ {
+  "id": 387,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Burak Özçivit ve Fahriye Evcen çiftinin ilk oğullarının adı nedir?",
+  "secenekler": [
+   "Kuzey",
+   "Kerem",
+   "Kaan",
+   "Karan"
+  ],
+  "dogru": 3,
+  "aciklama": "Karan"
+ },
+ {
+  "id": 388,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Avrupa Yakası' dizisinin geçtiği ve dergi ofisinin bulunduğu İstanbul semti neresidir?",
+  "secenekler": [
+   "Esenyurt",
+   "Bağcılar",
+   "Pendik",
+   "Nişantaşı"
+  ],
+  "dogru": 3,
+  "aciklama": "Nişantaşı"
+ },
+ {
+  "id": 389,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Küçüğüm' şarkısının sözleri Sezen Aksu'ya, bestesi ise kime aittir?",
+  "secenekler": [
+   "Onno Tunç",
+   "Fahir Atakoğlu",
+   "Uzay Heparı",
+   "Sezen Aksu"
+  ],
+  "dogru": 3,
+  "aciklama": "Sezen Aksu"
+ },
+ {
+  "id": 390,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Sibel Can'ın 1997 yılında çıkardığı ve 'Padişah' şarkısını içeren albümünün adı nedir?",
+  "secenekler": [
+   "Bu Devirde",
+   "Özledin Mi",
+   "Daha Yolun Başındayım",
+   "Akşam Sefası"
+  ],
+  "dogru": 0,
+  "aciklama": "Bu Devirde"
+ },
+ {
+  "id": 391,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Tarkan ve Pınar Dilek çiftinin 2018 yılında dünyaya gelen kızlarının adı nedir?",
+  "secenekler": [
+   "Mira",
+   "Ada",
+   "Maya",
+   "Liya"
+  ],
+  "dogru": 3,
+  "aciklama": "Liya"
+ },
+ {
+  "id": 392,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Avrupa Yakası' dizisinde Sütçüoğlu Muhallebicisi'nin sahibi olan baba karakteri kimdir?",
+  "secenekler": [
+   "İfo",
+   "Burhan Altıntop",
+   "Cem Onaran",
+   "Tahsin Sütçüoğlu (Gazanfer Özcan)"
+  ],
+  "dogru": 3,
+  "aciklama": "Tahsin Sütçüoğlu (Gazanfer Özcan)"
+ },
+ {
+  "id": 393,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Delikanlım' şarkısının söz ve müziği kime aittir?",
+  "secenekler": [
+   "Sezen Aksu",
+   "Yıldız Tilbe",
+   "Nazan Öncel",
+   "Şehrazat"
+  ],
+  "dogru": 1,
+  "aciklama": "Yıldız Tilbe"
+ },
+ {
+  "id": 394,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Mahsun Kırmızıgül'ün 1998 yılında çıkardığı ve 'Yıkılmadım' şarkısıyla rekorlar kıran albümü hangisidir?",
+  "secenekler": [
+   "Yoruldum",
+   "İnsan Hakları",
+   "Alem Buysa Kral Sensin",
+   "Yıkılmadım"
+  ],
+  "dogru": 3,
+  "aciklama": "Yıkılmadım"
+ },
+ {
+  "id": 395,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Kenan Doğulu ve Beren Saat çifti 2014 yılında hangi sahilde evlenmiştir?",
+  "secenekler": [
+   "Bodrum",
+   "Los Angeles / Malibu sahili",
+   "Çeşme",
+   "Antalya"
+  ],
+  "dogru": 1,
+  "aciklama": "Los Angeles / Malibu sahili"
+ },
+ {
+  "id": 396,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Avrupa Yakası' dizisinde 'Oha falan oldum yani' repliğiyle hafızalara kazınan karakter kimdir?",
+  "secenekler": [
+   "Selin Yerebakan (Evrim Akın)",
+   "Aslı Sütçüoğlu",
+   "Şahika Koçarslanlı",
+   "Fatoş Akın"
+  ],
+  "dogru": 0,
+  "aciklama": "Selin Yerebakan (Evrim Akın)"
+ },
+ {
+  "id": 397,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Gecelerim' ve 'Erkekler de Ağlar' şarkıları hangi sanatçının 90'lar hitlerindendir?",
+  "secenekler": [
+   "Zuhal Olcay",
+   "Yıldız Tilbe",
+   "Leman Sam",
+   "Nazan Öncel"
+  ],
+  "dogru": 3,
+  "aciklama": "Nazan Öncel"
+ },
+ {
+  "id": 398,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Alişan'ın 1990'ların sonunda 'Kralım' ve 'Var Ya' şarkılarıyla çıkış yaptığı dönemdeki müzik türü nedir?",
+  "secenekler": [
+   "Elektronik",
+   "Caz",
+   "Fantezi / Arabesk-Pop",
+   "Heavy Metal"
+  ],
+  "dogru": 2,
+  "aciklama": "Fantezi / Arabesk-Pop"
+ },
+ {
+  "id": 399,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Bergüzar Korel ve Halit Ergenç çiftinin üç çocuğunun isimleri nelerdir?",
+  "secenekler": [
+   "Ali, Han ve Leyla",
+   "Kemal, Kerem ve Kaan",
+   "Efe, Ege ve Emir",
+   "Can, Cem ve Cenk"
+  ],
+  "dogru": 0,
+  "aciklama": "Ali, Han ve Leyla"
+ },
+ {
+  "id": 400,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Avrupa Yakası' dizisinde Binnur Kaya'nın canlandırdığı ve 'Ben Nişantaşı çocuğuyum' diyen zengin karakter kimdir?",
+  "secenekler": [
+   "Şahika Koçarslanlı",
+   "Dilber Hala",
+   "Makbule Kıral",
+   "Yaprak İzmirli"
+  ],
+  "dogru": 0,
+  "aciklama": "Şahika Koçarslanlı"
+ },
+ {
+  "id": 401,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Rüzgar' ve 'Ayrılık' şarkılarıyla 1990'larda öne çıkan, aynı zamanda sinema oyuncusu olan sanatçı kimdir?",
+  "secenekler": [
+   "Zuhal Olcay",
+   "Hümeyra",
+   "Hale Soygazi",
+   "Müjde Ar"
+  ],
+  "dogru": 0,
+  "aciklama": "Zuhal Olcay"
+ },
+ {
+  "id": 402,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Özcan Deniz'in 1990'larda müzikle başlayıp 2000'lerde başrol oynadığı efsanevi TV dizisi hangisidir?",
+  "secenekler": [
+   "Kurtlar Vadisi",
+   "Behzat Ç.",
+   "Ezel",
+   "Asmalı Konak"
+  ],
+  "dogru": 3,
+  "aciklama": "Asmalı Konak"
+ },
+ {
+  "id": 403,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Serenay Sarıkaya'nın 2024 yılında aşk yaşamaya başladığı ve magazin gündemine oturan ünlü müzisyen kimdir?",
+  "secenekler": [
+   "Mert Demir",
+   "Mustafa Sandal",
+   "Edis",
+   "Tarkan"
+  ],
+  "dogru": 0,
+  "aciklama": "Mert Demir"
+ },
+ {
+  "id": 404,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Avrupa Yakası' dizisinde Binnur Kaya'nın aynı anda canlandırdığı Adanalı karakterin adı nedir?",
+  "secenekler": [
+   "Dilber Hala",
+   "İffet",
+   "Sabit Efendi",
+   "Şahika Koçarslanlı"
+  ],
+  "dogru": 0,
+  "aciklama": "Dilber Hala"
+ },
+ {
+  "id": 405,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'İki Gözüm' ve 'Beni Bırakma' (1990'lar) şarkılarıyla bilinen, Şevval Sam'ın annesi olan sanatçı kimdir?",
+  "secenekler": [
+   "Leman Sam",
+   "Zerrin Özer",
+   "Nükhet Duru",
+   "Hümeyra"
+  ],
+  "dogru": 0,
+  "aciklama": "Leman Sam"
+ },
+ {
+  "id": 406,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Emrah'ın 1990'ların sonunda pop-fantezi tarzında büyük başarı yakaladığı 'Dura Dura' albümünün adı nedir?",
+  "secenekler": [
+   "Ayrılamam",
+   "Boynu Bükükler",
+   "Götür Beni Gittiğin Yere",
+   "Dura Dura"
+  ],
+  "dogru": 3,
+  "aciklama": "Dura Dura"
+ },
+ {
+  "id": 407,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Mert Demir ve Serenay Sarıkaya birlikteliği magazin basınında hangi şarkıyla sıkça ilişkilendirilmiştir?",
+  "secenekler": [
+   "Ateşe Düştüm",
+   "Kuzu Kuzu",
+   "Gülümse",
+   "Bandıra Bandıra"
+  ],
+  "dogru": 0,
+  "aciklama": "Ateşe Düştüm"
+ },
+ {
+  "id": 408,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Yalan Dünya' dizisinde Gülse Birsel'in yarattığı ve 'Orçun' ile 'Eylem' karakterlerinin yer aldığı mekan neresidir?",
+  "secenekler": [
+   "Levent",
+   "Nişantaşı",
+   "Cihangir",
+   "Etiler"
+  ],
+  "dogru": 2,
+  "aciklama": "Cihangir"
+ },
+ {
+  "id": 409,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Kıyamam' ve 'O Yaz' şarkılarıyla 1990'lara damga vuran güçlü sesli kadın sanatçı kimdir?",
+  "secenekler": [
+   "Işın Karaca",
+   "Aşkın Nur Yengi",
+   "Deniz Seki",
+   "Zerrin Özer"
+  ],
+  "dogru": 3,
+  "aciklama": "Zerrin Özer"
+ },
+ {
+  "id": 410,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Teoman'ın '17' ve 'Paramparça' şarkıları hangi albümünde yer almaktadır?",
+  "secenekler": [
+   "Gönülçelen",
+   "En Güzel Hikayem",
+   "O",
+   "Onyedi"
+  ],
+  "dogru": 3,
+  "aciklama": "Onyedi"
+ },
+ {
+  "id": 411,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Demet Akalın'ın sosyal medyada yaptığı yazım hataları ve samimi paylaşımları hayranları tarafından nasıl anılır?",
+  "secenekler": [
+   "Akademik dil",
+   "Osmanlıca",
+   "Demet Akalın Türkçesi",
+   "Edebi üslup"
+  ],
+  "dogru": 2,
+  "aciklama": "Demet Akalın Türkçesi"
+ },
+ {
+  "id": 412,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Yalan Dünya' dizisinde Bartu Küçükçağlayan'ın canlandırdığı 'Öpüşelim mi?' repliğiyle ünlü karakter kimdir?",
+  "secenekler": [
+   "Rıza Kocabaş",
+   "Orçun Çakaler",
+   "Emir Danışman",
+   "Selahattin Çakaler"
+  ],
+  "dogru": 1,
+  "aciklama": "Orçun Çakaler"
+ },
+ {
+  "id": 413,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Gemiler' şarkısı Teoman'ın hangi albümünde yer alan ve Orhan Atasoy'dan coverladığı eserdir?",
+  "secenekler": [
+   "O",
+   "Onyedi",
+   "Teoman",
+   "Gönülçelen"
+  ],
+  "dogru": 0,
+  "aciklama": "O"
+ },
+ {
+  "id": 414,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Şebnem Ferah'ın 'Sigara' ve 'Mayın Tarlası' şarkıları hangi albümünde yer alır?",
+  "secenekler": [
+   "Can Kırıkları",
+   "Kelimeler Yetse",
+   "Kadın",
+   "Perdeler"
+  ],
+  "dogru": 3,
+  "aciklama": "Perdeler"
+ },
+ {
+  "id": 415,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Hande Yener'in 2000'lerin sonunda Demet Akalın ile yaşadığı rekabet sırasında kullandığı meşhur 'Bakkal müziği' eleştirisi neyi hedef alıyordu?",
+  "secenekler": [
+   "Klasik Batı müziğini",
+   "Caz müziğini",
+   "Tekdüze ve ticari pop şarkılarını",
+   "Türk halk müziğini"
+  ],
+  "dogru": 2,
+  "aciklama": "Tekdüze ve ticari pop şarkılarını"
+ },
+ {
+  "id": 416,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Jet Sosyete' dizisinde Çağlar Çorumlu'nun canlandırdığı karakterin adı nedir?",
+  "secenekler": [
+   "Yaşar Yüksel",
+   "Talip Yılmaz",
+   "Ozan Özpamuk",
+   "Cengiz Özpamuk"
+  ],
+  "dogru": 0,
+  "aciklama": "Yaşar Yüksel"
+ },
+ {
+  "id": 417,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Vazgeçtim Dünyadan' şarkısı Şebnem Ferah'ın hangi albümünde yer almaktadır?",
+  "secenekler": [
+   "Perdeler",
+   "Kelimeler Yetse",
+   "Kadın",
+   "Artık Kısa Cümleler Kuruyorum"
+  ],
+  "dogru": 2,
+  "aciklama": "Kadın"
+ },
+ {
+  "id": 418,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Duman grubunun solisti kimdir?",
+  "secenekler": [
+   "Cengiz Baysal",
+   "Batuhan Mutlugil",
+   "Kaan Tangöze",
+   "Ari Barokas"
+  ],
+  "dogru": 2,
+  "aciklama": "Kaan Tangöze"
+ },
+ {
+  "id": 419,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Mustafa Ceceli'nin 2017 yılında evlendiği sosyetenin tanınmış ismi kimdir?",
+  "secenekler": [
+   "Emina Jahovic",
+   "Selin İmer",
+   "Başak Dizer",
+   "Sinem Gedik"
+  ],
+  "dogru": 1,
+  "aciklama": "Selin İmer"
+ },
+ {
+  "id": 420,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "2010'ların kült absürt komedi dizisi 'İşler Güçler'in üç başrol oyuncusu kimlerdir?",
+  "secenekler": [
+   "Cem Yılmaz, Ozan Güven, Zafer Algöz",
+   "Feyyaz Yiğit, Kıvanç Kılınç, Ahmet Kürşat Öçalan",
+   "Ahmet Kural, Murat Cemcir, Sadi Celil Cengiz",
+   "Ali Atay, Serkan Keskin, Osman Sonant"
+  ],
+  "dogru": 2,
+  "aciklama": "Ahmet Kural, Murat Cemcir, Sadi Celil Cengiz"
+ },
+ {
+  "id": 421,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Bu Akşam' ve 'Bebek' şarkıları Duman grubunun hangi albümünde yer alır?",
+  "secenekler": [
+   "Belki Alışman Lazım",
+   "Eski Köprünün Altında",
+   "Duman I",
+   "Seni Kendime Sakladım"
+  ],
+  "dogru": 0,
+  "aciklama": "Belki Alışman Lazım"
+ },
+ {
+  "id": 422,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Mor ve Ötesi grubunun solisti kimdir?",
+  "secenekler": [
+   "Kerem Özyeğen",
+   "Harun Tekin",
+   "Kerem Kabadayı",
+   "Burak Güven"
+  ],
+  "dogru": 1,
+  "aciklama": "Harun Tekin"
+ },
+ {
+  "id": 423,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Emina Jahovic'in Mustafa Sandal'dan boşandıktan sonra bir dönem birliktelik yaşadığı ünlü Türk iş insanı kimdir?",
+  "secenekler": [
+   "Ali Koç",
+   "Murat Ülker",
+   "Sadettin Saran",
+   "Acun Ilıcalı"
+  ],
+  "dogru": 2,
+  "aciklama": "Sadettin Saran"
+ },
+ {
+  "id": 424,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "Ahmet Kural ve Murat Cemcir'in başrolünde oynadığı ve Konya'da geçen 2013 yapımı komedi filmi hangisidir?",
+  "secenekler": [
+   "Çalgı Çengi",
+   "Kardeş Payı",
+   "Ailecek Şaşkınız",
+   "Düğün Dernek"
+  ],
+  "dogru": 3,
+  "aciklama": "Düğün Dernek"
+ },
+ {
+  "id": 425,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Cambaz' şarkısı Mor ve Ötesi'nin hangi albümünde yer almaktadır?",
+  "secenekler": [
+   "Gül Kendine",
+   "Güneşi Beklerken",
+   "Büyük Düşler",
+   "Dünya Yalan Söylüyor"
+  ],
+  "dogru": 3,
+  "aciklama": "Dünya Yalan Söylüyor"
+ },
+ {
+  "id": 426,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "maNga grubunun solisti kimdir?",
+  "secenekler": [
+   "Ferman Akgül",
+   "Cem Bahtiyar",
+   "Yağmur Sarıgül",
+   "Özgür Can Öney"
+  ],
+  "dogru": 0,
+  "aciklama": "Ferman Akgül"
+ },
+ {
+  "id": 427,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Şeyma Subaşı'nın 2017 yılında Acun Ilıcalı ile evlendiği düğün hangi Fransız kasabasında gerçekleşmiştir?",
+  "secenekler": [
+   "Bordeaux",
+   "Nice",
+   "St. Tropez",
+   "Cannes"
+  ],
+  "dogru": 2,
+  "aciklama": "St. Tropez"
+ },
+ {
+  "id": 428,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Kardeş Payı' dizisinde Metin ve Ali kardeşlerin mesleği nedir?",
+  "secenekler": [
+   "Tesisatçı",
+   "Doktor",
+   "Pilot",
+   "Avukat"
+  ],
+  "dogru": 0,
+  "aciklama": "Tesisatçı"
+ },
+ {
+  "id": 429,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Bir Kadın Çizeceksin' şarkısı maNga grubunun kaç yılında çıkardığı ilk albümünde yer alır?",
+  "secenekler": [
+   "2008",
+   "2010",
+   "2012",
+   "2004"
+  ],
+  "dogru": 3,
+  "aciklama": "2004"
+ },
+ {
+  "id": 430,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Gripin grubunun solisti kimdir?",
+  "secenekler": [
+   "İlker Baliç",
+   "Birol Namoğlu",
+   "Arda İnceoğlu",
+   "Murat Başdoğan"
+  ],
+  "dogru": 1,
+  "aciklama": "Birol Namoğlu"
+ },
+ {
+  "id": 431,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Nusret Gökçe'nin 2022 Dünya Kupası finali sonrasında sahaya inerek kupayla fotoğraf çektirmesi dünya basınında nasıl yankı bulmuştur?",
+  "secenekler": [
+   "Hakemlik yaptı",
+   "Maçın oyuncusu seçildi",
+   "Hiç fark edilmedi",
+   "FIFA kuralları tartışmasıyla gündem oldu"
+  ],
+  "dogru": 3,
+  "aciklama": "FIFA kuralları tartışmasıyla gündem oldu"
+ },
+ {
+  "id": 432,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Behzat Ç.' dizisinde Harun karakterini canlandıran ve 'Seviyorum merkez' repliğiyle bilinen oyuncu kimdir?",
+  "secenekler": [
+   "Fatih Artman",
+   "Berkan Şal",
+   "İnanç Konukçu",
+   "Ege Aydan"
+  ],
+  "dogru": 0,
+  "aciklama": "Fatih Artman"
+ },
+ {
+  "id": 433,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Durma Yağmur Durma' şarkısı hangi grubun en bilinen şarkılarındandır?",
+  "secenekler": [
+   "Athena",
+   "Gripin",
+   "Duman",
+   "Pinhani"
+  ],
+  "dogru": 1,
+  "aciklama": "Gripin"
+ },
+ {
+  "id": 434,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Mabel Matiz'in 'Ya Bu İşler Ne' ve 'Öyle Kolaysa' şarkıları hangi albümünde yer alır?",
+  "secenekler": [
+   "Fatih",
+   "Yaşım Çocuk",
+   "Gök Nerede",
+   "Maya"
+  ],
+  "dogru": 3,
+  "aciklama": "Maya"
+ },
+ {
+  "id": 435,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Cem Yılmaz'ın bir dönem birliktelik yaşadığı eski Türkiye güzeli ve oyuncu kimdir?",
+  "secenekler": [
+   "Türkan Şoray",
+   "Sezen Aksu",
+   "Ajda Pekkan",
+   "Cansu Dere / Defne Samyeli / Serenay Sarıkaya"
+  ],
+  "dogru": 3,
+  "aciklama": "Cansu Dere / Defne Samyeli / Serenay Sarıkaya"
+ },
+ {
+  "id": 436,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Leyla ile Mecnun' dizisinin çekildiği ve Kireçburnu sahiliyle özdeşleşen İstanbul semti neresidir?",
+  "secenekler": [
+   "Kadıköy",
+   "Florya",
+   "Kireçburnu (Sarıyer)",
+   "Bakırköy"
+  ],
+  "dogru": 2,
+  "aciklama": "Kireçburnu (Sarıyer)"
+ },
+ {
+  "id": 437,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Buz' ve 'Pas' şarkıları hangi pop sanatçısına aittir?",
+  "secenekler": [
+   "Murat Dalkılıç",
+   "Soner Sarıkabadayı",
+   "Sinan Akçıl",
+   "Gökhan Özen"
+  ],
+  "dogru": 1,
+  "aciklama": "Soner Sarıkabadayı"
+ },
+ {
+  "id": 438,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Edis'in 2018 yılında yayımlanan ilk stüdyo albümünün adı nedir?",
+  "secenekler": [
+   "Dudak",
+   "Benim Ol",
+   "Martılar",
+   "Ân"
+  ],
+  "dogru": 3,
+  "aciklama": "Ân"
+ },
+ {
+  "id": 439,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Defne Samyeli'nin 1990'larda ana haber spikerliği yaptığı televizyon kanalı hangisidir?",
+  "secenekler": [
+   "NTV Spor",
+   "Cartoon Network",
+   "Kanal D / Show TV",
+   "TRT Çocuk"
+  ],
+  "dogru": 2,
+  "aciklama": "Kanal D / Show TV"
+ },
+ {
+  "id": 440,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Leyla ile Mecnun' dizisinde Erdal Bakkal karakterini canlandıran usta oyuncu kimdir?",
+  "secenekler": [
+   "Serkan Keskin",
+   "Cengiz Bozkurt",
+   "Ahmet Mümtaz Taylan",
+   "Köksal Engür"
+  ],
+  "dogru": 1,
+  "aciklama": "Cengiz Bozkurt"
+ },
+ {
+  "id": 441,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Özledim' ve 'Janti' şarkıları Murat Boz'un hangi dönem hitlerindendir?",
+  "secenekler": [
+   "2000-2002",
+   "1980-1985",
+   "1990-1995",
+   "2009-2016"
+  ],
+  "dogru": 3,
+  "aciklama": "2009-2016"
+ },
+ {
+  "id": 442,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Zeynep Bastık'ın 2021 yılında yayımlanan ilk solo albümünün adı nedir?",
+  "secenekler": [
+   "Uslanmıyor Bu",
+   "Ara",
+   "Zeynodisco",
+   "Yol"
+  ],
+  "dogru": 2,
+  "aciklama": "Zeynodisco"
+ },
+ {
+  "id": 443,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Reha Muhtar'ın 1990'larda Show TV Ana Haber'i sunarken kullandığı efsanevi kapanış sözü nedir?",
+  "secenekler": [
+   "Acı var mı acı?",
+   "Haber bitti",
+   "Hoşça kalın",
+   "İyi günler Türkiye"
+  ],
+  "dogru": 0,
+  "aciklama": "Acı var mı acı?"
+ },
+ {
+  "id": 444,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Leyla ile Mecnun' dizisinde Aksakallı Dede karakterini canlandıran merhum usta sanatçı kimdir?",
+  "secenekler": [
+   "Erol Günaydın",
+   "Tuncel Kurtiz",
+   "Münir Özkul",
+   "Köksal Engür"
+  ],
+  "dogru": 3,
+  "aciklama": "Köksal Engür"
+ },
+ {
+  "id": 445,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Kış Masalı' ve 'İncirler Olana Kadar' şarkılarıyla tanınan sanatçı kimdir?",
+  "secenekler": [
+   "Oğuzhan Koç",
+   "Buray",
+   "İlyas Yalçıntaş",
+   "Mabel Matiz"
+  ],
+  "dogru": 2,
+  "aciklama": "İlyas Yalçıntaş"
+ },
+ {
+  "id": 446,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Hadise'nin 2008 yılında çıkardığı ve 'Deli Oğlan' şarkısını içeren albümünün adı nedir?",
+  "secenekler": [
+   "Aşk Kaç Beden Giyer?",
+   "Fast Life",
+   "Sweat",
+   "Hadise"
+  ],
+  "dogru": 3,
+  "aciklama": "Hadise"
+ },
+ {
+  "id": 447,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Ali Kırca'nın 1990'larda ATV Ana Haber'de başlattığı ve siyasetçileri/ünlüleri konuk aldığı tartışma programının adı nedir?",
+  "secenekler": [
+   "Siyaset Meydanı",
+   "32. Gün",
+   "Arena",
+   "Teketek"
+  ],
+  "dogru": 0,
+  "aciklama": "Siyaset Meydanı"
+ },
+ {
+  "id": 448,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "2021 yılında dijital platformda yayınlanan ve gerçek bir hayat hikayesinden uyarlanan 'Kulüp' dizisi hangi dönemin İstanbul'unu anlatır?",
+  "secenekler": [
+   "1920'ler Ankara",
+   "1990'lar Kadıköy",
+   "1950'ler Beyoğlu / Pera",
+   "2020'ler Maslak"
+  ],
+  "dogru": 2,
+  "aciklama": "1950'ler Beyoğlu / Pera"
+ },
+ {
+  "id": 449,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'İncirler Olana Kadar' şarkısını İlyas Yalçıntaş ilk olarak hangi yarışmada seslendirerek tanınmıştır?",
+  "secenekler": [
+   "Popstar",
+   "Yetenek Sizsiniz",
+   "O Ses Türkiye",
+   "X Factor Türkiye"
+  ],
+  "dogru": 3,
+  "aciklama": "X Factor Türkiye"
+ },
+ {
+  "id": 450,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Murat Boz'un 2011 yılında yayımlanan ve 'Geri Dönüş Olsa' şarkısını içeren albümü hangisidir?",
+  "secenekler": [
+   "Aşklarım Büyük Benden",
+   "Maximum",
+   "Şans",
+   "Janti"
+  ],
+  "dogru": 0,
+  "aciklama": "Aşklarım Büyük Benden"
+ },
+ {
+  "id": 451,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Mehmet Ali Birand'ın 1985'ten itibaren sunduğu efsanevi haber-belgesel programının adı nedir?",
+  "secenekler": [
+   "Arena",
+   "Deşifre",
+   "Siyaset Meydanı",
+   "32. Gün"
+  ],
+  "dogru": 3,
+  "aciklama": "32. Gün"
+ },
+ {
+  "id": 452,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Kulüp' dizisinde Matilda karakterini canlandıran başarılı oyuncu kimdir?",
+  "secenekler": [
+   "Gökçe Bahadır",
+   "Salih Bademci",
+   "Barış Arduç",
+   "Asude Kalebek"
+  ],
+  "dogru": 0,
+  "aciklama": "Gökçe Bahadır"
+ },
+ {
+  "id": 453,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Kül' şarkısıyla büyük çıkış yakalayan ikili kimdir?",
+  "secenekler": [
+   "Kenan Doğulu ve Sıla",
+   "Mustafa Sandal ve Emina",
+   "Tarkan ve Sezen Aksu",
+   "Cem Adrian ve Mark Eliyahu"
+  ],
+  "dogru": 3,
+  "aciklama": "Cem Adrian ve Mark Eliyahu"
+ },
+ {
+  "id": 454,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Sıla'nın 2014 yılında yayımlanan ve 'Vaziyetler' şarkısını içeren albümü hangisidir?",
+  "secenekler": [
+   "İmza",
+   "Mürekkep",
+   "Yeni Ay",
+   "Vaveyla"
+  ],
+  "dogru": 2,
+  "aciklama": "Yeni Ay"
+ },
+ {
+  "id": 455,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Uğur Dündar'ın yıllarca sunduğu araştırmacı gazetecilik programının adı nedir?",
+  "secenekler": [
+   "Haber Özel",
+   "Siyaset Meydanı",
+   "Arena",
+   "32. Gün"
+  ],
+  "dogru": 2,
+  "aciklama": "Arena"
+ },
+ {
+  "id": 456,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Şahsiyet' dizisindeki Agâh Beyoğlu rolüyle Uluslararası Emmy Ödülü kazanan usta sanatçımız kimdir?",
+  "secenekler": [
+   "Haluk Bilginer",
+   "Kıvanç Tatlıtuğ",
+   "Engin Akyürek",
+   "Kenan İmirzalıoğlu"
+  ],
+  "dogru": 0,
+  "aciklama": "Haluk Bilginer"
+ },
+ {
+  "id": 457,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Lan' şarkısıyla 2024 yılında Türkiye ve global listelerde büyük başarı yakalayan sanatçı kimdir?",
+  "secenekler": [
+   "Hande Yener",
+   "Gülşen",
+   "Zeynep Bastık",
+   "Simge"
+  ],
+  "dogru": 2,
+  "aciklama": "Zeynep Bastık"
+ },
+ {
+  "id": 458,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Yalın'ın 'Küçücüğüm' ve 'Keşke' şarkıları hangi albümünde yer alır?",
+  "secenekler": [
+   "Her Şey Sensin",
+   "Bir Bakmışsın",
+   "Ben Bugün",
+   "Ellerine Sağlık"
+  ],
+  "dogru": 1,
+  "aciklama": "Bir Bakmışsın"
+ },
+ {
+  "id": 459,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Müge Anlı'nın ATV ekranlarında hafta içi her gün sunduğu ve Türkiye'nin en çok izlenen gündüz kuşağı programının adı nedir?",
+  "secenekler": [
+   "Gelinim Mutfakta",
+   "Müge Anlı ile Tatlı Sert",
+   "Seda Sayan Show",
+   "Esra Erol'da"
+  ],
+  "dogru": 1,
+  "aciklama": "Müge Anlı ile Tatlı Sert"
+ },
+ {
+  "id": 460,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Ethos / Bir Başkadır' dizisinde Meryem karakterini canlandıran oyuncu kimdir?",
+  "secenekler": [
+   "Defne Kayalar",
+   "Funda Eryiğit",
+   "Tülin Özen",
+   "Öykü Karayel"
+  ],
+  "dogru": 3,
+  "aciklama": "Öykü Karayel"
+ },
+ {
+  "id": 461,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Ateşe Düştüm' şarkısıyla 2023-2024 dönemine damga vuran sanatçı kimdir?",
+  "secenekler": [
+   "Mert Demir",
+   "Mabel Matiz",
+   "Edis",
+   "Sefo"
+  ],
+  "dogru": 0,
+  "aciklama": "Mert Demir"
+ },
+ {
+  "id": 462,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Soner Sarıkabadayı'nın 2009 yılında 'Buz' şarkısıyla büyük çıkış yaptığı dönemde imzası haline gelen kıyafet aksesuarı nedir?",
+  "secenekler": [
+   "Siyah gözlük ve takım elbise",
+   "Kovboy şapkası",
+   "Bando ceketi",
+   "Papyon"
+  ],
+  "dogru": 0,
+  "aciklama": "Siyah gözlük ve takım elbise"
+ },
+ {
+  "id": 463,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Esra Erol'un televizyon kariyerinde ünlenmesini sağlayan program formatı neydi?",
+  "secenekler": [
+   "Bilgi yarışması",
+   "İzdivaç (Evlilik) programı",
+   "Spor programı",
+   "Yemek yarışması"
+  ],
+  "dogru": 1,
+  "aciklama": "İzdivaç (Evlilik) programı"
+ },
+ {
+  "id": 464,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "2000'lerin efsanevi gençlik dizisi 'Lise Defteri'nde başrol oynayan ve 'Ediz' karakteriyle tanınan oyuncu kimdir?",
+  "secenekler": [
+   "Emre Altuğ",
+   "Keremcem",
+   "Sarp Levendoğlu",
+   "Arda Kural"
+  ],
+  "dogru": 0,
+  "aciklama": "Emre Altuğ"
+ },
+ {
+  "id": 465,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Araba' (Mustafa Sandal) şarkısının klibinde Mustafa Sandal hangi aracı kullanmaktadır?",
+  "secenekler": [
+   "Traktör",
+   "Üstü açık klasik bir otomobil",
+   "Helikopter",
+   "Motosiklet"
+  ],
+  "dogru": 1,
+  "aciklama": "Üstü açık klasik bir otomobil"
+ },
+ {
+  "id": 466,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Sinan Akçıl'ın 2011 yılında Hande Yener ile düet yaptığı hit şarkının adı nedir?",
+  "secenekler": [
+   "Fark Atıyor",
+   "Atma",
+   "Biri Bana Gelsin",
+   "Tabi Tabi"
+  ],
+  "dogru": 1,
+  "aciklama": "Atma"
+ },
+ {
+  "id": 467,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Yemekteyiz programının Türkiye'deki ilk dönemlerinde yarışmacıların birbirine verdiği düşük puanlar ve masa başı tartışmaları hangi terimi popülerleştirdi?",
+  "secenekler": [
+   "Masa başı stratejisi / Puan kırma",
+   "Altın bilezik",
+   "Şef bıçağı",
+   "MasterChef önlüğü"
+  ],
+  "dogru": 0,
+  "aciklama": "Masa başı stratejisi / Puan kırma"
+ },
+ {
+  "id": 468,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "2000'lerin başında 'Yerli Leonardo DiCaprio' olarak anılan ve 'Emret Komutanım' dizisinde Postacı Ferit'i oynayan oyuncu kimdir?",
+  "secenekler": [
+   "Ufuk Özkan",
+   "Sarp Levendoğlu",
+   "Mehmet Ali Alabora",
+   "Arda Kural"
+  ],
+  "dogru": 3,
+  "aciklama": "Arda Kural"
+ },
+ {
+  "id": 469,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Beni Koyup Gitme' şarkısı hangi sanatçının 1990'lardaki romantik hitlerinden biridir?",
+  "secenekler": [
+   "Feridun Düzağaç",
+   "Levent Yüksel",
+   "Yaşar",
+   "Teoman"
+  ],
+  "dogru": 2,
+  "aciklama": "Yaşar"
+ },
+ {
+  "id": 470,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Ferhat Göçer'in tıp doktorluğu mesleğiyle birlikte yürüttüğü müzik kariyerindeki çıkış şarkılarından biri hangisidir?",
+  "secenekler": [
+   "Kuzu Kuzu",
+   "Cennet",
+   "Gülpembe",
+   "Bandıra Bandıra"
+  ],
+  "dogru": 1,
+  "aciklama": "Cennet"
+ },
+ {
+  "id": 471,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "MasterChef Türkiye yarışmasının üç ünlü jüri şefi kimlerdir?",
+  "secenekler": [
+   "Arda Türkmen, Refika Birgül, Vedat Milor",
+   "Mehmet Yalçınkaya, Danilo Zanna, Somer Sivrioğlu",
+   "Nusret, CZN Burak, Oktay Usta",
+   "Acun Ilıcalı, Murat Boz, Hadise"
+  ],
+  "dogru": 1,
+  "aciklama": "Mehmet Yalçınkaya, Danilo Zanna, Somer Sivrioğlu"
+ },
+ {
+  "id": 472,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Geniş Aile' dizisinde Cevahir karakterini canlandıran oyuncu kimdir?",
+  "secenekler": [
+   "Ufuk Özkan",
+   "Fırat Tanış",
+   "Rasim Öztekin",
+   "Bülent Çolak"
+  ],
+  "dogru": 0,
+  "aciklama": "Ufuk Özkan"
+ },
+ {
+  "id": 473,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Seni Yerler' şarkısı Yıldız Tilbe'nin hangi albümünde yer alan hareketli parçasıdır?",
+  "secenekler": [
+   "Haberi Olsun",
+   "Yürü Anca Gidersin",
+   "Dillere Destan",
+   "Delikanlım"
+  ],
+  "dogru": 2,
+  "aciklama": "Dillere Destan"
+ },
+ {
+  "id": 474,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Ziynet Sali'nin aslen nereli olduğu ve Kıbrıs kökenli olduğu bilinmektedir?",
+  "secenekler": [
+   "Bulgaristan",
+   "Yunanistan",
+   "Azerbaycan",
+   "Kuzey Kıbrıs Türk Cumhuriyeti"
+  ],
+  "dogru": 3,
+  "aciklama": "Kuzey Kıbrıs Türk Cumhuriyeti"
+ },
+ {
+  "id": 475,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "CZN Burak (Burak Özdemir) sosyal medya videolarında kameraya nasıl bakmasıyla dünya çapında ünlenmiştir?",
+  "secenekler": [
+   "Maske takarak",
+   "Sadece arkası dönük durarak",
+   "Sürekli gülümseyerek ve kameraya bakarak yemek yapmasıyla",
+   "Hiç konuşmadan ağlayarak"
+  ],
+  "dogru": 2,
+  "aciklama": "Sürekli gülümseyerek ve kameraya bakarak yemek yapmasıyla"
+ },
+ {
+  "id": 476,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Geniş Aile' dizisinde Koyu Bilal karakterini canlandıran ve 'Cevahir!' bağırışıyla tanınan oyuncu kimdir?",
+  "secenekler": [
+   "İlker Ayrık",
+   "Fırat Tanış",
+   "Ufuk Özkan",
+   "Bihter Dinçel"
+  ],
+  "dogru": 1,
+  "aciklama": "Fırat Tanış"
+ },
+ {
+  "id": 477,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Aşk Laftan Anlamaz Ki' şarkısı Yıldız Tilbe'nin hangi yıl yayımlanan albümündedir?",
+  "secenekler": [
+   "1996",
+   "2012",
+   "1990",
+   "2005"
+  ],
+  "dogru": 0,
+  "aciklama": "1996"
+ },
+ {
+  "id": 478,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Bengü'nün 2007 yılında 'Korkma Kalbim' ve 'Unut Beni' şarkılarıyla büyük çıkış yaptığı albümü hangisidir?",
+  "secenekler": [
+   "Taktik",
+   "Gezegen",
+   "Bağlasan Durmam",
+   "İki Melek"
+  ],
+  "dogru": 0,
+  "aciklama": "Taktik"
+ },
+ {
+  "id": 479,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Kuşum Aydın lakabıyla tanınan şarkıcı ve sunucunun gerçek adı nedir?",
+  "secenekler": [
+   "Ali Aydın",
+   "Aydın Yılmaz",
+   "Mehmet Aydın",
+   "Muharrem Aydın Uğurlular"
+  ],
+  "dogru": 3,
+  "aciklama": "Muharrem Aydın Uğurlular"
+ },
+ {
+  "id": 480,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Seksenler' dizisinin yapımcısı ve senaristi olan, aynı zamanda 'Çocuklar Duymasın'ı da yaratan televizyoncu kimdir?",
+  "secenekler": [
+   "Osman Sınav",
+   "Türker İnanoğlu",
+   "Acun Ilıcalı",
+   "Birol Güven"
+  ],
+  "dogru": 3,
+  "aciklama": "Birol Güven"
+ },
+ {
+  "id": 481,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Çakkıdı' şarkısının söz ve müziği Kenan Doğulu'nun albümünde yer almasına rağmen kime aittir?",
+  "secenekler": [
+   "Sezen Aksu",
+   "Ozan Doğulu",
+   "Kenan Doğulu",
+   "Mustafa Sandal"
+  ],
+  "dogru": 0,
+  "aciklama": "Sezen Aksu"
+ },
+ {
+  "id": 482,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Petek Dinçöz'ün 2000'lerin başında 'Foolish Casanova' şarkısıyla yakaladığı şöhretin ardından çıkardığı hit şarkı hangisidir?",
+  "secenekler": [
+   "Bandıra Bandıra",
+   "Okşa",
+   "Gülümse",
+   "Kuzu Kuzu"
+  ],
+  "dogru": 1,
+  "aciklama": "Okşa"
+ },
+ {
+  "id": 483,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Fatih Ürek'in sahne şovlarıyla özdeşleşen meşhur dans figürü nedir?",
+  "secenekler": [
+   "Yılan dansı",
+   "Breakdance",
+   "Zeybek",
+   "Moonwalk"
+  ],
+  "dogru": 0,
+  "aciklama": "Yılan dansı"
+ },
+ {
+  "id": 484,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Kurtlar Vadisi' ve 'Deli Yürek' dizilerinin yönetmeni ve yapımcısı olan usta sinemacı kimdir?",
+  "secenekler": [
+   "Sinan Çetin",
+   "Yavuz Turgul",
+   "Osman Sınav",
+   "Nuri Bilge Ceylan"
+  ],
+  "dogru": 2,
+  "aciklama": "Osman Sınav"
+ },
+ {
+  "id": 485,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Tutamıyorum Zamanı' şarkısı Kenan Doğulu'nun hangi albümünde yer almaktadır?",
+  "secenekler": [
+   "Demedi Deme",
+   "Festival",
+   "Patron",
+   "Yaparım Bilirsin"
+  ],
+  "dogru": 0,
+  "aciklama": "Demedi Deme"
+ },
+ {
+  "id": 486,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Nez'in 2002 yılında 'Sakın Ha' şarkısıyla ve danslarıyla Türk popunda yarattığı etkinin ardından grubu hangisiydi?",
+  "secenekler": [
+   "Hepsi",
+   "İzel-Çelik-Ercan",
+   "Turkish Delight",
+   "Çıtır Kızlar"
+  ],
+  "dogru": 2,
+  "aciklama": "Turkish Delight"
+ },
+ {
+  "id": 487,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Banu Alkan'ın Türk sineması ve magazin dünyasındaki efsanevi lakabı nedir?",
+  "secenekler": [
+   "Afrodit",
+   "Süperstar",
+   "Diva",
+   "Sultan"
+  ],
+  "dogru": 0,
+  "aciklama": "Afrodit"
+ },
+ {
+  "id": 488,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Deli Yürek' dizisinde Yusuf Miroğlu karakterini canlandıran oyuncu kimdir?",
+  "secenekler": [
+   "Selçuk Yöntem",
+   "Necati Şaşmaz",
+   "Oktay Kaynarca",
+   "Kenan İmirzalıoğlu"
+  ],
+  "dogru": 3,
+  "aciklama": "Kenan İmirzalıoğlu"
+ },
+ {
+  "id": 489,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Gülümse Kaderine' şarkısı Tarkan'ın hangi albümünde yer almaktadır?",
+  "secenekler": [
+   "Come Closer",
+   "Metamorfoz",
+   "Dudu",
+   "Karma"
+  ],
+  "dogru": 2,
+  "aciklama": "Dudu"
+ },
+ {
+  "id": 490,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "2005 yılında 'Olmaz Oğlan' şarkısıyla çıkış yapan dört kişilik Türk kız pop grubunun adı nedir?",
+  "secenekler": [
+   "Çıtır Kızlar",
+   "Manifest",
+   "Hepsi",
+   "Rengin"
+  ],
+  "dogru": 2,
+  "aciklama": "Hepsi"
+ },
+ {
+  "id": 491,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Türkan Şoray'ın Türk sinemasındaki efsanevi unvanı nedir?",
+  "secenekler": [
+   "Diva",
+   "Minik Serçe",
+   "Sultan",
+   "Afrodit"
+  ],
+  "dogru": 2,
+  "aciklama": "Sultan"
+ },
+ {
+  "id": 492,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "'Ekmek Teknesi' dizisinde Nusret Baba karakterini canlandıran merhum tiyatro sanatçısı kimdir?",
+  "secenekler": [
+   "Münir Özkul",
+   "Erol Günaydın",
+   "Savaş Dinçel",
+   "Gazanfer Özcan"
+  ],
+  "dogru": 2,
+  "aciklama": "Savaş Dinçel"
+ },
+ {
+  "id": 493,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Vay Anam Vay' şarkısı Tarkan'ın 2007 yılında çıkardığı hangi albümünün çıkış şarkısıdır?",
+  "secenekler": [
+   "Adımı Kalbine Yaz",
+   "Metamorfoz",
+   "Karma",
+   "10"
+  ],
+  "dogru": 1,
+  "aciklama": "Metamorfoz"
+ },
+ {
+  "id": 494,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "Hepsi grubunun dört üyesinin isimleri hangi seçenekte doğru verilmiştir?",
+  "secenekler": [
+   "İzel, Çelik, Ercan, Emel",
+   "Ajda, Sezen, Nilüfer, Nükhet",
+   "Gülçin, Eren, Cemre, Yasemin",
+   "Hande, Demet, Gülşen, Hadise"
+  ],
+  "dogru": 2,
+  "aciklama": "Gülçin, Eren, Cemre, Yasemin"
+ },
+ {
+  "id": 495,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Türkan Şoray'ın sinema kariyerinde koyduğu katı kurallara halk arasında ne ad verilir?",
+  "secenekler": [
+   "Sinema Tüzüğü",
+   "Şoray Kanunları",
+   "Sultan Yasaları",
+   "Yeşilçam Kuralları"
+  ],
+  "dogru": 1,
+  "aciklama": "Şoray Kanunları"
+ },
+ {
+  "id": 496,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "1990'ların çocuklarının cumartesi sabahları izlediği ve 'Çizgi Film Kuşağı'nda yayınlanan ünlü Japon anime/çizgi dizisi hangisidir?",
+  "secenekler": [
+   "BoJack Horseman",
+   "Rick and Morty",
+   "Kaptan Tsubasa / Sailor Moon / Pokemon",
+   "Attack on Titan"
+  ],
+  "dogru": 2,
+  "aciklama": "Kaptan Tsubasa / Sailor Moon / Pokemon"
+ },
+ {
+  "id": 497,
+  "kategori": "Şarkı",
+  "zorluk": "Orta",
+  "soru": "'Öp' ve 'Sevdanın Son Vuruşu' şarkıları Tarkan'ın 2010 tarihli hangi albümündedir?",
+  "secenekler": [
+   "Metamorfoz",
+   "Adımı Kalbine Yaz",
+   "Dudu",
+   "10"
+  ],
+  "dogru": 1,
+  "aciklama": "Adımı Kalbine Yaz"
+ },
+ {
+  "id": 498,
+  "kategori": "Sanatçı",
+  "zorluk": "Orta",
+  "soru": "1990'larda 'Alabildiğine' ve 'Yalnızlık Senfonisi' şarkılarıyla tanınan, 2000'lerde müzik yarışmalarında jüri üyeliği yapan sanatçı kimdir?",
+  "secenekler": [
+   "Deniz Seki",
+   "Işın Karaca",
+   "Funda Arar",
+   "Zuhal Olcay"
+  ],
+  "dogru": 0,
+  "aciklama": "Deniz Seki"
+ },
+ {
+  "id": 499,
+  "kategori": "Magazin",
+  "zorluk": "Orta",
+  "soru": "Kadir İnanır'ın Türk sinemasındaki sert ve karizmatik duruşuyla özdeşleşen lakabı nedir?",
+  "secenekler": [
+   "İmparator",
+   "Kral",
+   "Kadirizm",
+   "Baba"
+  ],
+  "dogru": 2,
+  "aciklama": "Kadirizm"
+ },
+ {
+  "id": 500,
+  "kategori": "Kültür",
+  "zorluk": "Orta",
+  "soru": "2000'lerin başında 'Pokemon' çizgi filminde Ash'in en sadık sarı elektrikli Pokemon'unun adı nedir?",
+  "secenekler": [
+   "Bulbasaur",
+   "Pikachu",
+   "Charmander",
+   "Squirtle"
+  ],
+  "dogru": 1,
+  "aciklama": "Pikachu"
+ }
+]
