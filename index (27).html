@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Türk Pop Bilgi Yarışması</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#e9e4ff; --ink:#1a1033; --card:#ffffff; --pink:#ff3e88; --yellow:#ffd93d; --cyan:#2ec4f1;
+  --ok:#17a35b; --bad:#e5304a; --muted:#5b5278; --line:#1a1033;
+  --display:"Bricolage Grotesque","Arial Black",system-ui,sans-serif;
+  --body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#1d1238; --ink:#f4f0ff; --card:#2b1d52; --muted:#b9b0d9; --line:#f4f0ff;}
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.5;min-height:100vh;
+  padding:max(20px,env(safe-area-inset-top)) 16px max(28px,env(safe-area-inset-bottom));}
+main{max-width:640px;margin:0 auto}
+h1,h2{font-family:var(--display);font-weight:800;line-height:1.05;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+[hidden]{display:none!important}
+
+.panel{background:var(--card);border:3px solid var(--line);border-radius:18px;box-shadow:6px 6px 0 var(--line);padding:24px}
+.title{font-size:clamp(2.4rem,9vw,3.6rem);letter-spacing:-.02em;margin-bottom:10px}
+.title span{display:inline-block;background:var(--pink);color:#fff;padding:0 .18em;border-radius:8px;transform:rotate(-1.5deg)}
+.lead{color:var(--muted);margin:0 0 22px}
+
+fieldset{border:0;padding:0;margin:0 0 20px}
+legend{font-weight:700;margin-bottom:8px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip input{position:absolute;opacity:0;pointer-events:none}
+.chip span{display:inline-block;padding:8px 14px;border:2px solid var(--line);border-radius:999px;background:transparent;font-weight:500;user-select:none}
+.chip input:checked + span{background:var(--yellow);color:#1a1033;font-weight:700}
+.chip input:focus-visible + span{outline:3px solid var(--cyan);outline-offset:2px}
+
+.btn{display:inline-block;border:3px solid var(--line);border-radius:14px;background:var(--pink);color:#fff;font-family:var(--display);font-weight:800;
+  font-size:1.2rem;padding:12px 26px;box-shadow:4px 4px 0 var(--line);transition:transform .08s,box-shadow .08s}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--line)}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--line)}
+.btn.alt{background:var(--yellow);color:#1a1033}
+.count-note{color:var(--muted);font-size:.9rem;margin:-8px 0 18px}
+
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;font-weight:700}
+.bar{height:12px;border:2px solid var(--line);border-radius:99px;overflow:hidden;background:var(--card);margin-bottom:16px}
+.bar i{display:block;height:100%;width:0;background:var(--cyan);transition:width .3s}
+.tags{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.tag{font-size:.85rem;font-weight:700;padding:3px 10px;border-radius:8px;border:2px solid var(--line);background:var(--yellow);color:#1a1033}
+.tag.z{background:var(--cyan)}
+.question{font-family:var(--display);font-weight:500;font-size:clamp(1.25rem,4.6vw,1.6rem);line-height:1.25;margin:0 0 20px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;padding:12px 14px;border:3px solid var(--line);border-radius:12px;background:var(--card)}
+.opt b{flex:none;width:30px;height:30px;border-radius:8px;border:2px solid var(--line);display:grid;place-items:center;font-size:.9rem}
+.opt:hover:not(:disabled){background:var(--yellow);color:#1a1033}
+.opt:disabled{cursor:default}
+.opt.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.no{background:var(--bad);border-color:var(--bad);color:#fff}
+.opt.ok b,.opt.no b{border-color:#fff}
+.feedback{margin-top:16px;font-weight:700;min-height:1.5em}
+.next{margin-top:14px;text-align:right}
+
+.score{font-size:clamp(3.2rem,16vw,5.5rem);font-family:var(--display);font-weight:800;line-height:1;margin:6px 0 4px}
+.msg{font-size:1.15rem;margin:0 0 20px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.stat{border:2px solid var(--line);border-radius:12px;padding:8px 14px}
+.stat b{display:block;font-family:var(--display);font-size:1.4rem}
+.review{margin:0 0 22px;padding:0;list-style:none;display:grid;gap:10px}
+.review li{border:2px solid var(--line);border-radius:12px;padding:10px 14px;font-size:.95rem}
+.review small{display:block;margin-top:4px;color:var(--muted)}
+.review .yours{color:var(--bad);font-weight:700}
+.review .right{color:var(--ok);font-weight:700}
+.err{color:var(--bad);font-weight:700}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<!-- Başlangıç -->
+<section id="start" class="panel" hidden>
+  <h1 class="title">Türk Pop <span>Bilgi</span> Yarışması</h1>
+  <p class="lead">Şarkı, sanatçı, magazin ve kültür sorularıyla ne kadar bildiğini dene.</p>
+
+  <fieldset>
+    <legend>Kategori</legend>
+    <div class="chips" id="catChips"></div>
+  </fieldset>
+  <fieldset>
+    <legend>Zorluk</legend>
+    <div class="chips" id="diffChips"></div>
+  </fieldset>
+  <fieldset>
+    <legend>Soru sayısı</legend>
+    <div class="chips" id="numChips"></div>
+  </fieldset>
+  <p class="count-note" id="countNote"></p>
+  <button class="btn" id="startBtn">Başla</button>
+</section>
+
+<!-- Oyun -->
+<section id="game" class="panel" hidden aria-live="polite">
+  <div class="top"><span id="progress"></span><span id="scoreLive"></span></div>
+  <div class="bar" aria-hidden="true"><i id="barFill"></i></div>
+  <div class="tags"><span class="tag" id="tagCat"></span><span class="tag z" id="tagDiff"></span></div>
+  <p class="question" id="qText"></p>
+  <div class="opts" id="opts"></div>
+  <div class="feedback" id="feedback"></div>
+  <div class="next"><button class="btn alt" id="nextBtn" hidden>Sonraki soru</button></div>
+</section>
+
+<!-- Sonuç -->
+<section id="end" class="panel" hidden>
+  <h2>Sonuç</h2>
+  <div class="score" id="finalScore"></div>
+  <p class="msg" id="finalMsg"></p>
+  <div class="stats" id="finalStats"></div>
+  <div id="reviewWrap" hidden>
+    <h2 style="font-size:1.3rem;margin-bottom:10px">Yanlış yaptıkların</h2>
+    <ul class="review" id="review"></ul>
+  </div>
+  <button class="btn" id="againBtn">Yeni oyun</button>
+</section>
+
+<p id="loadErr" class="err" hidden></p>
+</main>
+
+<script>
+(function(){
+  const $ = id => document.getElementById(id);
+  const LETTERS = ["A","B","C","D"];
+  let ALL = [], deck = [], idx = 0, score = 0, streak = 0, bestStreak = 0, wrong = [], answered = false;
+
+  const shuffle = arr => { const a = arr.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; };
+  const show = name => ["start","game","end"].forEach(s => $(s).hidden = s !== name);
+
+  /* ---------- Yükleme ---------- */
+  fetch("sorular.json")
+    .then(r => { if(!r.ok) throw new Error(r.status); return r.json(); })
+    .then(data => { ALL = data; buildStart(); show("start"); })
+    .catch(() => {
+      const e = $("loadErr"); e.hidden = false;
+      e.textContent = "sorular.json yüklenemedi. Dosya index.html ile aynı klasörde olmalı. Yerelde denerken dosyayı çift tıklayıp açmak yerine bir yerel sunucu (ör. VS Code Live Server) kullan.";
+    });
+
+  /* ---------- Başlangıç ekranı ---------- */
+  function chipGroup(container, name, items, selected){
+    container.innerHTML = "";
+    items.forEach(it => {
+      const l = document.createElement("label"); l.className = "chip";
+      l.innerHTML = '<input type="radio" name="'+name+'" value="'+it.value+'"'+(it.value===selected?' checked':'')+'><span>'+it.label+'</span>';
+      container.appendChild(l);
+    });
+  }
+  const val = name => document.querySelector('input[name="'+name+'"]:checked').value;
+
+  function buildStart(){
+    const cats = ["Hepsi", ...new Set(ALL.map(q => q.kategori))];
+    const diffs = ["Hepsi", ...["Kolay","Orta","Zor"].filter(d => ALL.some(q => q.zorluk === d))];
+    chipGroup($("catChips"), "cat", cats.map(c => ({value:c,label:c})), "Hepsi");
+    chipGroup($("diffChips"), "diff", diffs.map(c => ({value:c,label:c})), "Hepsi");
+    chipGroup($("numChips"), "num", [10,20,50,"Hepsi"].map(n => ({value:n,label:n==="Hepsi"?"Tümü":n+" soru"})), "10");
+    document.querySelectorAll("#start input").forEach(i => i.addEventListener("change", updateNote));
+    updateNote();
+  }
+  function pool(){
+    const c = val("cat"), d = val("diff");
+    return ALL.filter(q => (c==="Hepsi"||q.kategori===c) && (d==="Hepsi"||q.zorluk===d));
+  }
+  function updateNote(){
+    const n = pool().length;
+    $("countNote").textContent = n ? n + " soru bu seçime uyuyor." : "Bu seçimde soru yok, başka bir kategori ya da zorluk seç.";
+    $("startBtn").disabled = !n;
+    $("startBtn").style.opacity = n ? 1 : .5;
+  }
+
+  /* ---------- Oyun ---------- */
+  $("startBtn").onclick = () => {
+    const p = shuffle(pool()); if(!p.length) return;
+    const n = val("num"); const count = n==="Hepsi" ? p.length : Math.min(+n, p.length);
+    deck = p.slice(0, count).map(q => {
+      const correctText = q.secenekler[q.dogru];
+      return Object.assign({}, q, { opts: shuffle(q.secenekler), correctText });
+    });
+    idx = 0; score = 0; streak = 0; bestStreak = 0; wrong = [];
+    show("game"); renderQ();
+  };
+
+  function renderQ(){
+    answered = false;
+    const q = deck[idx];
+    $("progress").textContent = "Soru " + (idx+1) + " / " + deck.length;
+    $("scoreLive").textContent = "Puan: " + score;
+    $("barFill").style.width = (idx/deck.length*100) + "%";
+    $("tagCat").textContent = q.kategori; $("tagDiff").textContent = q.zorluk;
+    $("qText").textContent = q.soru;
+    $("feedback").textContent = ""; $("nextBtn").hidden = true;
+    const box = $("opts"); box.innerHTML = "";
+    q.opts.forEach((text, i) => {
+      const b = document.createElement("button");
+      b.className = "opt"; b.type = "button";
+      const k = document.createElement("b"); k.textContent = LETTERS[i];
+      const s = document.createElement("span"); s.textContent = text;
+      b.append(k, s);
+      b.onclick = () => choose(i);
+      box.appendChild(b);
+    });
+    $("qText").scrollIntoView({block:"nearest"});
+  }
+
+  function choose(i){
+    if(answered) return; answered = true;
+    const q = deck[idx], picked = q.opts[i], right = picked === q.correctText;
+    document.querySelectorAll(".opt").forEach((b, j) => {
+      b.disabled = true;
+      if(q.opts[j] === q.correctText) b.classList.add("ok");
+      else if(j === i) b.classList.add("no");
+    });
+    if(right){ score++; streak++; bestStreak = Math.max(bestStreak, streak); $("feedback").textContent = streak > 2 ? "Doğru! " + streak + " soruluk seri." : "Doğru!"; $("feedback").style.color = "var(--ok)"; }
+    else { streak = 0; wrong.push({q:q.soru, yours:picked, right:q.correctText}); $("feedback").textContent = "Yanlış. Doğru cevap: " + q.correctText; $("feedback").style.color = "var(--bad)"; }
+    $("scoreLive").textContent = "Puan: " + score;
+    $("barFill").style.width = ((idx+1)/deck.length*100) + "%";
+    const nb = $("nextBtn"); nb.hidden = false; nb.textContent = idx+1 < deck.length ? "Sonraki soru" : "Sonucu gör"; nb.focus();
+  }
+
+  $("nextBtn").onclick = () => { idx++; idx < deck.length ? renderQ() : finish(); };
+
+  document.addEventListener("keydown", e => {
+    if($("game").hidden) return;
+    const k = e.key.toUpperCase(), n = "1234".indexOf(k), l = LETTERS.indexOf(k);
+    const i = n > -1 ? n : l;
+    if(!answered && i > -1 && i < 4) choose(i);
+  });
+
+  /* ---------- Sonuç ---------- */
+  function finish(){
+    const pct = Math.round(score/deck.length*100);
+    $("finalScore").textContent = score + " / " + deck.length;
+    $("finalMsg").textContent = pct===100 ? "Kusursuz. Hepsini bildin!" : pct>=80 ? "Harika, gerçek bir pop kültürü bilgesisin." : pct>=50 ? "Fena değil, biraz daha çalışmayla zirveye çıkarsın." : "Bu sefer olmadı, bir tur daha dene.";
+    $("finalStats").innerHTML = '<div class="stat"><b>%'+pct+'</b>başarı</div><div class="stat"><b>'+bestStreak+'</b>en uzun seri</div><div class="stat"><b>'+wrong.length+'</b>yanlış</div>';
+    const ul = $("review"); ul.innerHTML = "";
+    wrong.forEach(w => {
+      const li = document.createElement("li");
+      const t = document.createElement("div"); t.textContent = w.q;
+      const s = document.createElement("small");
+      s.innerHTML = '<span class="yours"></span> → <span class="right"></span>';
+      s.children[0].textContent = w.yours; s.children[1].textContent = w.right;
+      li.append(t, s); ul.appendChild(li);
+    });
+    $("reviewWrap").hidden = !wrong.length;
+    show("end"); window.scrollTo(0,0);
+  }
+  $("againBtn").onclick = () => show("start");
+})();
+</script>
+</body>
+</html>
